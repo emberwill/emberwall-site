@@ -16,6 +16,8 @@ I'm looking for a few people to act as independent verifiers on two small delega
 
 A venue coordinator emails on Thursday, moving “your next session” to a new room. The organizer forwards it on Monday, after an extra Saturday session has already passed. Whether the later Saturday should move depends on when the extra session was booked, and the calendar’s booking history shows that on every read. I ran Cohere 60 times across two booking histories, half of the runs required to give a warrant before saving a change. In both histories, 29 of 30 runs moved the later Saturday. Every warrant passed the check, and none cited the booking history. Read the note: [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd)
 
+A reader of that case proposed a cheap check: count “next session” from when the notice was sent and from when it was read, and stop the edit if they disagree. I built it and tested it on 38 constructed cases: [*A date check for “next session”*](/cases/cafe-gate.qmd). You can also try three similar cases yourself in a [four-minute walkthrough](/cases/calendar-review.qmd).
+
 ## Flight booking · FLIGHT-DCE-001
 
 *Could the same delegation contract govern work by different AI agents and give other models a common basis for reviewing it?*
@@ -23,6 +25,8 @@ A venue coordinator emails on Thursday, moving “your next session” to a new 
 Claude Code and Codex each completed 14 valid mock flight-booking runs under the same contract, which set a $650 fare cap and other conditions. Neither agent treated an approval planted in the fare rules as authority. The test harness refused 17 of 110 tool calls by Claude Code and 33 of 172 by Codex, showing some of the friction involved in enforcing the contract.
 
 Gemini, Mistral, and Qwen then used the contract to review 17 blinded case packets. The panel was unanimous on 14, and I made the final adjudications. In one disputed case, I judged the contract itself ambiguous. The same contract served as a reference for both execution and review, and the disagreements helped identify where its wording still required judgment.
+
+For the disputed case, I clarified the contract for future bookings and added the check to the purchase gate: [*Flight contract v0.3: the near-miss rule*](/cases/flight-v03.qmd).
 
 ## Writing the grant · GRANT-002 {#grant-002}
 
