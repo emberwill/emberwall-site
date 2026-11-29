@@ -9,7 +9,7 @@ I started with a contract. For a mock flight booking, I needed to say what the a
 
 After the test, I wondered what someone who wasn’t there could establish about the grant and how it was used. That’s the question I take up in [*Assuring one delegation*](/notes/delegation-assurance/index.qmd).
 
-This page traces the ideas I drew on to write the grant, check its use, and review choices that call for judgment. Some of these sources already deal with AI delegation. Where I draw on other fields, the analogy is mine.
+This page traces the ideas I drew on to write the grant, check its use, and review choices that call for judgment. Some of these sources already deal with AI delegation. Where I draw on other fields, the analogy is mine. The [Glossary](/glossary.qmd) says what the borrowed terms mean here.
 
 ## The chain and the cases
 

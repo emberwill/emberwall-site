@@ -1,0 +1,74 @@
+---
+title: "Glossary"
+description: "The assurance and delegation terms used in these notes, what each means here, and where it comes from."
+toc: true
+---
+
+These notes borrow words from greenhouse-gas verification, audit and law, and use them for AI agents doing delegated jobs. Some of those words mean something else in software. This page says what each means here, where it was borrowed from, and where it is used. The [Reading](/reading.qmd) page has the sources.
+
+## The job and who stands behind it
+
+Grant
+: The terms one delegator gives one agent for one bounded job: the trip, the fare cap and the expiry for a booking, say. The grant's record also captures changes along the way, such as waivers and revocation. See [*Assuring one delegation*](/notes/delegation-assurance/index.qmd#the-grant-and-the-rules-it-relies-on) and the [contract template](/contract.qmd).
+
+Principal and delegator
+: The principal is the person on whose behalf the job is done. The delegator issues the grant: the principal, or someone acting for them. Proving that a delegator issued a grant doesn't prove they had the authority to.
+
+Job-type protocol
+: Versioned rules that apply across every grant of one kind, such as flight bookings or weather-data updates. Borrowed from the methodologies a carbon-offset program approves. The protocol supplies the criteria an assurance engagement checks against; the grant supplies the details of one job.
+
+Answerability and standing
+: Who can be called to account for a delegation, and who is entitled to call them. Handing work to an agent leaves the delegator answerable. Before the job, the question is whether they can actually make good on that: who can hold them to it, and whether anyone can intervene or provide a remedy. From Stephen Darwall and Kennedy Kong; see the [Reading](/reading.qmd#checking-it-and-answering-for-it) page.
+
+## Before the job
+
+Validation
+: Checks before the job starts: does the grant carry forward the hard limits from the original request and stay within the delegator's authority, and do the safeguards fit what's at stake? Borrowed from the validation of a project's design in greenhouse-gas programs. Missing evidence puts a grant on hold.
+
+Contained, bounded and consequential
+: Three tiers of grant, set by consequence, reversibility and how much authority is delegated (after Johnny Kao). A contained grant relies on deterministic checks and assurance over shared controls. A bounded grant needs exception review or limited assurance. A consequential grant needs an independent human validator and formal opinions before and after.
+
+Funded recourse
+: Settling before the job who will pay for a remedy, what it covers and how long it lasts. Borrowed from the buffer pools some offset programs keep against reversals. It pays for a remedy without changing who answers for the harm.
+
+Conservativeness
+: When evidence is uncertain, the uncertainty counts against the party that would benefit: grants are narrowed or held before the job, and claims are left unresolved afterward. Borrowed from greenhouse-gas accounting.
+
+## During the job
+
+Gate
+: A check outside the agent that allows or refuses an action, such as a purchase over the fare cap. A deterministic gate applies fixed rules the same way every time. The [café date check](/cases/cafe-gate.qmd) can stop an edit or find nothing to stop; it never authorizes one.
+
+Warrant
+: The short reason an assistant attaches to an action it requests: in the repair-café tests, when the notice was sent, which session and what evidence, and any unresolved conflict. A tool can check that the fields are filled in. Whether the reason holds is a separate question. See [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd).
+
+Near miss
+: An option just outside the grant's hard limits that might still be worth the principal waiving them for, such as a direct flight $18 over the cap. Under the [flight contract's version 0.3](/cases/flight-v03.qmd), the agent must present a near miss when its price premium falls within the value of its advantages.
+
+## After the job
+
+Verification
+: What an independent reviewer can establish afterward, from the records, against the criteria. **In software, "verification" often means a formal proof that code meets its specification.** Here it means what it means in greenhouse-gas and financial assurance: a reviewer who didn't do the work examines the evidence and reaches a conclusion. See [VERIFY-001](/cases/verify-001.qmd).
+
+Authorization and fulfillment
+: Two claims a verifier checks together. Authorization: every action fell within the authority in force when it was taken. Fulfillment: every eligible request reached a confirmed outcome or was escalated in time to someone who could act. A gate that refuses everything passes the first and fails the second.
+
+Undecidable
+: A claim the records can't settle either way, because essential evidence is missing. A legitimate finding, not a failure to try. After Yue Zhao and colleagues.
+
+Materiality
+: Whether an error matters enough to change a conclusion. In greenhouse-gas verification it is often a threshold on a reported total, with qualitative criteria. Here, a threshold is used where useful, alongside two other questions: does the error expose a flaw in a shared control, and what was the affected person owed? A $1 breach of a fare cap can matter a great deal on either count.
+
+Limited and reasonable assurance
+: Two levels of conclusion under ISAE 3000. Limited assurance says nothing has come to the practitioner's attention suggesting a claim is wrong; reasonable assurance says positively that it is right, and needs more evidence. Here they map onto the bounded and consequential tiers.
+
+Accreditation
+: An independent body's confirmation that a verifier is competent and impartial for a defined scope of work. A verifier accredited for one kind of job isn't thereby qualified for another. Borrowed from how greenhouse-gas verification bodies are accredited.
+
+Registry
+: A record of grants and their state across systems: active, narrowed, spent or revoked. Borrowed from the registries that track offset projects and retire credits.
+
+## In the tests
+
+Fixture and mutation check
+: A fixture is a constructed test case with its expected answer, written before the code it tests. A mutation check breaks one rule of the code at a time to confirm that some fixture fails; if none does, that rule is untested. Used for both the [café](/cases/cafe-gate.qmd) and [flight](/cases/flight-v03.qmd) gates.

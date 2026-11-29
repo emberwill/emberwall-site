@@ -7,7 +7,7 @@ I’m Will Brooke. I work on greenhouse-gas reporting and verification as a regu
 
 This site is where I ask a related question about AI agents. If I give an agent authority to do a job on someone else’s behalf, what do I need to establish before it acts? Afterward, what can the person affected find out about what happened, and if something doesn't go as planned, who can put it right?
 
-The working note, [Assuring one delegation](notes/delegation-assurance/index.qmd), sets out the proposal, and the [Tests](cases/index.qmd) page summarizes the small experiments behind it.
+The working note, [Assuring one delegation](notes/delegation-assurance/index.qmd), sets out the proposal, and the [Tests](cases/index.qmd) page summarizes the small experiments behind it. [Versions and records](records.qmd) lists what is frozen and citable, and [Help wanted](help.qmd) lists where I could use help.
 
 Separately, I've made a small text game, [Off Script](off-script.qmd), about meeting strangers as equals: the everyday version of the same questions about standing and accountability.
 

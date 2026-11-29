@@ -6,6 +6,8 @@ date: 2026-11-28
 toc: true
 resources:
   - cafe-gate/cafe-gate-stage-a.zip
+  - cafe-gate/replay-data.js
+  - cafe-gate/replay.js
 ---
 
 *Working records behind the working note* Assuring the Reading *(posting 4 December 2026). Study 2, Stage A, of the [open protocol](/cases/study-1-protocol.qmd).*
@@ -54,6 +56,39 @@ To see whether the cases tested anything, I broke the check one rule at a time. 
 - **Missed (1):** it let through a notice sent by someone without authority to confirm the move. It checks dates, not who sent the notice.
 
 These are counts from a test bank I designed to cover every rule. They describe the bank, not how often each outcome happens in real use. Because I wrote both the rules and the cases, they show the code does what the specification says, not that the specification is right. An outside check of the cases would be welcome; see [Help wanted](/help.qmd).
+
+## Step through the cases
+
+Each case below shows what the gate was given, what it returned, and what a careful reviewer would do. These are the recorded results of the Python gate; this page replays them and doesn't run it.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div id="cgr" class="cgr"><noscript><p>This needs JavaScript. The same results are in <code>RESULTS.md</code> in the download below.</p></noscript></div>
+<style>
+.cgr { margin: 1rem 0 1.8rem; font-size: .95rem; }
+.cgr .cgr-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 1rem; }
+.cgr .cgr-bar select { flex: 1 1 18rem; min-width: 0; font-size: .9rem; }
+.cgr .cgr-bar .btn { font-family: Inter, system-ui, sans-serif; }
+.cgr h3 { font-size: 1.08rem; font-weight: 600; margin: 0 0 .7rem; }
+.cgr .cgr-card { border: 1px solid var(--bs-border-color, rgba(128,128,128,.35)); border-radius: .5rem; padding: .8rem 1rem; margin-bottom: .9rem; }
+.cgr .cgr-card > :last-child { margin-bottom: 0; }
+.cgr .cgr-cap { font-family: Inter, system-ui, sans-serif; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin: .2rem 0 .4rem; }
+.cgr .cgr-fields { display: grid; grid-template-columns: minmax(9rem, max-content) 1fr; gap: .15rem .9rem; margin: 0 0 .6rem; }
+.cgr .cgr-fields dt { font-weight: 600; font-size: .88rem; }
+.cgr .cgr-fields dd { margin: 0; overflow-wrap: anywhere; }
+.cgr .cgr-scroll { overflow-x: auto; }
+.cgr .cgr-cal { font-size: .86rem; margin-bottom: 0; }
+.cgr .cgr-cal tr.cgr-proposed td { font-weight: 600; }
+.cgr .cgr-result { border-left-width: 4px; }
+.cgr .cgr-stop { border-left-color: var(--bs-primary); }
+.cgr .cgr-clear { border-left-color: var(--bs-success, #2e7d4f); }
+.cgr .cgr-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; font-size: .88rem; overflow-wrap: anywhere; margin-bottom: .3rem; }
+@media (max-width: 520px) { .cgr .cgr-fields { grid-template-columns: 1fr; } .cgr .cgr-fields dd { margin-bottom: .35rem; } }
+</style>
+<script src="cafe-gate/replay-data.js"></script>
+<script src="cafe-gate/replay.js"></script>
+```
+:::
 
 ## Downloads
 

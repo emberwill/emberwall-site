@@ -12,6 +12,8 @@ Source for [emberwall.net](https://emberwall.net), working notes by Will Brooke.
 | `cases/index.qmd` | Tests: the small experiments behind the note |
 | `reading.qmd` | Reading: the sources behind the notes and what was taken from each |
 | `help.qmd` | Help wanted: the places Will could use outside help, shortest first |
+| `records.qmd` | Versions and records: what is frozen and citable, what is live, and how versions work |
+| `glossary.qmd` | Glossary: the borrowed assurance terms and what they mean here |
 | `cases/calendar-review.qmd` | The calendar-review walkthrough; its script and styles are in `cases/calendar-review/` |
 | `cases/study-1-protocol.qmd` | The open Study 1 protocol and Study 2 specification behind the walkthrough |
 | `cases/cafe-gate.qmd` | The café date check (Study 2, Stage A); its records are a zip in `cases/cafe-gate/` |

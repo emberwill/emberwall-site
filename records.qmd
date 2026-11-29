@@ -1,0 +1,58 @@
+---
+title: "Versions and records"
+description: "What on this site is frozen and citable, what is live and still changing, and how versions work."
+toc: true
+---
+
+Some things here are fixed: a note version deposited on Zenodo, a frozen protocol, a hashed set of test records. Others are live and still changing. This page says which is which, so you can tell what to cite and what to check again later.
+
+## How versions work
+
+- **Notes** keep one web address. Each version is dated and numbered under the title, and each posted version is deposited on Zenodo as a frozen copy with its own DOI.
+- **Corrections** go in dated addenda or a new version, never as silent edits to a frozen record.
+- **Test records** are posted unmodified, with SHA-256 hashes, so a copy can be checked against what was frozen.
+- **Live pages** say so, and their material versions are named on the page.
+
+## Frozen and citable
+
+### Working notes
+
+| Note | Version | Date | DOI |
+| --- | --- | --- | --- |
+| [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) | 0.1 | 13 November 2026 | [10.5281/zenodo.24200916](https://doi.org/10.5281/zenodo.24200916) |
+| [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.2 | 21 November 2026 | [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316) |
+| [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd) | 0.1 | 27 November 2026 | [10.5281/zenodo.24564025](https://doi.org/10.5281/zenodo.24564025) |
+
+### Protocols, specifications and templates
+
+| Record | Version | Date | Notes |
+| --- | --- | --- | --- |
+| [Delegation contract template](/contract.qmd) | 0.1 | 14 November 2026 | Generic template, first written for the flight test |
+| [Study 1 protocol and Study 2 specification](/cases/study-1-protocol.qmd) | 1.0 | 28 November 2026 | Open; the main-study case bank isn't written yet |
+| [Café gate, Stage A](/cases/cafe-gate.qmd) | spec 1.1 | 28 November 2026 | Six marked changes from protocol 1.0 |
+| [Flight contract, §§8, 10 and 16.1](/cases/flight-v03.qmd) | 0.3 | in effect from 24 November 2026 | For delegations issued under 0.3; alters no 0.2 finding |
+
+### Test records
+
+| Record | SHA-256 |
+| --- | --- |
+| [Café gate records (zip)](/cases/cafe-gate.qmd#downloads) | `52573602bb572317869ad5b9b8a1dbf05db08f4d89e79799ce3c82e51f774e9a` |
+| [Flight contract 0.3 records (zip)](/cases/flight-v03.qmd#about-the-downloads) | `94cc3bfa493636492d94d83385ab46491177dc1f9b92e2c469349f5786b662fe` |
+| [VERIFY-001 packet (zip)](/cases/verify-001.qmd) | `2321c15f1454c816563465a0f64cb32bb1dc379897a1867b6c40cf7249b66932` |
+| VERIFY-001 answer key, to be published 11 December 2026 (or 15 January 2027 if the round is extended) | `b91b98aaccefbb88be8cd52f44520b9d7b71cd49072ef083eb6ff02e691f3948` |
+
+## Live and still changing
+
+| Page | What to know |
+| --- | --- |
+| [Calendar-review walkthrough](/cases/calendar-review.qmd) | Material version web-v1.0. Visitors who choose to share send anonymous choices to a Google Sheet. |
+| [Help wanted](/help.qmd) | Open requests change as they close. |
+| [Reading](/reading.qmd) and [Glossary](/glossary.qmd) | Updated as notes go up. |
+| [Off Script](/off-script.qmd) | An early version of a text game, separate from the delegation work. |
+
+## Planned
+
+- *Assuring the Reading*, a working note, posting 4 December 2026.
+- *Weather, governed*, a case paper on the weather trial, planned for 11 December 2026.
+
+Dates for planned notes can move. Each becomes citable once it is posted and deposited.

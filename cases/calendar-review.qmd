@@ -9,6 +9,8 @@ resources:
   - calendar-review/walkthrough.css
 ---
 
+*If you might take part in the [review pilot](/help.qmd#pilot), please do that first: trying these cases would rule you out of it.*
+
 ```{=html}
 <link rel="stylesheet" href="calendar-review/walkthrough.css">
 <div id="crw" class="crw">

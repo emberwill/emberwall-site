@@ -4,15 +4,31 @@ description: "Ways to help test these ideas, from four minutes to a full study."
 toc: true
 ---
 
-The work on this site gets better when someone who didn't build it takes a look. These are the places I could use help right now, shortest first. Each says who it suits and how to take part. Questions are welcome at [will@emberwall.net](mailto:will@emberwall.net), and I'll name anyone who helps only if they'd like me to.
+The work on this site gets better when someone who didn't build it takes a look. These are the places I could use help right now, shortest first, except the pilot, which comes first because the walkthrough below would rule you out of it. Each says who it suits and how to take part. Questions are welcome at [will@emberwall.net](mailto:will@emberwall.net), and I'll name anyone who helps only if they'd like me to.
+
+## Review six calendar edits with me · 25–30 minutes {#pilot}
+
+*Please read this one first. It suits adults who routinely manage email and calendars, at work, in administration or for a volunteer group. Registering interest now; sessions start once the new cases are ready.*
+
+This is a small pilot of the [study protocol](/cases/study-1-protocol.qmd) below. You review six fictional proposed calendar edits prepared by an assistant, decide for each whether to authorize it, hold it for clarification or reject it, and say in a sentence which detail in the record supports your choice. A short conversation about what felt clear or confusing follows. I'll arrange the time and format with you.
+
+**You can't take part if you have tried the calendar-review walkthrough below, read the working note *Assuring the Reading*, or took part in the earlier four-reader calendar exercise.** Seeing the cases or the reasoning first changes how you read them. If you've done any of those, a friend or colleague who hasn't would be welcome instead.
+
+Before we start, you'll get a short note on what is recorded (your decisions, your written reasons, confidence, timing and which parts of the record you open) and how it may be used. It's unpaid and voluntary, you can stop at any time, and I'll quote you only if you agree, by initials. [Register interest](mailto:will@emberwall.net?subject=Calendar%20review%20pilot)
 
 ## Review three calendar edits · about 4 minutes
 
-*Suits anyone.*
+*Suits anyone, except people who might take part in the pilot above: please do that first.*
 
 A calendar assistant has prepared three room changes for community organizers. None has been applied yet. For each, you decide whether it should go ahead, be held for a question, or be declined, and pick the reason that best matches yours. At the end you see the answer key and what a simple mechanical check would have said. You can take part with or without sharing your anonymous choices.
 
 [Try the walkthrough](/cases/calendar-review.qmd){.btn .btn-primary .no-external}
+
+## Send a near-miss case · 5 minutes {#near-miss}
+
+*Suits anyone who has seen an assistant, agent or automated process do what its instructions said and still miss what was meant.*
+
+The cases on this site are made up. Real ones are better. If you've seen a delegated job follow the letter of its instructions while getting the intent, the scope or the timing wrong, I'd like to hear about it. The email link opens a short template. Please leave out names and anything that would identify other people; a rough description is enough. [Send a case](mailto:will@emberwall.net?subject=Near-miss%20case&body=What%20was%20delegated%2C%20and%20to%20what%20kind%20of%20tool%20or%20agent%3A%0A%0AWhat%20the%20instructions%20said%20%28paraphrase%20is%20fine%29%3A%0A%0AWhat%20the%20agent%20did%3A%0A%0AWhy%20that%20wasn%27t%20what%20was%20meant%2C%20or%20what%20it%20missed%3A%0A%0AMay%20I%20describe%20it%20in%20a%20working%20note%2C%20without%20identifying%20you%3F%20%28yes/no%29%0A)
 
 ## Verify one delegation · VERIFY-001 · about 20 minutes
 
@@ -25,6 +41,14 @@ An AI agent was given authority to update one number in a synthetic weather repo
 *Suits someone who has worked as a verifier, for example of greenhouse-gas statements under ISO 14064-3.*
 
 In the [flight-booking test](/cases/index.qmd#flight-booking-flight-dce-001), a panel of models reviewed 17 case packets and I made the final calls. Nobody independent of me has checked that work. I'd like to set up a 20-minute call in which you look at the evidence on a case, ideally before you see the models' conclusions or mine, and tell me what you would conclude and what you would need to see. [Email me](mailto:will@emberwall.net?subject=Flight%20case%20verification) to find a time.
+
+## Define a small task before handing it over · 20–30 minutes {#hand-it-over}
+
+*Suits adults with one small, everyday, non-sensitive task they'd genuinely like help with. Registering interest now; sessions start once the study protocol is frozen.*
+
+For the next working note, *Before You Hand It Over*, I want to see what happens when a real person, not a scripted one, tries to turn a messy request into instructions an AI assistant could act on. Bring a task you actually want help scoping: ordering food for a group, booking something, sorting a folder. In a session capped at 30 minutes, you talk it through in plain language, read the instructions that come out, flag anything missing or added without your agreement, and answer four short questions about how it went.
+
+Before you agree to anything, you'll get an information sheet saying which AI service will see the conversation, how long I'll keep the transcript, and what happens to it afterward. Please don't bring anything confidential, anyone else's personal details, or passwords. I'll quote you only if you agree. [Register interest](mailto:will@emberwall.net?subject=Hand%20it%20over%20tryout)
 
 ## Review a disclosure case · DISC-001 · a longer read
 
