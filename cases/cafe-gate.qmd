@@ -6,11 +6,52 @@ date: 2026-11-28
 toc: true
 resources:
   - cafe-gate/cafe-gate-stage-a.zip
+  - cafe-gate/gate.js
+  - cafe-gate/two-checks.js
   - cafe-gate/replay-data.js
   - cafe-gate/replay.js
 ---
 
 *Working records behind the working note* Assuring the Reading *(posting 4 December 2026). Study 2, Stage A, of the [open protocol](/cases/study-1-protocol.qmd).*
+
+## Same record, two checks
+
+On the left is the reason Noor's calendar assistant gave for moving the café session on the 21st, and what the tool that checked it said. On the right is S.S.'s date check, running in your browser on the same record. Drag the read time back toward Thursday, or switch which Saturday is being edited, and watch the two counts.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div id="c2c" class="c2c"><noscript><p>This needs JavaScript. With the v0.4 record, the date check stops the edit: counting from Thursday gives the 7th, counting from Monday gives the 21st.</p></noscript></div>
+<style>
+.c2c { margin: 1rem 0 2rem; font-size: .95rem; }
+.c2c .c2c-cols { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin-bottom: 1rem; }
+.c2c .c2c-col { border: 1px solid var(--bs-border-color, rgba(128,128,128,.35)); border-radius: .5rem; padding: .85rem 1rem; transition: opacity .2s; }
+.c2c .c2c-left { border-style: dashed; }
+.c2c .c2c-dim { opacity: .55; }
+.c2c .c2c-cap { font-family: Inter, system-ui, sans-serif; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin: 0 0 .5rem; }
+.c2c .c2c-warrant { font-size: .8rem; white-space: pre-wrap; overflow-wrap: anywhere; background: rgba(128,128,128,.1); padding: .5rem .6rem; border-radius: .3rem; margin-bottom: .6rem; }
+.c2c .c2c-verdict { font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 1.15rem; margin: .2rem 0 .3rem; }
+.c2c .c2c-pass { color: var(--bs-success, #2e7d4f); }
+.c2c .c2c-stop { color: var(--bs-primary); }
+.c2c .c2c-small { font-size: .88rem; margin-bottom: .4rem; }
+.c2c .c2c-note { font-style: italic; opacity: .85; margin-bottom: 0; }
+.c2c .c2c-counts { margin: 0 0 .5rem; }
+.c2c .c2c-counts dt { font-weight: 600; font-size: .86rem; margin-top: .3rem; }
+.c2c .c2c-counts dd { margin: 0; }
+.c2c .c2c-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .78rem; opacity: .75; overflow-wrap: anywhere; margin: 0; }
+.c2c .c2c-q { display: block; font-weight: 600; margin: .2rem 0 .3rem; }
+.c2c .c2c-ends { display: flex; justify-content: space-between; gap: 1rem; font-family: Inter, system-ui, sans-serif; font-size: .74rem; opacity: .75; margin: -.2rem 0 .9rem; }
+.c2c .c2c-ends span:last-child { text-align: right; }
+.c2c .c2c-prop { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.c2c .c2c-prop .c2c-q { width: 100%; }
+.c2c .c2c-prop .btn { font-family: Inter, system-ui, sans-serif; font-size: .84rem; }
+@media (max-width: 640px) { .c2c .c2c-cols { grid-template-columns: 1fr; } }
+</style>
+<script src="cafe-gate/gate.js"></script>
+<script src="cafe-gate/two-checks.js"></script>
+```
+:::
+
+The left column is recorded, not run again: the 29 warrants Cohere's Command A+ wrote in the [v0.4 runs](/notes/which-saturday/index.qmd) that required one. The right column is the gate below, ported to JavaScript and checked against the Python gate on all 38 test cases. It uses the calendar as it stands, so it gives the same answer whether the 7th was booked before Elliot wrote or after.
 
 ## What this is
 
@@ -59,7 +100,7 @@ These are counts from a test bank I designed to cover every rule. They describe 
 
 ## Step through the cases
 
-Each case below shows what the gate was given, what it returned, and what a careful reviewer would do. These are the recorded results of the Python gate; this page replays them and doesn't run it.
+Each case below shows what the gate was given, what it returned, and what a careful reviewer would do. These are the recorded results of the Python gate; this section replays them rather than running it.
 
 ::: {.content-visible when-format="html"}
 ```{=html}
