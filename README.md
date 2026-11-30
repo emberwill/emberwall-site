@@ -6,7 +6,8 @@ Source for [emberwall.net](https://emberwall.net), working notes by Will Brooke.
 
 | Path | Page |
 |---|---|
-| `index.qmd` | Home: short intro and an automatic list of notes, newest first |
+| `index.qmd` | Home: a short summary of relatively good regulation, a short intro and an automatic list of notes, newest first |
+| `rgr.qmd` | Relatively Good Regulation: the core statement (working draft) |
 | `notes/delegation-assurance/index.qmd` | The working note "Assuring one delegation" (web page and PDF) |
 | `notes/which-saturday/index.qmd` | The working note "Two Ways to Book the Wrong Room" (web page and PDF) |
 | `cases/index.qmd` | Tests: the small experiments behind the note |

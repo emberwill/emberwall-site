@@ -11,6 +11,10 @@ toc: false
 page-layout: article
 ---
 
+**Relatively good regulation.** Good regulation lets people take on consequential work without asking everyone else to carry the risks on faith. Whoever sets a job in motion should check that every decision in it is theirs to hand over. Anyone the job affects should know whose door to knock on. And whoever makes the rules owes the people those rules affect the same kind of account. [Read the statement](rgr.qmd)
+
+---
+
 I work on greenhouse-gas reporting and verification as a regulator. This site is where I ask a related question about AI agents: when an agent acts on someone else’s behalf, what makes that delegation checkable—from setting the terms, to catching errors mid-job, to verifying what happened afterward?
 
 Each note is dated and versioned. The [Tests](cases/index.qmd) page summarizes the small experiments behind the notes. To get new notes by email, subscribe to [Ember Notes](https://buttondown.com/Willember).

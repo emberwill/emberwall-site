@@ -45,6 +45,7 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 
 | Page | What to know |
 | --- | --- |
+| [Relatively Good Regulation](/rgr.qmd) | Core statement, working draft v0.2 (30 November 2026). Revised after first-reader interviews; not yet deposited. |
 | [Calendar-review walkthrough](/cases/calendar-review.qmd) | Material version web-v1.0. Visitors who choose to share send anonymous choices to a Google Sheet. |
 | [Help wanted](/help.qmd) | Open requests change as they close. |
 | [Reading](/reading.qmd) and [Glossary](/glossary.qmd) | Updated as notes go up. |

@@ -1,0 +1,20 @@
+---
+title: "Relatively Good Regulation"
+author: "Will Brooke"
+date: 2026-11-30
+version: "0.2"
+description: "Good regulation lets people take on consequential work without asking everyone else to carry the risks on faith. A short statement of what that asks of whoever sets a job in motion, whoever runs it, and whoever makes the rules."
+toc: false
+---
+
+::: {.note-meta}
+Core statement · working draft v0.2 · 30 November 2026
+:::
+
+Good regulation lets people take on consequential work without asking everyone else to carry the risks on faith. You might be the one giving someone a job today, and you’ll be the one living with the consequences of someone else’s decision tomorrow. Before you set a job in motion, ask whether every decision in it is yours to hand over. If the tables were turned and you were the one carrying the risk, would you expect to be asked first, or at least to know who had the right to decide for you? If a decision isn’t yours to make, narrow the job, ask whoever can authorize it and wait for their go-ahead, or stop.
+
+If someone else’s worker or agent does a job that affects you, you should know whose door to knock on. The person or organization that put them to work owes you an answer in enough time to matter, reasons you can challenge, and any remedy due. They should keep enough of a record for someone else to check what was authorized, what was done, and when. Their duty to answer you survives a gap in the evidence. If an airline fixes your booking five minutes after your flight takes off, you’re still standing at the gate. The airline can tell you what it knows, what it can’t establish, and what it can make right.
+
+Some obligations outlive the activity that creates them, and sometimes even the operator. Before the work starts, it should be clear who will see those obligations through and how they’ll pay for it. This is why pipeline companies can be required to set aside money while their lines are earning revenue, to pay for eventual closure and ongoing monitoring. Providing for tomorrow’s obligations is part of what makes it reasonable to permit an activity today. Where money can’t put a harm right, permission to start should also depend on whether the operator can prevent or contain it.
+
+Making rules is also an exercise of authority. Regulation is “relatively good” when it is proportionate to what is at stake and open to revision as evidence changes. It must do better than realistic alternatives, including no rule at all. Whoever makes a rule owes those it affects an account of what harm it is expected to prevent, what legitimate work it enables or holds up, and who bears its cost. The people who rely on the rule and those it burdens should be able to ask how it has worked and challenge it. They should have a door to knock on too, with someone behind it who has the power to change the rule.
