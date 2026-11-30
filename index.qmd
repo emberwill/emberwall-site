@@ -13,8 +13,4 @@ page-layout: article
 
 What makes it reasonable to let work go ahead when other people will have to live with the consequences? I’ve set out my answer in four paragraphs on [*Relatively Good Regulation*](rgr.qmd). The working notes below explore parts of that question through jobs small enough to follow from start to finish, right down to which flight an assistant was authorized to book.
 
----
-
-I work on greenhouse-gas reporting and verification as a regulator. In these notes I ask a related question about AI agents: when an agent acts on someone else’s behalf, what makes that delegation checkable—from setting the terms, to catching errors mid-job, to verifying what happened afterward?
-
 Each note is dated and versioned. The [Tests](cases/index.qmd) page summarizes the small experiments behind the notes. To get new notes by email, subscribe to [Ember Notes](https://buttondown.com/Willember).
