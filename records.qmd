@@ -21,9 +21,9 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 | --- | --- | --- | --- |
 | [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) | 0.1 | 13 November 2026 | [10.5281/zenodo.24200916](https://doi.org/10.5281/zenodo.24200916) |
 | [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.2 | 21 November 2026 | [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316) |
-| [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.3 | 4 December 2026 | [10.5281/zenodo.RESERVE-DOI-TW03](https://doi.org/10.5281/zenodo.RESERVE-DOI-TW03) |
+| [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.3 | 4 December 2026 | [10.5281/zenodo.24753098](https://doi.org/10.5281/zenodo.24753098) |
 | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd) | 0.1 | 27 November 2026 | [10.5281/zenodo.24564025](https://doi.org/10.5281/zenodo.24564025) |
-| [*Assuring the Reading*](/notes/assuring-the-reading/index.qmd) | 0.1 | 4 December 2026 | [10.5281/zenodo.RESERVE-DOI-ATR](https://doi.org/10.5281/zenodo.RESERVE-DOI-ATR) |
+| [*Assuring the Reading*](/notes/assuring-the-reading/index.qmd) | 0.1 | 4 December 2026 | [10.5281/zenodo.24753350](https://doi.org/10.5281/zenodo.24753350) |
 
 ### Protocols, specifications and templates
 

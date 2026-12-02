@@ -28,9 +28,9 @@ format:
 
 ::: {.note-meta}
 Working note · version 0.1 · 4 December 2026 · follows [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd) [· [PDF](assuring-the-reading.pdf)]{.content-visible when-format="html"}
-[[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.RESERVE-DOI-ATR.svg)](https://doi.org/10.5281/zenodo.RESERVE-DOI-ATR)]{.content-visible when-format="html"}
+[[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753350.svg)](https://doi.org/10.5281/zenodo.24753350)]{.content-visible when-format="html"}
 [\
-DOI: [10.5281/zenodo.RESERVE-DOI-ATR](https://doi.org/10.5281/zenodo.RESERVE-DOI-ATR)]{.content-visible unless-format="html"}
+DOI: [10.5281/zenodo.24753350](https://doi.org/10.5281/zenodo.24753350)]{.content-visible unless-format="html"}
 :::
 
 Reading the warrants from my repair café experiment, I found this pair. Each accompanied a request to change the room for the same session.
