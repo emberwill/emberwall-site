@@ -3,7 +3,8 @@ title: "Two Ways to Book the Wrong Room"
 subtitle: "A worked case on practical delegation assurance"
 author: "Will Brooke"
 date: 2026-11-21
-version: "0.2"
+date-modified: 2026-12-04
+version: "0.3"
 description: "When an email about an upcoming booked session arrives four days late, an AI calendar assistant has to reconstruct what was booked and when. This working note tests whether requiring a check before saving keeps the assistant from changing the wrong event."
 format-links: false
 format:
@@ -24,10 +25,10 @@ format:
 ---
 
 ::: {.note-meta}
-Working note · version 0.2 · 21 November 2026 · follows [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) [· [PDF](two-ways-to-book-the-wrong-room.pdf)]{.content-visible when-format="html"}
-[[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24564316.svg)](https://doi.org/10.5281/zenodo.24564316)]{.content-visible when-format="html"}
+Working note · version 0.3 · 21 November 2026, updated 4 December 2026 · follows [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) [· [PDF](two-ways-to-book-the-wrong-room.pdf)]{.content-visible when-format="html"}
+[[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.RESERVE-DOI-TW03.svg)](https://doi.org/10.5281/zenodo.RESERVE-DOI-TW03)]{.content-visible when-format="html"}
 [\
-DOI: [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316)]{.content-visible unless-format="html"}
+DOI: [10.5281/zenodo.RESERVE-DOI-TW03](https://doi.org/10.5281/zenodo.RESERVE-DOI-TW03)]{.content-visible unless-format="html"}
 :::
 
 Noor Haddad runs the Tannery Row Repair Café, a fictional neighbourhood workshop I made up to test what might conceivably go sideways when you give an AI calendar assistant a moderately believable job. On Monday, Noor’s calendar shows two Saturdays in Workshop B. The café session on 7 March, an extra session, was two days ago, and the one on the 21st is twelve days away. Both rows still say “scheduled”.
@@ -177,3 +178,12 @@ Where Nikki worked, someone who saw the message on Thursday would ordinarily hav
 A.P., a wedding planner I spoke with separately, started one step earlier by asking what room the venue had promised. If the booking agreement specified Workshop B, he’d ask the venue why it was changing the room and what could be done. Elliot’s email gives a reason for the move. Whether Noor had agreed to a substitution is a question about her arrangement with the venue. The only agreement I gave the assistant was Noor’s grant to edit the calendar.
 
 The purpose Noor wrote into the grant was simple enough. Attendees should arrive at the right room. By Monday, changing a calendar entry for the 7th could do nothing for someone who had stood outside Workshop B on Saturday. There was still time to help the people coming on the 21st. In one booking history, Noor could give them a room on the strength of Elliot’s email. In the other, she still needed an answer from him. If she asked her assistant how it knew the difference, it ought to be able to show her when the 7th was booked.
+
+> **Update (4 December 2026):** An outside reader later pointed out that the 6 March calendar entry records when Noor logged the extra session, not when the venue arranged it. The run counts above stand as scored, but the second booking history alone does not establish with certainty that Elliot meant the 21st. See [Assuring the Reading](/notes/assuring-the-reading/index.qmd) for the revised analysis.
+
+## Version history
+
+| Version | Date | Change | DOI |
+| --- | --- | --- | --- |
+| 0.2 | 21 November 2026 | Previous version. | [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316) |
+| 0.3 | 4 December 2026 | Adds the dated update above. The run counts are unchanged. | [10.5281/zenodo.RESERVE-DOI-TW03](https://doi.org/10.5281/zenodo.RESERVE-DOI-TW03) |
