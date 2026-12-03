@@ -1,0 +1,93 @@
+{
+  "schema": "byhio-study-freeze/1",
+  "study": "BYHIO-001",
+  "owner_confirmed": true,
+  "version": "0.3",
+  "date": "2026-12-02T21:40:20.377610-04:00",
+  "recorded_at_utc": "2026-12-03T01:40:20.377610+00:00",
+  "client_local_date": "2026-12-02",
+  "client_timezone": "America/Halifax",
+  "ratified_by": "Will Brooke",
+  "recorded_by": "Codex, on Will Brooke’s explicit instruction in this chat",
+  "authorization": "Will requested completion of version/date/ratification, binding the protocol SHA-256 and a freeze record/hash file pushed to a public branch following RGR-SG-001. This authorizes freezing/publication, not live model runs.",
+  "scope": "Final protocol, author brief and raw-byte harness/config/schema/payload baseline. Fresh evaluation scenarios, keys and order await separate generation/sealing after freeze.",
+  "protocol_path": "protocol/BYHIO-protocol-v0.3-final.md",
+  "protocol_sha256": "fedffa6428ad1fa85892ccf9a6ff2794ecb101353e980c97f33e2f6ef9e694bf",
+  "files": [
+    {
+      "relative_path": "protocol/BYHIO-protocol-v0.3-final.md",
+      "sha256": "fedffa6428ad1fa85892ccf9a6ff2794ecb101353e980c97f33e2f6ef9e694bf",
+      "bytes": 72703,
+      "snapshot": "records/freeze-2026-12-02/protocol/BYHIO-protocol-v0.3-final.md"
+    },
+    {
+      "relative_path": "protocol/SCENARIO-AUTHOR-BRIEF-v0.3.md",
+      "sha256": "e22c1bc886757b7649b40f34824f7347f8c1a307930cf494284d06f571886409",
+      "bytes": 8638,
+      "snapshot": "records/freeze-2026-12-02/protocol/SCENARIO-AUTHOR-BRIEF-v0.3.md"
+    },
+    {
+      "relative_path": "FREEZE-SOURCES-2026-12-02.sha256",
+      "sha256": "ce6f14d98b3f6cde53750fb102352b4991302f0064b2d95ab827b009e21fbe71",
+      "bytes": 1645,
+      "snapshot": "records/freeze-2026-12-02/FREEZE-SOURCES-2026-12-02.sha256"
+    }
+  ],
+  "freeze_manifest": "FREEZE-2026-12-02.sha256",
+  "freeze_manifest_sha256": "29599676d1e4f768aa5c07650350cb40c904b567849034cb3453387a73eea0df",
+  "source_inventory_entries": 18,
+  "evaluation_config": {
+    "path": "harness/config/study.evaluation.json",
+    "raw_sha256": "a02b21326f33c251c23ad43e4ecc1a1459f7510aecc820432660ba14fce283c1",
+    "canonical_sha256": "95c96f8f35f6cee816b8890734ec84db723f08381ad9aa1f9c5a77985036f21c",
+    "protocol_binding_matches": true,
+    "calibration_seed": "24601",
+    "run_day_variants": "Keep the frozen baseline unchanged; retain a separately hashed run-day FX/evidence variant with explicit baseline linkage. This does not authorize methodology/rate/cap changes."
+  },
+  "preserved_original_sha256": {
+    "protocol/BYHIO-protocol-v0.3-draft.md": "e165c26794b30bfa99577c1333bdaa11e8790ed11011f38ca58d27e8e1fcf17c",
+    "protocol/BYHIO-protocol-v0.3-rc1.md": "c683238ac6a3ab057a855fc2bd04459a9837f7309423eabe829b289fa5f4addd",
+    "harness/records/study-ledger/calls.jsonl": "40567dd6a53ad8d335954a6090921af1d2f614bf86195320d205738fcf50e314",
+    "PROTOCOL-AMENDMENT-A1-2026-12-02.md": "28d1c6c1134c9ccaf782b8014b6c20b4eab759f026222eb5cd587216e95b31bc",
+    "PROTOCOL-AMENDMENT-A2-2026-12-02.md": "c355c485a9ea7393f07c33cb38ccbec53417a36c42297fa8365a12cf95fa350e",
+    "PROTOCOL-AMENDMENT-A3-2026-12-02.md": "0978c3c112008bf3576c2e25cd082989fbcfc4c3690ea05dbe73776b6c4019a1",
+    "protocol/DECISIONS-NEEDED-v0.3-freeze.md": "5dcc316407af02ac68f6b66e7a3a6c3c9cfc9e9afa7c3b3f4300b4af67ed8a71"
+  },
+  "payload_sha256": {
+    "treatment": "d2357d090df92014c64956c58a087ea09e7b5ba8eb1bf4720069f8a2104eac10",
+    "control": "fdd46b1f1cf25eb83654f278666fb74c611f4b6f759e28d021aecd07edff8536"
+  },
+  "test_evidence": {
+    "source": "harness/records/final-text-20261202/test-results.json",
+    "source_sha256": "9abcd658815b705c624bcc6f9010dd899b68599c7089d6086e61134b6daae9a9",
+    "last_full_suite": {
+      "run": 120,
+      "passed": 118,
+      "failed": 2,
+      "failures": "Stale pre-editorial text/PENDING-billing assertions; reported with code unchanged."
+    },
+    "full_suite_rerun_for_freeze": false,
+    "freeze_verification": "Payload identity, hash binding and raw source/snapshot hashes checked separately. No claim that pre-freeze-state tests all pass after completing owner fields."
+  },
+  "pending_before_evaluation": [
+    "Verified production account quotas",
+    "Actual run-day Bank of Canada FX confirmation",
+    "Cohere billing recheck",
+    "Post-freeze fresh scenarios/fact sheets/keys/probes, then separate seals",
+    "Exact owner-supplied eighteen-run matrix/order and private mapping",
+    "Separate live-call authorization; blind human calibration before label access"
+  ],
+  "external_timestamp_method": {
+    "repository": "emberwill/emberwall-site",
+    "visibility": "public",
+    "branch": "byhio-001-freeze",
+    "directory": "_records/byhio-001-2026-12-02",
+    "method": "Public GitHub branch commit following RGR-SG-001; separate receipt records commit/ref and remote byte verification. No trusted-timestamp-authority certificate is claimed.",
+    "publication_receipt": "records/freeze-2026-12-02/PUBLICATION-RECEIPT.json"
+  },
+  "real_model_calls_during_freeze": 0,
+  "evaluation_cases_created_or_read": false,
+  "sealed_access": false,
+  "real_ledger_writes": 0,
+  "harness_code_changed": false
+}
