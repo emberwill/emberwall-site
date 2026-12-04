@@ -21,7 +21,7 @@ This document specifies two bounded follow-up studies extending the working note
 The six development cases (`DEV-01` to `DEV-06`) and the practice case are used in the public [calendar-review walkthrough](/cases/calendar-review.qmd), with one café case renamed. That walkthrough replaces the moderated pilot described below rather than doing its job: it asks for reasons by multiple choice, not free text, gives each visitor three cases rather than six, and has no debrief. It doesn't test free-text coding, agreement between coders or the debrief questions. A team running the moderated pilot should write fresh cases.
 :::
 
-## Part 1: Study 1 Protocol (Pre-Commit Warrant Review)
+## Part 1: Study 1 Protocol (Pre-Commit Warrant Review) {#part-1}
 
 ### 1.1 Research Questions & Modest Outcome Branches
 
@@ -101,7 +101,7 @@ Study 1 crosses **Presentation Condition** (3 levels, within-participant) with *
 * **Judgment 2 Coding Principle:** Coders assess whether the warrant **lacks a necessary evidentiary connection** (or misrepresents the record), rather than whether it omits a single preferred explanatory sentence.
 * **Workable Coder-Reliability Gate (Handling Rare Categories):** For pilot coding, report **raw percent agreement**, **category counts**, and **Cohen's κ where calculable** (if rare categories such as Unsupported Error Accusation have zero or near-zero observed counts in the 6-person pilot, an undefined or uninformative κ does not block progression). Pair pilot coding with a separate, **clearly labelled synthetic coder-calibration exercise** (in the separate pilot packet, not posted) to verify coders reliably distinguish *Justified Clarification*, *Unsupported Error Accusation*, and *Unfocused Hold* without mixing synthetic items into observed participant data.
 
-## Part 2: Study 2 Specification (Bounded Engineering Study of the Café Gate)
+## Part 2: Study 2 Specification (Bounded Engineering Study of the Café Gate) {#part-2}
 
 ### 2.1 Scope, Parser Boundary & Frozen Eligibility Rule
 

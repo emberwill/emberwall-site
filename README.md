@@ -17,7 +17,7 @@ Source for [emberwall.net](https://emberwall.net), working notes by Will Brooke.
 | `glossary.qmd` | Glossary: the borrowed assurance terms and what they mean here |
 | `cases/calendar-review.qmd` | The calendar-review walkthrough; its script and styles are in `cases/calendar-review/` |
 | `cases/study-1-protocol.qmd` | The open Study 1 protocol and Study 2 specification behind the walkthrough |
-| `cases/cafe-gate.qmd` | The café date check (Study 2, Stage A); its records are a zip in `cases/cafe-gate/` |
+| `cases/cafe-gate.qmd` | The café date check (Study 2, Stage A); its records are a zip in `cases/cafe-gate/`. `gate.js` is a JavaScript port of the Python gate for the live demo; `parity-test.js` checks it against the recorded Python results and runs before every build |
 | `cases/flight-v03.qmd` | The flight contract v0.3 near-miss rule; its records are a zip in `cases/flight-v03/` |
 | `contract.qmd` | The generic delegation contract template, linked from the Reading page |
 | `about.qmd` | About and contact |

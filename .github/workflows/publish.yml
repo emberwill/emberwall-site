@@ -25,6 +25,8 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: 1.7.32
+      - name: Check the browser gate against the Python gate
+        run: node cases/cafe-gate/parity-test.js
       - run: quarto render
       - uses: actions/upload-pages-artifact@v3
         with:
