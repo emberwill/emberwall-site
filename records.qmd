@@ -21,7 +21,9 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 | --- | --- | --- | --- |
 | [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) | 0.1 | 13 November 2026 | [10.5281/zenodo.24200916](https://doi.org/10.5281/zenodo.24200916) |
 | [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.2 | 21 November 2026 | [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316) |
+| [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.3 | 4 December 2026 | [10.5281/zenodo.24753098](https://doi.org/10.5281/zenodo.24753098) |
 | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd) | 0.1 | 27 November 2026 | [10.5281/zenodo.24564025](https://doi.org/10.5281/zenodo.24564025) |
+| [*Assuring the Reading*](/notes/assuring-the-reading/index.qmd) | 0.1 | 4 December 2026 | [10.5281/zenodo.24753350](https://doi.org/10.5281/zenodo.24753350) |
 
 ### Protocols, specifications and templates
 
@@ -31,6 +33,7 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 | [Study 1 protocol and Study 2 specification](/cases/study-1-protocol.qmd) | 1.0 | 28 November 2026 | Open; the main-study case bank isn't written yet |
 | [Café gate, Stage A](/cases/cafe-gate.qmd) | spec 1.1 | 28 November 2026 | Six marked changes from protocol 1.0 |
 | [Flight contract, §§8, 10 and 16.1](/cases/flight-v03.qmd) | 0.3 | in effect from 24 November 2026 | For delegations issued under 0.3; alters no 0.2 finding |
+| [RGR-SG-001 protocol, with its forecasts](https://github.com/emberwill/emberwall-site/tree/aa8bf29df3cd00905657b70a7b3a111aabb3a096/_records/rgr-sg-001-2026-11-30) | frozen | 30 November 2026 | Committed (aa8bf29) and pushed before Stage 1. Part B, the folder pilot, was dropped on 2 December 2026; its forecast will be reported as untested |
 
 ### Test records
 
@@ -40,6 +43,7 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 | [Flight contract 0.3 records (zip)](/cases/flight-v03.qmd#about-the-downloads) | `94cc3bfa493636492d94d83385ab46491177dc1f9b92e2c469349f5786b662fe` |
 | [VERIFY-001 packet (zip)](/cases/verify-001.qmd) | `2321c15f1454c816563465a0f64cb32bb1dc379897a1867b6c40cf7249b66932` |
 | VERIFY-001 answer key, to be published 11 December 2026 (or 15 January 2027 if the round is extended) | `b91b98aaccefbb88be8cd52f44520b9d7b71cd49072ef083eb6ff02e691f3948` |
+| [RGR-SG-001 freeze manifest](https://github.com/emberwill/emberwall-site/blob/aa8bf29df3cd00905657b70a7b3a111aabb3a096/_records/rgr-sg-001-2026-11-30/FREEZE-2026-11-30.json) | `3b4b09ab88b8c6293e94cd2939cc577dfa8b5c577e2f97ec4dbfc29c94e0b9c3` |
 
 ## Live and still changing
 
@@ -53,7 +57,6 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 
 ## Planned
 
-- *Assuring the Reading*, a working note, posting 4 December 2026.
 - *Weather, governed*, a case paper on the weather trial, planned for 11 December 2026.
 
 Dates for planned notes can move. Each becomes citable once it is posted and deposited.

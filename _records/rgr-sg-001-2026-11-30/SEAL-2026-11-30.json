@@ -1,0 +1,19 @@
+{
+  "schema": "rgr-wx002-evaluation-input-seal/1",
+  "recorded_at_utc": "2026-11-30T17:29:34.272244+00:00",
+  "protocol_freeze": "F:\\Workbench\\RGR-SG-001\\FREEZE-2026-11-30.sha256",
+  "protocol_freeze_manifest_sha256": "cbd39793b4de40fa6d68d5fbeb91d638e0d64c6b9e8e687f12df336846b349ec",
+  "build_inventory_sha256": "3f075df5fc6601c827c325ba326b13a5b551703179f8c27f2608ab55a1a50723",
+  "manifest": "F:\\Workbench\\weather_report\\RGR-WX-002\\fresh-eval\\evaluation\\SEAL-2026-11-30.sha256",
+  "manifest_sha256": "c4997585782e50804d8c546a171138e2d0ae73cb504f07c5a3f998b11e2df061",
+  "sealed_files": 31,
+  "fresh_cases": 12,
+  "historical_cases": 9,
+  "stage1_cells": 26,
+  "stage2_cells": 198,
+  "author_package_unchanged": true,
+  "build_unchanged": true,
+  "model_calls_made": 0,
+  "evaluation_run_performed": false,
+  "adjudication": "ADJUDICATION.json"
+}

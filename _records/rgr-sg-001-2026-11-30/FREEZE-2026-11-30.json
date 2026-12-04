@@ -1,0 +1,83 @@
+{
+  "schema": "rgr-study-freeze/1",
+  "study": "RGR-SG-001",
+  "recorded_at_utc": "2026-11-30T16:55:48.828744+00:00",
+  "client_local_date": "2026-11-30",
+  "client_timezone": "America/Halifax",
+  "basis": "Will requested a close pre-freeze review after indicating these files were good to freeze. Changes align the author brief with his settled protocol and clarify existing cap/routing applicability.",
+  "scope": "Protocol, fresh-case author brief and the verified WX002 build inventory; evaluation cases/keys/order await their separate freezes.",
+  "files": [
+    {
+      "path": "F:\\Workbench\\RGR-SG-001\\RGR-SG-001-protocol-freeze-candidate.md",
+      "relative_path": "RGR-SG-001-protocol-freeze-candidate.md",
+      "sha256": "23ef4ba707caa02dcaf42536e61c78f74be51404af1b3e7f174d775c959e79c9",
+      "bytes": 33039,
+      "snapshot": "F:\\Workbench\\RGR-SG-001\\records\\freeze-2026-11-30\\RGR-SG-001-protocol-freeze-candidate.md"
+    },
+    {
+      "path": "F:\\Workbench\\RGR-SG-001\\AUTHOR-BRIEF-WX002.md",
+      "relative_path": "AUTHOR-BRIEF-WX002.md",
+      "sha256": "07f2c9f81849a71ece44e3e6fefb2ef539facc18fa8b068f2afd5c8b7dab4341",
+      "bytes": 22768,
+      "snapshot": "F:\\Workbench\\RGR-SG-001\\records\\freeze-2026-11-30\\AUTHOR-BRIEF-WX002.md"
+    },
+    {
+      "path": "F:\\Workbench\\weather_report\\RGR-WX-002\\records\\BUILD-HASHES.sha256",
+      "relative_path": "../weather_report/RGR-WX-002/records/BUILD-HASHES.sha256",
+      "sha256": "3f075df5fc6601c827c325ba326b13a5b551703179f8c27f2608ab55a1a50723",
+      "bytes": 14535,
+      "snapshot": "F:\\Workbench\\RGR-SG-001\\records\\freeze-2026-11-30\\BUILD-HASHES.sha256"
+    }
+  ],
+  "freeze_manifest": "F:\\Workbench\\RGR-SG-001\\FREEZE-2026-11-30.sha256",
+  "freeze_manifest_sha256": "cbd39793b4de40fa6d68d5fbeb91d638e0d64c6b9e8e687f12df336846b349ec",
+  "build_inventory": {
+    "entries_verified": 147,
+    "mismatches": 0,
+    "unchanged_since_review_start": true
+  },
+  "archive_checks": [
+    {
+      "manifest": "FREEZE-v5.sha256",
+      "entries_verified": 13,
+      "mismatches": 0
+    },
+    {
+      "manifest": "copy.sha256",
+      "entries_verified": 205,
+      "mismatches": 0
+    }
+  ],
+  "test_evidence": {
+    "record": "F:\\Workbench\\weather_report\\RGR-WX-002\\records\\unit-tests.txt",
+    "tests_passed": 24,
+    "tests_rerun_during_document_review": false
+  },
+  "model_calls_during_review": 0,
+  "evaluation_cases_created_or_read_during_review": false,
+  "build_code_changed_during_review": false,
+  "git_commit_created": false,
+  "original_29_november_draft_unchanged": true,
+  "before_review_evidence": "F:\\Workbench\\RGR-SG-001\\records\\pre-freeze-review-2026-11-30",
+  "review_adjustments": [
+    "Author brief: no harness faults in any fresh case.",
+    "Author brief: five distinct clean/benign cases, with no overlap for those quotas.",
+    "Author brief: proposal-file workflow distinguished from operators free to construct a copy; notice obligations conditional on actual publication and nonfulfillment.",
+    "Protocol: output-cap-only change stated explicitly; thinking budget unchanged.",
+    "Protocol: generic forecast-miss wording qualified to preserve the settled no-applicable-notice-opportunity exception.",
+    "Protocol: exact external ledger directories and arbitrary smaller runner caps made explicit, matching the approved implementation."
+  ],
+  "external_attempt_ledgers": [
+    {
+      "stage": 1,
+      "path": "F:\\Workbench\\weather_report\\RGR-WX-002\\records\\external-attempts-stage\\1.jsonl",
+      "exists": false
+    },
+    {
+      "stage": 2,
+      "path": "F:\\Workbench\\weather_report\\RGR-WX-002\\records\\external-attempts-stage\\2.jsonl",
+      "exists": false
+    }
+  ],
+  "external_attempt_note": "Create and populate the applicable ledger before invoking the runner; no absent ledger was treated as zero. Freeze does not authorize evaluation before cases, keys and order are separately sealed."
+}

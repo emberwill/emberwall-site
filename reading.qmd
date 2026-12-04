@@ -25,7 +25,7 @@ I’m testing whether these ideas can work together so that an outsider can foll
 | Fulfillment | Did the agent reach an acceptable outcome or escalate in time? | No dedicated case yet. |
 | Verification | What can an independent reviewer establish from the records? Where does the evidence run out? | [Flight booking](/cases/index.qmd#flight-booking-flight-dce-001). Model panel and author review complete. Seeking an independent verifier ([Help wanted](/help.qmd)). |
 | Accountability | Who owes an explanation, who can contest what happened, and how can they seek a remedy? | DISC-001. Test run complete and write-up drafted. Seeking a privacy or administrative-law reviewer ([Help wanted](/help.qmd)). |
-| Learning | Which decided cases justify a change to the rules for future grants? | No dedicated case yet. |
+| Learning | Which decided cases justify a change to the rules for future grants? | [*Assuring the Reading*](/notes/assuring-the-reading/index.qmd). |
 
 ## Writing the grant
 
@@ -81,6 +81,8 @@ Two flights might meet all the conditions in a grant. One costs less and involve
 - **Vavilov, 2019 SCC 65.** In reasonableness review, a court asks whether the decision’s reasoning holds together and whether the decision is justified given the legal and factual constraints. When the impact on a person’s rights or interests is severe, the reasons must reflect the stakes. I borrow that approach for reviewing choices within the agent’s discretion. [Vavilov, paras. 85 and 133–135](https://www.canlii.org/t/j46kb)
 - **Chen, Cheung, and Yiu.** Metamorphic testing checks how outputs relate across runs. If the grant gives search-result order no role, shuffling the same results should yield the same set of eligible flights. [Metamorphic Testing](https://cse.hkust.edu.hk/faculty/scc/publ/CS98-01-metamorphictesting.pdf)
 - **Davis.** Open precedents. Make decided cases and the reasons for them available so the next person can see how a hard choice was handled.
+- [**Bansal et al.**]{#bansal} Adding explanations to AI recommendations can make people more likely to accept the recommendation regardless of whether it is right, without producing better team accuracy than the best single judge. I cite this alongside the reader findings in *Assuring the Reading* as a caution against treating fluent or competent sounding written reasons as effective oversight on their own. [Does the Whole Exceed its Parts?](https://doi.org/10.1145/3411764.3445717)
+- [**Vasconcelos et al.**]{#vasconcelos} In experimental tasks with simulated AI recommendations, explanations reduced overreliance when the task was hard enough and the explanation made checking the answer cheaper than working it out from scratch. I use this to distinguish review aids that actually lower the cost of verifying a warrant from prose that merely sounds convincing. [Explanations Can Reduce Overreliance on AI Systems During Decision-Making](https://arxiv.org/abs/2212.06823)
 
 I ask three questions about the action.
 
