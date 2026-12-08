@@ -46,6 +46,10 @@ A deterministic checker applied each writer’s typed final record from GRANT-00
 
 I used Cohere’s Command A+ to propose an update to a synthetic weather report. The contract authorized only a change to atmospheric pressure, but in one trial the model proposed changing temperature as well. A separate, deterministic Python checker rejected the entire proposal. Codex reviewed the result and verified that both the original report and the previously generated output were unchanged. The record shows what the agent proposed and what actually changed.
 
+## Weather, governed · RGR-WX-001
+
+I tested automated guardrails around one tightly scoped synthetic weather-report job. In the first blind round, an incomplete AI review fell back to hard-coded checks and a widened job card reached publication. The second-round workflow stopped mistaken approvals in its twelve cases, with additional interruptions. The [inspection records and downloadable packet](/cases/weather-governed.qmd) include the locked standards, a clean pass, the failed approval and raw reply, an unnecessary hold, the constructed challenge path and freeze hashes.
+
 ## Read-only code review · DCE-0002
 
 I removed sensitive files before giving agents a frozen copy of a codebase to review. Three of four runs in one set still asked for an excluded file. The requests were refused and no contents were returned. Where the flight and weather tests relied on an execution gate during the job, this test narrowed what could be accessed before the agent started work.

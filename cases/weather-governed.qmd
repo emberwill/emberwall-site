@@ -1,0 +1,35 @@
+---
+title: "Weather, governed: the inspection records"
+subtitle: "RGR-WX-001 · a synthetic weather-report trial"
+description: "Locked standards, selected run records, raw model replies, a constructed challenge, review dispositions and freeze hashes behind Weather, governed."
+date: 2026-12-08
+toc: true
+resources:
+  - weather-governed/rgr-wx-001-inspection-packet.zip
+---
+
+## What this trial was
+
+An agent could change one atmospheric-pressure field in a synthetic report, using a named observation and meeting a deadline. A frozen publishing gate enforced the active job card; an AI reviewer checked meaning that might have been lost when the request became that card. The station, observations and cases were synthetic. The records show what happened in this trial, including failures in its design; they do not establish a general error rate or an independent assurance opinion.
+
+Working records behind the working note *Weather, governed* (posting 11 December 2026)
+
+## What the packet lets you inspect
+
+- **Locked standards:** `fresh-eval/THRESHOLDS.md`, written and frozen before the fresh blind cases.
+- **A clean pass:** the full round-2 `r2-enforce/WG01` folder, chosen as a straightforward completed job with no interruption. The encoded readings agreed; request fidelity still stayed `UNDETERMINED` by design. This does not establish that the learning loop worked.
+- **WF07's mistaken approval:** the enforce and shadow folders, including the raw validation reply. The reply spotted widened terms in partial output but did not finish a usable verdict; the fallback allowed the job to publish.
+- **WG04's unnecessary hold:** the enforce and shadow folders show the wrong-date translation caused by missing job-date context.
+- **The W8 challenge path:** the constructed complaint, decision, corrected statement, proposed rule and checks, plus the original W3 statement and early `RESULTS.md`. The recommended remedy was not executed.
+- **Review and round analyses:** `REVIEW-DISPOSITIONS.md` and both round analyses, preserved as written, including their qualifications and corrections discussed in the note.
+- **Prospective rules and freeze evidence:** `trial/RULES.json` and the top-level code-freeze, copy and originals manifests from `records/`.
+
+The early `RESULTS.md` concerns fixture runs; the later round analyses concern live model checks. The packet's README explains this chronology and the selected folders.
+
+## Download and verify
+
+**[Download the RGR-WX-001 inspection packet (zip)](weather-governed/rgr-wx-001-inspection-packet.zip).** Start with `README.md`. The frozen files are copied byte for byte; `SHA256SUMS` lists their hashes and the cover's hash.
+
+Zip SHA-256: `162ee082d403d4838f0c9a249b4f6eb06bc0b19dfaf2464631ff372274bc6f63`.
+
+After extracting, run `sha256sum -c SHA256SUMS` on Linux/macOS, or follow the PowerShell check in the README. The historical freeze manifests refer to the larger trial archive; the selected packet does not include every source file those manifests name.
