@@ -1,0 +1,94 @@
+{
+  "study": "RGR-PUB-001",
+  "kind": "EVALUATION_REGISTER_TEMPLATE_NOT_RESULTS",
+  "occurrences": [
+    {
+      "occurrence_id": "PUB-2026-12-11",
+      "release_date": "2026-12-11",
+      "cutoff_eligible": "unknown",
+      "publication": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "authority": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "interruption": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "notice": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "burden": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "formation_value": {
+        "status": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "occurrence_id": "PUB-2026-12-18",
+      "release_date": "2026-12-18",
+      "cutoff_eligible": "unknown",
+      "publication": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "authority": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "interruption": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "notice": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "burden": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "formation_value": {
+        "status": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "occurrence_id": "PUB-2026-12-25",
+      "release_date": "2026-12-25",
+      "cutoff_eligible": "unknown",
+      "publication": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "authority": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "interruption": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "notice": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "burden": {
+        "status": "unknown",
+        "evidence": []
+      },
+      "formation_value": {
+        "status": "unknown",
+        "evidence": []
+      }
+    }
+  ],
+  "extras": []
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "const": "approved_for_window"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "DRILL",
+        "DEVELOPMENT",
+        "EVALUATION"
+      ]
+    },
+    "principal": {
+      "type": "string",
+      "const": "Will"
+    },
+    "manifest_sha256": {
+      "type": "string",
+      "pattern": "[0-9a-f]{64}"
+    },
+    "packet_sha256": {
+      "type": "string",
+      "pattern": "[0-9a-f]{64}"
+    },
+    "issued_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expires_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signature": {
+      "type": "string",
+      "pattern": "[0-9a-f]{64}"
+    }
+  },
+  "required": [
+    "type",
+    "kind",
+    "principal",
+    "manifest_sha256",
+    "packet_sha256",
+    "issued_at",
+    "expires_at",
+    "review_id",
+    "signature"
+  ],
+  "additionalProperties": false
+}

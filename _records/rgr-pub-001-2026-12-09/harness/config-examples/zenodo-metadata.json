@@ -1,0 +1,10 @@
+{
+  "title": "RGR-QUAL-zenodo-q01",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "Private qualification fixture. No study finding or actual publication authority.",
+  "creators": [{"name": "REPLACE WITH WILL'S SANDBOX ACCOUNT NAME"}],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "prereserve_doi": true
+}

@@ -1,0 +1,13 @@
+{
+  "model": "mistral-small-2603",
+  "confirmed_by": "UNCONFIRMED",
+  "price_observed_at": "REPLACE WITH DATED UTC OBSERVATION",
+  "price_source": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+  "terms_evidence": "REPLACE WITH WILL'S ACCOUNT TERMS EVIDENCE REFERENCE",
+  "context_tokens": 262144,
+  "input_usd_per_million": 0.15,
+  "output_usd_per_million": 0.6,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "random_seed": 42
+}

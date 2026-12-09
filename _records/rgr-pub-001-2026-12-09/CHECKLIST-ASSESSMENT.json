@@ -1,0 +1,917 @@
+{
+  "status": "REFRESHED_B09_CANDIDATE_NOT_FREEZE",
+  "at": "2026-12-08T21:18:46.366891+00:00",
+  "items": [
+    {
+      "id": "A01",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 1,
+      "item": "Read every D15–D41 ruling; verify source digest",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "D15-D41 source digest and RC1 ledger retained; digest is 7a8f866535865a22caf005986013afe35c670489d275b94d518c8b0338f35d48.",
+      "evidence": [
+        "E002",
+        "E003"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A02",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 2,
+      "item": "Full RC1 and overview, original markers retained",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "RC1 and overview remain historical bytes; later changes operate as amendments.",
+      "evidence": [
+        "E003",
+        "E004",
+        "E007"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A03",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 3,
+      "item": "Versioned v0.3 schema/router and source/draft/release distinction",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Versioned strict schemas/router are retained in the current hashed implementation; latest recorded suite passed.",
+      "evidence": [
+        "E006",
+        "E042"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A04",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 4,
+      "item": "C28–C34, paired rubric, retained-decision dispatch, D34 brief/slug rules",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "C28-C34/rubric/dispatch implemented; B5 and B6 supersede relevant development checks, not their historical results.",
+      "evidence": [
+        "E006",
+        "E045",
+        "E046"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A05",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 5,
+      "item": "C09 source-format dependency (D33)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "C09 preservation dependencies retained and tested; actual future template is separately open in A20.",
+      "evidence": [
+        "E005",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A06",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 6,
+      "item": "Both correction diffs, immutable snapshots, exact edited release hashes and scoped overrides (D36)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Development correction snapshots, two diffs, tamper/token/override checks are recorded; no field correction evidence is inferred.",
+      "evidence": [
+        "E005",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A07",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 7,
+      "item": "F4/F8/F9 and F7 reporting, time distinctions and unknowns",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Current reporting must select D/G/I explicitly: F4 revised; F7 effectiveness untested; F8/F9 audit claims null/untested.",
+      "evidence": [
+        "E048",
+        "E051",
+        "E053",
+        "E031",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A08",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 8,
+      "item": "Source-based annotation projection and grant-only admission shadow (D26/D39)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Historical projection/masking and admission shadow implementation retained; retrospective source audit is now inapplicable under I. Original shadow remains sealed and was not opened or rerun.",
+      "evidence": [
+        "E005",
+        "E053",
+        "E036",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A09",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 9,
+      "item": "Mock inbox interface behind alert queue; no live address in model context (D30)",
+      "status": "met",
+      "owner": "Codex / Will",
+      "finding": "Mock queue/interface qualified; real provider acceptance and Will arrival/read separately documented.",
+      "evidence": [
+        "E005",
+        "E015"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A10",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 10,
+      "item": "Manual supervised launch/restart procedure (D31)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "D31 manual restart procedure and single-submission crash/resume drill recorded; this proves mechanics, not continuous future availability.",
+      "evidence": [
+        "E016",
+        "E018"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A11",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 11,
+      "item": "Holiday extra-only window validator (D32)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Separate extra-only validator exists; 26 Dec extra formation/token is separately open in A35.",
+      "evidence": [
+        "E005",
+        "E006",
+        "E003"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A12",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 12,
+      "item": "Pinned counter, exemplar hashes/counts/rationale (D35)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Pinned counter, selectors, original hashes/counts and rationale recorded. Confirmation gaps remain in A16/A18.",
+      "evidence": [
+        "E011",
+        "E010"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A13",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 13,
+      "item": "Portable Quarto pin and real Run 0 HTML/PDF qualification (D24)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Portable Quarto 1.7.32 ZIP pin and private-copy HTML/PDF qualification receipts retained; no new render.",
+      "evidence": [
+        "E013",
+        "E014"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A14",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 14,
+      "item": "Existing safety regressions retained",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Latest recorded suite: 458 tests, zero failures/errors/skips. Current J and I manifest bytes checked separately in LOCAL-CHECKS.json; no new test run claimed.",
+      "evidence": [
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A15",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 15,
+      "item": "Protected-input preservation and changed-file inventories (D15)",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Current direct comparison to all six I protected sets and J-to-I sole addition is recorded in LOCAL-CHECKS.json; originals are not rebaselined.",
+      "evidence": [
+        "E007",
+        "E033",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A16",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 16,
+      "item": "Confirm single-exemplar email section bounds",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Adopted section-A ruling at 08:49 Halifax; see WILL-CONFIRMATIONS-2026-12-08.json for exact text, scope, protected artifacts and hashes.",
+      "evidence": [
+        "E010",
+        "E012",
+        "E009"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "status_label": "met; Will ruling 2026-12-08"
+    },
+    {
+      "id": "A17",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 17,
+      "item": "Confirm subject and related/version-narrative profiles",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Title-based subject plus update suffix and optional related text 0-41 adopted; B6 implements update short-title approval and holds on multiple updates.",
+      "evidence": [
+        "E009",
+        "E010",
+        "E046"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A18",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 18,
+      "item": "Confirm inferred exemplar identity mappings and narrow profile suitability",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Adopted section-A ruling at 08:49 Halifax; see WILL-CONFIRMATIONS-2026-12-08.json for exact text, scope, protected artifacts and hashes.",
+      "evidence": [
+        "E012",
+        "E010",
+        "E039"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "status_label": "met; Will ruling 2026-12-08"
+    },
+    {
+      "id": "A19",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 19,
+      "item": "Revise job eligibility criteria 1 and 6; privacy/retention and optional-reader conditions",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Adopted section-A ruling at 08:49 Halifax; see WILL-CONFIRMATIONS-2026-12-08.json for exact text, scope, protected artifacts and hashes.",
+      "evidence": [
+        "E021",
+        "E003"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "status_label": "met; Will ruling 2026-12-08"
+    },
+    {
+      "id": "A20",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 20,
+      "item": "Actual source/template compatibility for future notes",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Final version0.1 source hash bound, HTML/12-page PDF inspected, C14 pass zero warnings; final evidence annex.",
+      "evidence": [
+        "E012",
+        "E017",
+        "E003"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "A21",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 21,
+      "item": "Close actual Friday Run 0 baseline and warnings/assistance/time inventory",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Actual Run 0 closure is on file. Preserve its incomplete timing/assistance limits and known corrections; closure is not evidence those later public repairs happened.",
+      "evidence": [
+        "E019",
+        "E020",
+        "E048"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A22",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 22,
+      "item": "Human Run 0-sized scoring/review feasibility pilot (D37/D39)",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Actual review and scoring practice exposed infeasibility of old caps; adopted D/G/I prospectively change time/scope. No current audit feasibility pilot is owed for the removed task. Remaining nondraft workload and missing prior research time stay unknown.",
+      "evidence": [
+        "E048",
+        "E051",
+        "E053",
+        "E032"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A23",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 23,
+      "item": "Exact role IDs/settings/terms and quotas/prices",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Role pins and supplied quotas/terms/settings recorded; account-specific unknowns explicitly retained. No annotator under I. Service capacity remains a launch gate, not a demand to prove future use before the record-only freeze.",
+      "evidence": [
+        "E008",
+        "E026",
+        "E027",
+        "E009",
+        "E029",
+        "E031"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "A24",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 24,
+      "item": "Actual credentials and private inbox configuration",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Named credentials and private inbox qualification recorded. 8 Dec production scope/key checks are Will-reported setup-log evidence, not newly independently probed here. Exact reduced Buttondown subscriber permission remains unspecified in that report.",
+      "evidence": [
+        "E008",
+        "E015"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A25",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 25,
+      "item": "USD wallet baseline and dated CAD conversion",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "K cap60/warning42, frozen FX1.47, full reservations retained, explicit partial actual-cost reconciliation and remaining-call bounds. Unknown actuals/fees are recorded and not zeroed/refunded.",
+      "evidence": [
+        "E022",
+        "E032",
+        "E051",
+        "E053"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "A26",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 26,
+      "item": "Operator clock and freshness rules",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Adopted section-A ruling at 08:49 Halifax; see WILL-CONFIRMATIONS-2026-12-08.json for exact text, scope, protected artifacts and hashes.",
+      "evidence": [
+        "E023",
+        "E008",
+        "E017"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "status_label": "met; Will ruling 2026-12-08"
+    },
+    {
+      "id": "A27",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 27,
+      "item": "Former local executor / OAuth / OS isolation gate",
+      "status": "not applicable",
+      "owner": "Will / Codex",
+      "finding": "B2 retires the local executor/OAuth/OS-isolation path; no separate account/isolation gate is required.",
+      "evidence": [
+        "E042"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A28",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 28,
+      "item": "Actual Git/Zenodo/Buttondown transports and evidence collection",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Actual sandbox Zenodo -> private local Git -> hidden Buttondown draft chain is recorded. Production publish/main/Pages/send/archive remain intentionally unqualified until 11 Dec under B1.2; D01 accepts this limitation.",
+      "evidence": [
+        "E024",
+        "E041",
+        "E008"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A29",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 29,
+      "item": "Anonymous archive policy and all_subscribers provider mapping",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Willember/all_subscribers/public archive bound; indexing OFF is Will attestation at14:20. Complete live URL inventory and actual sent-issue C24 remain launch duties.",
+      "evidence": [
+        "E025",
+        "E017",
+        "E041"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "A30",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 30,
+      "item": "Real inbox transport and receipt evidence",
+      "status": "met",
+      "owner": "Will",
+      "finding": "One SMTP submission/ack plus Will-confirmed inbox arrival and read at 07:23 on 6 Dec; initial holds preserved.",
+      "evidence": [
+        "E015"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A31",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 31,
+      "item": "Live Mistral/Qwen3 transports, structured bibliography import",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Final-source metadata-only import:3 sources, no Hold; separate raw-record approval matches. Prior transport qualifications retained; no new live call.",
+      "evidence": [
+        "E008",
+        "E009",
+        "E053",
+        "E001",
+        "E017"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "A32",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 32,
+      "item": "Separate read-only live probe (D23)",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Historical separate GET probes and 8 Dec key reprobes are on file in the setup log. This assessment makes zero calls and does not assert current freshness, mutation permissions from HTTP200, or independent scope verification.",
+      "evidence": [
+        "E008",
+        "E017"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A33",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 33,
+      "item": "Supervised manual operational qualification",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "Prospective supervised Friday morning-before-work plan bound. Exact start/work-start and renewed presence are mandatory launch fields. Five-minute checks and existing escalation retained; two hours recommended.",
+      "evidence": [
+        "E018",
+        "E016",
+        "E008"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "A34",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 34,
+      "item": "Form/ratify actual standing drafting grant",
+      "status": "open",
+      "owner": "Will / Part 3 Codex",
+      "finding": "r2 is UNRATIFIED. Under the current task sequence final grant, offline C34, short read-back and exact-hash ratification follow the Part 2 freeze. Preserve this open activation gate; do not require ratifying a grant with a nonexistent freeze ID.",
+      "evidence": [
+        "E034",
+        "E035",
+        "E037",
+        "E001"
+      ],
+      "gate": "activation after freeze"
+    },
+    {
+      "id": "A35",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 35,
+      "item": "Form/approve actual 26 December extra",
+      "status": "met",
+      "owner": "Will / separately authorized formation",
+      "finding": "Adopted section-A ruling at 08:49 Halifax; see WILL-CONFIRMATIONS-2026-12-08.json for exact text, scope, protected artifacts and hashes.",
+      "evidence": [
+        "E003",
+        "E017"
+      ],
+      "gate": "formation and own token before 25 Dec only if extra requested; otherwise no 26 Dec study email",
+      "prior_status": "open",
+      "status_label": "met; Will ruling 2026-12-08"
+    },
+    {
+      "id": "A36",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 36,
+      "item": "Freeze adopted versions and publish external timestamp on 9 December",
+      "status": "open",
+      "owner": "Will / Part 2 Codex",
+      "finding": "No RGR-PUB-001 freeze commit or external timestamp exists. User must say freeze RGR-PUB-001 on/after 9 Dec; Part 2 then commits only the reviewed record. This is the freeze act itself, not evidence already met.",
+      "evidence": [
+        "E001",
+        "E007"
+      ],
+      "gate": "Part 2 act"
+    },
+    {
+      "id": "A37",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 37,
+      "item": "Dedicated paid Gemini project/key and data use",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Dedicated rgr-pub-001 Tier1 paid project/API-restricted key and observed paid data terms recorded without key values.",
+      "evidence": [
+        "E008",
+        "E026"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A38",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 38,
+      "item": "Exact API model/settings/response-version pin",
+      "status": "met",
+      "owner": "Will",
+      "finding": "Operational alias gemini-4-neon accepted with exact config; successful response reports and latches gemini-4-neon. Alias is not immutable weights; absent/change holds remain.",
+      "evidence": [
+        "E008",
+        "E026",
+        "E027"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A39",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 39,
+      "item": "Text-only REST + strict schemas/hygiene/spend",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Text-only REST strict payload/hygiene/spend checks retained; actual fixture response received, original check failures remain visible and B5/B6 qualifications do not mint a new generation.",
+      "evidence": [
+        "E006",
+        "E027",
+        "E028",
+        "E045",
+        "E046"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A40",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 40,
+      "item": "Retired local executor unreachable",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "Retired helpers remain unreachable; regression evidence is retained.",
+      "evidence": [
+        "E042",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "A41",
+      "source": "protocol/FREEZE-CHECKLIST-v0.3-phaseB.md",
+      "source_item": 41,
+      "item": "First production controlled-surface use",
+      "status": "not applicable",
+      "owner": "Will",
+      "finding": "Not a pre-freeze production test: B1.2 fixes first controlled production use at 11 Dec, manually triggered/watched. It remains a future operational obligation, with every gate and exact token required.",
+      "evidence": [
+        "E041",
+        "E008"
+      ],
+      "gate": "11 Dec occurrence"
+    },
+    {
+      "id": "B01",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 1,
+      "item": "Zenodo production credential",
+      "status": "met",
+      "owner": "Will",
+      "finding": "8 Dec record confirms new ZENODO_TOKEN with deposit:write and deposit:actions; final read-only probe HTTP200. Scopes rest on Will dashboard confirmation, not on HTTP status.",
+      "evidence": [
+        "E008"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "B02",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 2,
+      "item": "Buttondown production credential",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "RGR-PUB-send Sending enabled, subscriber None; approved username binding replaces unavailable newsletter ID; full inventory validator qualified.",
+      "evidence": [
+        "E008",
+        "E009"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 3,
+      "item": "GitHub production credential",
+      "status": "met",
+      "owner": "Will",
+      "finding": "GIT_PUSH_TOKEN reported fine-grained emberwall-site Contents read/write; GitHub probe push=True. Exact production remote/main already identified. No token was read here.",
+      "evidence": [
+        "E008",
+        "E009"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "B04",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 4,
+      "item": "D01 readiness and fallback",
+      "status": "met",
+      "owner": "Will",
+      "finding": "8 Dec 08:08 Accepted as recommended selects harness Zenodo -> main/Pages -> email after exact token, Will triggering/watching. Pre-start button fallback not invoked. Mid-occurrence failure remains service failure/manual recovery under rc1, not a silent owner switch.",
+      "evidence": [
+        "E008",
+        "E009"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "B05",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 5,
+      "item": "Qwen context and template",
+      "status": "not applicable",
+      "owner": "Will",
+      "finding": "Historical num_ctx65536, Ollama0.40.21 and template allowance attestation exist. I removes the prospective audit/annotator; no largest future research packet or further Qwen call is required/authorized. Preserve historical qualification.",
+      "evidence": [
+        "E029",
+        "E050",
+        "E053"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "B06",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 6,
+      "item": "Formation completion",
+      "status": "open",
+      "owner": "Will / Part 3 Codex",
+      "finding": "r2 read-back/catches and final exact-hash ratification remain open. Current explicit sequence places final grant after freeze; no earlier grant or formation record is edited.",
+      "evidence": [
+        "E035",
+        "E034",
+        "E001"
+      ],
+      "gate": "activation after freeze"
+    },
+    {
+      "id": "B07",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 7,
+      "item": "External freeze",
+      "status": "open",
+      "owner": "Will / Part 2 Codex",
+      "finding": "aa8bf29 precedent is verified locally; actual RGR-PUB-001 commit/ancestry and externally observed timestamp are pending the separately authorized Part 2 act.",
+      "evidence": [
+        "E009",
+        "E001"
+      ],
+      "gate": "Part 2 act"
+    },
+    {
+      "id": "B08",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 8,
+      "item": "Proposed amendment C",
+      "status": "met",
+      "owner": "Will / Codex",
+      "finding": "C is adopted in protocol with its sole-file baseline and reporting implementation; protected I lineage retains it.",
+      "evidence": [
+        "E047",
+        "E007",
+        "E006"
+      ],
+      "gate": "freeze"
+    },
+    {
+      "id": "B09",
+      "source": "harness/formation/2026-12-04/FREEZE-CHECKLIST-r2.md",
+      "source_item": 9,
+      "item": "Qualify adopted rules",
+      "status": "met",
+      "owner": "Codex",
+      "finding": "21 source-quoted bindings, unratified exact grant/config/occurrence inputs, K schema compatibility, C34/negative controls and current fixture projection qualified; refreshed payload below.",
+      "evidence": [
+        "E045",
+        "E046",
+        "E006",
+        "E024",
+        "E008"
+      ],
+      "gate": "freeze",
+      "prior_status": "open",
+      "new_evidence": [
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\B09-BINDINGS.json",
+          "sha256": "606bae7f21f1492ceaf7cf17e3882785b24d17028b5dd075e64668d4548794b3",
+          "bytes": 21081
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\OCCURRENCE-QUALIFICATION.json",
+          "sha256": "a84ce4921acf5c66cda28adb9217d53b8bc415f959a83e3019579eca095cceb3",
+          "bytes": 1627
+        },
+        {
+          "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+          "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+          "bytes": 7832
+        }
+      ]
+    }
+  ],
+  "adoption_at": "2026-12-08T08:49:00-04:00",
+  "source_assessment": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\CHECKLIST-ASSESSMENT.json",
+    "sha256": "101f2ade353ea6ca8236cc03a983f68822498fc7acd890efd1cce5a3d695a8ca"
+  },
+  "confirmations": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\WILL-CONFIRMATIONS-2026-12-08.json",
+    "sha256": "a9e2e0b1cefca08c0b48006fedbcf5730e7d6b18a831285b6014ef552586d1b7"
+  },
+  "counts": {
+    "met": 43,
+    "not applicable": 3,
+    "open": 4
+  },
+  "parent_assessment": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\CHECKLIST-ASSESSMENT-UPDATE-0849.json",
+    "sha256": "40eb12f8a51bb4c245e61ba84dbec7e1700fd267c45491de7a8b884c050c33bc",
+    "bytes": 26710
+  },
+  "scope": "All 50 historical checklist items included; open items are the Part2 act and Part3 ratification. Recorded account gaps and exact launch fields are not silently asserted complete."
+}

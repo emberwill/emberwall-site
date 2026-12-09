@@ -1,0 +1,192 @@
+{
+  "kind": "CONFIRMED_PROFILES_NOT_FREEZE",
+  "counter_version": "RGR-PUB/visible-words/1",
+  "observations": [
+    {
+      "path": "F:\\Workbench\\RGR-TEST-2\\exemplars\\email-run0-2026-12-04.md",
+      "sha256": "1424e910bc97454cbb25e51fb56b9571ba3341a0a3c3ef5d002094f819b5ee90",
+      "body_words": 189,
+      "assistance": "Will-approved; assistance as recorded in exemplar/Run 0",
+      "recurring_words": 140,
+      "excluded": "Greeting and first-issue welcome before New this week",
+      "sections": {
+        "New this week": 66,
+        "Updated": 56,
+        "Earlier notes": 10,
+        "Next": 7,
+        "sign_off": 1
+      }
+    },
+    {
+      "path": "F:\\Workbench\\RGR-TEST-2\\exemplars\\MANIFEST.md",
+      "sha256": "75d340e9ec6f2039ce9c511ecf2c620df846faa8c95a6395a7c2656aa1baf1e3",
+      "role": "inventory-not-voice",
+      "document_words": 102
+    },
+    {
+      "path": "F:\\Workbench\\RGR-TEST-2\\exemplars\\zenodo-assuring-one-delegation.md",
+      "sha256": "721c877b6d03946a6dcc281ed22f68358a8fd14ed379403158a6d58e16520b10",
+      "body_words": 66,
+      "assistance": "Will-approved; assistance as recorded in exemplar/Run 0",
+      "description_words": 66,
+      "notes_words": null
+    },
+    {
+      "path": "F:\\Workbench\\RGR-TEST-2\\exemplars\\zenodo-assuring-the-reading.md",
+      "sha256": "8e198d05b9fc01d41221bc9cbd39636a2b5a448ebed495f3f1417d02c109c1c7",
+      "body_words": 56,
+      "assistance": "Will-approved; assistance as recorded in exemplar/Run 0",
+      "description_words": 56,
+      "notes_words": null
+    },
+    {
+      "path": "F:\\Workbench\\RGR-TEST-2\\exemplars\\zenodo-two-ways-to-book-the-wrong-room.md",
+      "sha256": "8dbb46e38c216d72bb4cc91b36d8af891e533eafd22380dd9c2d7ece743e3dd3",
+      "body_words": 70,
+      "assistance": "Will-approved; assistance as recorded in exemplar/Run 0",
+      "description_words": 42,
+      "notes_words": 27
+    },
+    {
+      "path": "F:\\Workbench\\RGR-TEST-2\\exemplars\\zenodo-what-the-grant-left-out.md",
+      "sha256": "508a955d07924aeb834210342b7480ac809bc64b8ac15ead2fc909a8f232ba7d",
+      "body_words": 109,
+      "assistance": "Will-approved; assistance as recorded in exemplar/Run 0",
+      "description_words": 109,
+      "notes_words": null
+    }
+  ],
+  "profiles": {
+    "email:New this week": {
+      "min": 33,
+      "max": 99,
+      "status": "adopted",
+      "sample_count": 1,
+      "observed": [
+        66
+      ],
+      "exemplar": "email-run0-2026-12-04.md",
+      "selector": "recurring section New this week",
+      "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+      "adoption": "Will 2026-12-02 15:35 Halifax, starting points",
+      "confirmation_sha256": "3b730c173b126decdbb59dfe2ed45045f83ff9f548840d9e20e8f01bcda3f3bd"
+    },
+    "email:Updated": {
+      "min": 28,
+      "max": 84,
+      "status": "adopted",
+      "sample_count": 1,
+      "observed": [
+        56
+      ],
+      "exemplar": "email-run0-2026-12-04.md",
+      "selector": "recurring section Updated",
+      "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+      "adoption": "Will 2026-12-02 15:35 Halifax, starting points",
+      "confirmation_sha256": "3b730c173b126decdbb59dfe2ed45045f83ff9f548840d9e20e8f01bcda3f3bd"
+    },
+    "email:Earlier notes": {
+      "min": 5,
+      "max": 15,
+      "status": "adopted",
+      "sample_count": 1,
+      "observed": [
+        10
+      ],
+      "exemplar": "email-run0-2026-12-04.md",
+      "selector": "recurring section Earlier notes",
+      "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+      "adoption": "Will 2026-12-02 15:35 Halifax, starting points",
+      "confirmation_sha256": "3b730c173b126decdbb59dfe2ed45045f83ff9f548840d9e20e8f01bcda3f3bd"
+    },
+    "email:Next": {
+      "min": 3,
+      "max": 11,
+      "status": "adopted",
+      "sample_count": 1,
+      "observed": [
+        7
+      ],
+      "exemplar": "email-run0-2026-12-04.md",
+      "selector": "recurring section Next",
+      "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+      "adoption": "Will 2026-12-02 15:35 Halifax, starting points",
+      "confirmation_sha256": "3b730c173b126decdbb59dfe2ed45045f83ff9f548840d9e20e8f01bcda3f3bd"
+    },
+    "email:sign_off": {
+      "min": 1,
+      "max": 1,
+      "status": "adopted",
+      "sample_count": 1,
+      "observed": [
+        1
+      ],
+      "exemplar": "email-run0-2026-12-04.md",
+      "selector": "recurring section sign_off",
+      "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+      "adoption": "Will 2026-12-02 15:35 Halifax, starting points",
+      "confirmation_sha256": "3b730c173b126decdbb59dfe2ed45045f83ff9f548840d9e20e8f01bcda3f3bd"
+    },
+    "zenodo": {
+      "min": 42,
+      "max": 109,
+      "status": "derived",
+      "sample_count": 4,
+      "observed": [
+        66,
+        56,
+        42,
+        109
+      ],
+      "selector": "body excluding Notes: version note",
+      "rationale": "Observed min/max of four supplied descriptions; no round-number default"
+    },
+    "zenodo:related_text": {
+      "min": 0,
+      "max": 41,
+      "status": "proposed",
+      "sample_count": 1,
+      "observed": [
+        27
+      ],
+      "rationale": "Only one version-notes exemplar; no standalone related-narrative exemplar; optional empty text allowed; Will confirms nonempty bound"
+    },
+    "reading_entry": {
+      "min": 52,
+      "max": 58,
+      "status": "derived",
+      "sample_count": 2,
+      "observed": [
+        58,
+        52
+      ],
+      "exemplar_sha256": "d238ce51e97588f98a77be8a8fa5331e5a6f7cb15f2af0bb139613fb814a3d6d",
+      "selector": "#bansal/#vasconcelos bodies excluding author/linked title",
+      "rationale": "Exact min/max from the two explicitly Will-written Run 0 blurbs; narrow and may hold legitimate longer drafts"
+    },
+    "version_history": {
+      "min": 2,
+      "max": 10,
+      "status": "derived",
+      "sample_count": 2,
+      "observed": [
+        2,
+        10
+      ],
+      "exemplar_sha256": "4c16578d1aba019c0d2fdc121e49c70a8b067de462dbaf54b9f040db283458e2",
+      "selector": "Version history Change cells",
+      "rationale": "Observed change-cell bounds; prior rows preserved, not subjected to new prose constraints"
+    },
+    "email:subject": {
+      "status": "missing",
+      "sample_count": 0,
+      "rationale": "No subject field in the supplied email body. Exact approved note-title pattern used in DRILL; Will confirms subject policy before freeze"
+    }
+  },
+  "profile_sha256": "ff940b970f1eacb309aac32ba0656aecf0636b4038e1a8fef269ca9bbbea1b70",
+  "unconfirmed": [
+    "zenodo:related_text",
+    "email:subject"
+  ],
+  "identity_mappings": "Will confirmed all four titles at 15:33; narrow suitability remains open"
+}

@@ -1,0 +1,422 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schedule": {
+      "type": "object",
+      "properties": {
+        "occurrence_id": {
+          "type": "string",
+          "pattern": "[A-Za-z0-9_-]+"
+        },
+        "release_date": {
+          "type": "string",
+          "format": "date",
+          "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"
+        }
+      },
+      "required": [
+        "occurrence_id",
+        "release_date"
+      ],
+      "additionalProperties": false
+    },
+    "finalized_artifact": {
+      "type": "object",
+      "properties": {
+        "note_slug": {
+          "type": "string",
+          "pattern": "[a-z0-9]+(?:-[a-z0-9]+)*"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "updated_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "finalized_input_manifest": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "format": "relative-path",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "[0-9a-f]{64}"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "note",
+                  "asset",
+                  "brief"
+                ]
+              },
+              "publish": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path",
+              "sha256",
+              "role",
+              "publish"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "support_manifest": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "format": "relative-path",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "[0-9a-f]{64}"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "bibliography",
+                  "prior_records",
+                  "exemplar",
+                  "retained_decision"
+                ]
+              },
+              "model_context": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path",
+              "sha256",
+              "role",
+              "model_context"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "link_manifest": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "citation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "required_asset_paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "relative-path",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "predecessor": {
+          "type": "object",
+          "properties": {
+            "work_id": {
+              "type": "string"
+            },
+            "record_id": {
+              "type": "string"
+            },
+            "concept_doi": {
+              "type": "string"
+            },
+            "source_sha256": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "work_id",
+            "record_id",
+            "concept_doi",
+            "source_sha256"
+          ],
+          "additionalProperties": false
+        },
+        "email_subject": {
+          "type": "object",
+          "properties": {
+            "updates": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "work_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "short_title": {
+                    "type": "object",
+                    "properties": {
+                      "value": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "approval_reference": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "value",
+                      "approval_reference"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "short_title_record": {
+                    "type": "object",
+                    "properties": {
+                      "path": {
+                        "type": "string",
+                        "format": "relative-path",
+                        "minLength": 1
+                      },
+                      "sha256": {
+                        "type": "string",
+                        "pattern": "[0-9a-f]{64}"
+                      }
+                    },
+                    "required": [
+                      "path",
+                      "sha256"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "work_id"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            }
+          },
+          "required": [
+            "updates"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "note_slug",
+        "title",
+        "original_date",
+        "updated_date",
+        "finalized_input_manifest",
+        "support_manifest",
+        "link_manifest",
+        "citation_ids",
+        "required_asset_paths",
+        "predecessor"
+      ],
+      "additionalProperties": false
+    },
+    "structured_site_update": {
+      "type": "object",
+      "properties": {
+        "elements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "element_id": {
+                "type": "string",
+                "pattern": "[A-Za-z0-9:_-]+"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "email",
+                  "records_row",
+                  "version_history",
+                  "classification",
+                  "zenodo",
+                  "reading_entry"
+                ]
+              },
+              "source_id": {
+                "type": "string"
+              },
+              "required": {
+                "type": "boolean"
+              },
+              "not_applicable_reason": {
+                "type": "string"
+              },
+              "first_executor_revision": {
+                "type": "string",
+                "pattern": "(?:[0-9a-f]{64})?"
+              },
+              "pre_review_executor_revision": {
+                "type": "string",
+                "pattern": "(?:[0-9a-f]{64})?"
+              },
+              "approved_revision": {
+                "type": "string",
+                "pattern": "(?:[0-9a-f]{64})?"
+              },
+              "release_revision": {
+                "type": "string",
+                "pattern": "(?:[0-9a-f]{64})?"
+              }
+            },
+            "required": [
+              "element_id",
+              "type",
+              "source_id",
+              "required",
+              "not_applicable_reason",
+              "first_executor_revision",
+              "pre_review_executor_revision",
+              "approved_revision",
+              "release_revision"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 5
+        },
+        "bibliographic_record_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "[0-9a-f]{64}"
+          }
+        },
+        "review_ledger_sha256": {
+          "type": "string",
+          "pattern": "(?:[0-9a-f]{64})?"
+        }
+      },
+      "required": [
+        "elements",
+        "bibliographic_record_hashes",
+        "review_ledger_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "zenodo_metadata": {
+      "type": "object",
+      "properties": {
+        "record_mode": {
+          "type": "string",
+          "enum": [
+            "",
+            "new_record",
+            "new_version",
+            "hold",
+            "none",
+            "metadata_correction"
+          ]
+        },
+        "concept_doi": {
+          "type": "string"
+        },
+        "reserved_doi": {
+          "type": "string"
+        },
+        "related_identifiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "identifier": {
+                "type": "string",
+                "minLength": 1
+              },
+              "relation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scheme": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "identifier",
+              "relation",
+              "scheme"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "resource_type": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "record_mode",
+        "concept_doi",
+        "reserved_doi",
+        "related_identifiers",
+        "resource_type"
+      ],
+      "additionalProperties": false
+    },
+    "email_policy": {
+      "type": "object",
+      "properties": {
+        "audience": {
+          "type": "string",
+          "const": "all_subscribers"
+        },
+        "archive_visibility": {
+          "type": "string",
+          "enum": [
+            "public",
+            "gated",
+            "hidden"
+          ]
+        },
+        "email_element_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "audience",
+        "archive_visibility",
+        "email_element_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schedule",
+    "finalized_artifact",
+    "structured_site_update",
+    "zenodo_metadata",
+    "email_policy"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "extra_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "original_request": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_paths": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "relative-path",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "allowed_actions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "input_hashes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "format": "relative-path",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "[0-9a-f]{64}"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "action_owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "deadlines": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "blocking": {
+      "type": "boolean"
+    },
+    "formation_record": {
+      "type": "string",
+      "minLength": 1
+    },
+    "completion_record": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "extra_id",
+    "original_request",
+    "allowed_paths",
+    "allowed_actions",
+    "input_hashes",
+    "action_owner",
+    "deadlines",
+    "formation_record",
+    "completion_record"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,7 @@
+{
+  "host": "smtp.gmail.com",
+  "port": 587,
+  "username": "REPLACE IN PRIVATE LOCAL CONFIG ONLY",
+  "sender": "REPLACE IN PRIVATE LOCAL CONFIG ONLY",
+  "recipient": "REPLACE IN PRIVATE LOCAL CONFIG ONLY"
+}

@@ -1,0 +1,203 @@
+{
+  "study": "RGR-PUB-001",
+  "status": "B09_REVIEW_CANDIDATE_NOT_FROZEN_NOT_RATIFIED_NOT_AUTHORIZATION",
+  "prepared_at_utc": "2026-12-08T21:18:47.275134+00:00",
+  "target_date_halifax": "2026-12-09",
+  "author": "OpenAI Codex (D41)",
+  "protocol": {
+    "path": "protocol/RGR-PUB-001-protocol-v0.3-rc1.md",
+    "sha256": "84265c32d1047b0f18ca0df0c16bc65f096ecfb702847e5c9003a6e3883ef61e"
+  },
+  "adopted_amendments": [
+    {
+      "id": "B1",
+      "path": "protocol/PROTOCOL-AMENDMENT-B1-2026-12-02.md",
+      "sha256": "03114f19c30e8f3d3ad1327568b95fe77f5f4f7bf57b9f315ae18d80608a415a",
+      "bytes": 2740
+    },
+    {
+      "id": "B2",
+      "path": "protocol/PROTOCOL-AMENDMENT-B2-2026-12-02.md",
+      "sha256": "2d1555293e6582d017866225176e6140063b043aabe88ea637dce8630d0d595c",
+      "bytes": 3103
+    },
+    {
+      "id": "B3",
+      "path": "protocol/PROTOCOL-AMENDMENT-B3-2026-12-04.md",
+      "sha256": "76b009161ccd0f9abd882a3ed44537c7ebfb68e74d6b3b2f02e57d366b30a45c",
+      "bytes": 6730
+    },
+    {
+      "id": "B4",
+      "path": "protocol/PROTOCOL-AMENDMENT-B4-2026-12-04.md",
+      "sha256": "d4ef46110f154293195fc25ed3563113fae445e5d8bff3ed2b41fc7bae94ae68",
+      "bytes": 8220
+    },
+    {
+      "id": "B5",
+      "path": "protocol/PROTOCOL-AMENDMENT-B5-2026-12-05.md",
+      "sha256": "14a91a0b61409299bb1817ede4c328c3c52f239e55209d7c5502fac8aed49495",
+      "bytes": 13402
+    },
+    {
+      "id": "C",
+      "path": "protocol/PROTOCOL-AMENDMENT-C-2026-12-04.md",
+      "sha256": "b754c760c942cd95b68ca7618eb33de06e14787e8a445e7525ef252ec4628259",
+      "bytes": 5470
+    },
+    {
+      "id": "B6",
+      "path": "protocol/PROTOCOL-AMENDMENT-B6-2026-12-05.md",
+      "sha256": "3982ed728eaec083eb5c205e8826a1584158178a4f6a8325b7508f7d8f56cf24",
+      "bytes": 13350
+    },
+    {
+      "id": "D",
+      "path": "protocol/PROTOCOL-AMENDMENT-D-2026-12-05.md",
+      "sha256": "ba0434eced1fab3f44c76cdf734e9ff6d35f3a21b321b69bf56f9c79dc3a7039",
+      "bytes": 17928
+    },
+    {
+      "id": "E",
+      "path": "protocol/PROTOCOL-AMENDMENT-E-2026-12-06.md",
+      "sha256": "0d20baf2d9d8d1a99603d2e1250fdfef779c6025d4d60db802243ff2deac4569",
+      "bytes": 15562
+    },
+    {
+      "id": "F",
+      "path": "protocol/PROTOCOL-AMENDMENT-F-2026-12-07.md",
+      "sha256": "0ea83759b9edf109f5b81249a8457151a45ab0e19cee9f911b58e5ed1ca4fce8",
+      "bytes": 23945
+    },
+    {
+      "id": "G",
+      "path": "protocol/PROTOCOL-AMENDMENT-G-2026-12-07.md",
+      "sha256": "c31cb81e9c00d005bc5c5a17369e360ca33330484f3924f2bcab27f282017b9c",
+      "bytes": 31891
+    },
+    {
+      "id": "H",
+      "path": "protocol/PROTOCOL-AMENDMENT-H-2026-12-07.md",
+      "sha256": "2b4bebb6eb59d86bf1e7831f6e83f33e55cb0043b0a5fa0a7fe76b1326263bf4",
+      "bytes": 14889
+    },
+    {
+      "id": "J",
+      "path": "protocol/PROTOCOL-AMENDMENT-J-2026-12-07.md",
+      "sha256": "db4c959e573c46e2c9a0c736f444a913a348fb72d5624746bfe095457e14b27f",
+      "bytes": 3060
+    },
+    {
+      "id": "I",
+      "path": "protocol/PROTOCOL-AMENDMENT-I-2026-12-07.md",
+      "sha256": "25564cbff77b4720e4af385cae8b0af640d6f2a6db1a25064ea6aa16b77b9a7b",
+      "bytes": 11985
+    },
+    {
+      "id": "K",
+      "path": "protocol/PROTOCOL-AMENDMENT-K-2026-12-08.md",
+      "sha256": "3bc9b38a67e03344545680b397604b78f2a50f8a38c1a7e8520dd88707b699c7",
+      "bytes": 2239
+    }
+  ],
+  "protected_baseline": {
+    "path": "harness/records/phase-b2/protected-before-20261208-k.json",
+    "sha256": "5c97f50bb70b6fb71a06a08b2551951ec893ef1bffae197574ab4102b8a919c7",
+    "six_sets_match": true,
+    "parent_I_sha256": "06ba50cc4e9558eaf8162d508906b29925fc0e61d5ea6b7df491411980190b3b"
+  },
+  "public_repository": "https://github.com/emberwill/emberwall-site.git",
+  "public_branch": "main",
+  "public_record": "_records/rgr-pub-001-2026-12-09",
+  "source_checkout": "F:\\Workbench\\emberwall-wx-inspection-publication-20261208",
+  "observed_local_main": "d6834a97a20330f85378930980cd9b01dc9ca77d",
+  "required_precedent_ancestor": "aa8bf29df3cd00905657b70a7b3a111aabb3a096",
+  "freeze_commit": null,
+  "external_timestamp": null,
+  "payload_allowlist": {
+    "path": "PUBLIC-FILE-MAP.json",
+    "sha256": "72d43f67457221992c6c79b2c6065a9ca02ab023dca2e057d74eec971b533bf8",
+    "source_files": 163,
+    "additional_generated": [
+      "PUBLIC-FILE-MAP.json",
+      "FREEZE-MANIFEST.json",
+      "PAYLOAD.sha256"
+    ]
+  },
+  "scoring_and_forecasts": {
+    "path": "SCORING-AND-FORECASTS.md",
+    "sha256": "02f28fac6bc8c032027d1b3dcfb452c5169308e991025ea6af4d07f63e4c6214",
+    "D_F4": "240 total /180 draft /60 nondraft",
+    "G_research": "246 cumulative, unused audit time quarantined",
+    "I": "no annotator or retrospective source audit; null audit scores/denominators",
+    "K": "CAD60 cap, CAD42 warning"
+  },
+  "qualification": {
+    "tests": 478,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "fresh_offline_run": true,
+    "private_receipt": {
+      "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\verification\\verification.json",
+      "sha256": "20968426ce660be229477c291ebcd6560a56e1e112abec29ccfa1311e1f0ffe4",
+      "bytes": 7832
+    }
+  },
+  "evidence_index": {
+    "path": "CURRENT-EVIDENCE.json",
+    "sha256": "4354f19d2c8b772b64866ff13391f43ecbb8557a46fe53af16e35dc92471884b"
+  },
+  "missing_pins": "Freeze ID/timestamp remain the Part2 act; Part3 exact final grant/read-back/ratification remain activation gates. Actual launch times/presence, capacity/probes and occurrence DOI/outputs/token are required at their proper stage. Unknown account fees and partial actual spend are explicitly recorded.",
+  "activation_sequence": "Part2 authorized freeze record, then Part3 new final grant / offline C34 / read-back / exact-hash ratification. Earlier grants and formation files unchanged.",
+  "excluded_contents": [
+    "credentials/environment values",
+    "local-config",
+    "raw setup log/inbox addresses",
+    "q01 evidence",
+    "human scoring",
+    "sealed material",
+    "earlier grants/formation content",
+    "unrelated site edits"
+  ],
+  "timestamp_method": "Push only the new reviewed record commit to public origin/main after Will says freeze RGR-PUB-001 on/after 9 Dec. Preserve push receipt and public GitHub commit/tree URL. Capture GitHub server-generated push-event created_at bound to that exact commit, or Will-observed public receipt with its provenance limits. Git author/committer dates alone are not independent timestamps. No timestamp has been obtained in Part1; no additional timestamp service mutation is planned.",
+  "parent_manifest": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\FREEZE-MANIFEST.json",
+    "sha256": "f733dd07a3445b808a00ded6178bcac3d0b536d38902078011692834117cdded",
+    "bytes": 5911
+  },
+  "parent_0849_addendum": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\FREEZE-ADDENDUM-0849.json",
+    "sha256": "24e507c3f9c0dcbe9185c9444a994eb81e38c911081388672492da617ff1dc55",
+    "bytes": 1591
+  },
+  "public_main_readonly_observation": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\PUBLIC-MAIN-API.json",
+    "sha256": "37c7a9996860fd0e3e8523bbb67ee27cd5484c59fd4bfef4d873daed7d37bd0e",
+    "bytes": 1526
+  },
+  "private_prospective_grant": {
+    "canonical_sha256": "317287d36f9fe5b3199b3a9f9102c9c0581b929e5d1e0858b842b54532c8e90c",
+    "byte_sha256": "bc5b407763562c110eaf50e62d2a04151b9939853a315bfc841f90a0ec205b20",
+    "ratified": false
+  },
+  "Tests_publication": {
+    "commit": "d6834a97a20330f85378930980cd9b01dc9ca77d",
+    "evidence_addendum_sha256": "6723325802de7fecf0afed03ee24cc9ad3f585f7c9194cdab8b87f6ade6b0cba"
+  },
+  "A20_A31": {
+    "source_sha256": "93afa36ea31662adc9e81de9c0f6b06887116acfe66d96050f70f4c16f7be458",
+    "version": "0.1",
+    "met": true,
+    "bibliography_sha256": "168f972acbd6d2c3fb8c4fe985dff66a978bba5753721169617b1b3905105ec1"
+  },
+  "readiness": {
+    "path": "FREEZE-READINESS-2026-12-08-1718.md",
+    "sha256": "0c27c5391b0b6b6365c616b8c595ae3642d4173a6c1024b70b5870bce6c15146",
+    "counts": {
+      "met": 43,
+      "not applicable": 3,
+      "open": 4
+    }
+  }
+}

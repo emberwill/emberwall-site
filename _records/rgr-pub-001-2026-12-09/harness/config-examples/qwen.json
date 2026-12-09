@@ -1,0 +1,14 @@
+{
+  "model": "REPLACE WITH EXACT LOCAL qwen3 TAG INCLUDING SIZE",
+  "digest": "REPLACE WITH FULL 64-HEX LOCAL DIGEST",
+  "quantization": "REPLACE WITH OBSERVED QUANTISATION",
+  "runtime_version": "REPLACE WITH OBSERVED OLLAMA VERSION",
+  "num_ctx": 0,
+  "num_predict": 4096,
+  "temperature": 0,
+  "seed": 42,
+  "think": false,
+  "template_sha256": "REPLACE WITH SHA256 OF EXACT LOCAL TEMPLATE UTF8 BYTES",
+  "template_allowance_verified_by": "UNCONFIRMED",
+  "token_measurements": {}
+}

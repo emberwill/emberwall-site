@@ -1,0 +1,32 @@
+{
+  "principal": "Will",
+  "at": "2026-12-08T12:57:00-04:00",
+  "authority_prompt_sha256": "04ace896b90399adbd17babdfcd1a834932e6d42fb74b6965dac1fd4ba12feb1",
+  "quotes": [
+    "K adopted.",
+    "Mistral request limit granted.",
+    "Bibliography approved.",
+    "PDF doesn't need the tabs, I think, but the filter idea is smart.",
+    "I don't have the ability to make the source edits at this moment. Those should be saved to the .md as well as to anything else we're building the website or PDF(s) with."
+  ],
+  "proposal_sha256": "88bc638676755d5dc3147eca27d8ae081ae61222d042d8555c0793dad7b53954",
+  "adopted_sha256": "3bc9b38a67e03344545680b397604b78f2a50f8a38c1a7e8520dd88707b699c7",
+  "parent_baseline_sha256": "06ba50cc4e9558eaf8162d508906b29925fc0e61d5ea6b7df491411980190b3b",
+  "baseline_sha256": "5c97f50bb70b6fb71a06a08b2551951ec893ef1bffae197574ab4102b8a919c7",
+  "sole_protected_addition": "PROTOCOL-AMENDMENT-K-2026-12-08.md",
+  "bibliography": {
+    "file_sha256": "ee203ca5b65cc7b389d6f74ab75ef4c65a95020e3db3224956a04b0a55bc5c7e",
+    "record_sha256": {
+      "saltzer1975protection": "8e8583089c6e9810df7215c8b4f29ddd8642973de58107e573498d4afb375ced",
+      "pan2023logiclm": "f2eec82fd46fa2b22a358c0db68ac961a3e10d4251e2aa168df5505d0ae49c7f",
+      "cosler2023nl2spec": "5b948e0c4be8598ca5db437e469cacec4fe54822f38737fe16c375dbf6a7ed0c"
+    },
+    "approved": true,
+    "approval_separate_from_final_source": true,
+    "repeat_final_source_import_required": true
+  },
+  "Mistral_adopted_wording": "Hold before submission unless the conservative complete input bound plus the maximum output reserve is strictly below 100,000 tokens and fits the minute budget; never truncate; a 429 keeps the reservation and needs reconciliation; no implicit retry.",
+  "source_final": false,
+  "grant_activation": false,
+  "provider_calls": 0
+}

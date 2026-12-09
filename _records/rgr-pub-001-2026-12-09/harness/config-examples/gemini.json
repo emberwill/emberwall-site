@@ -1,0 +1,22 @@
+{
+  "transport": "gemini-api-b2",
+  "model": "PENDING",
+  "expected_model_version": "PENDING",
+  "confirmed_by": "PENDING",
+  "project_id": "PENDING",
+  "paid_tier_verified_by": "PENDING",
+  "terms_source": "https://ai.google.dev/gemini-api/terms#data-use-paid",
+  "terms_observed_at": "PENDING",
+  "price_source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-neon",
+  "price_observed_at": "PENDING",
+  "input_usd_per_million": 3.0,
+  "output_usd_per_million": 15.0,
+  "input_token_limit": 1048576,
+  "output_token_limit": 65536,
+  "max_output_tokens": 32768,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64,
+  "seed": 42,
+  "thinking_level": "HIGH"
+}

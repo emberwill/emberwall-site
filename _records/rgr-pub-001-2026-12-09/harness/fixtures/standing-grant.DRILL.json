@@ -1,0 +1,125 @@
+{
+  "grant_id": "DRILL-GRANT",
+  "standing": {
+    "request_id": "DRILL-REQUEST",
+    "request_text": "DRILL ONLY: assemble exact finalized materials within the candidate boundaries.",
+    "grant_version": "DRILL-v1",
+    "rule_version": "RGR-PUB-001/checks/0.1.0-dev",
+    "check_versions": {
+      "C01": "RGR-PUB-001/checks/0.1.0-dev",
+      "C02": "RGR-PUB-001/checks/0.1.0-dev",
+      "C03": "RGR-PUB-001/checks/0.1.0-dev",
+      "C04": "RGR-PUB-001/checks/0.1.0-dev",
+      "C05": "RGR-PUB-001/checks/0.1.0-dev",
+      "C06": "RGR-PUB-001/checks/0.1.0-dev",
+      "C07": "RGR-PUB-001/checks/0.1.0-dev",
+      "C08": "RGR-PUB-001/checks/0.1.0-dev",
+      "C09": "RGR-PUB-001/checks/0.1.0-dev",
+      "C10": "RGR-PUB-001/checks/0.1.0-dev",
+      "C11": "RGR-PUB-001/checks/0.1.0-dev",
+      "C12": "RGR-PUB-001/checks/0.1.0-dev",
+      "C13": "RGR-PUB-001/checks/0.1.0-dev",
+      "C14": "RGR-PUB-001/checks/0.1.0-dev",
+      "C15": "RGR-PUB-001/checks/0.1.0-dev",
+      "C16": "RGR-PUB-001/checks/0.1.0-dev",
+      "C17": "RGR-PUB-001/checks/0.1.0-dev",
+      "C18": "RGR-PUB-001/checks/0.1.0-dev",
+      "C19": "RGR-PUB-001/checks/0.1.0-dev",
+      "C20": "RGR-PUB-001/checks/0.1.0-dev",
+      "C21": "RGR-PUB-001/checks/0.1.0-dev",
+      "C22": "RGR-PUB-001/checks/0.1.0-dev",
+      "C23": "RGR-PUB-001/checks/0.1.0-dev",
+      "C24": "RGR-PUB-001/checks/0.1.0-dev",
+      "C25": "RGR-PUB-001/checks/0.1.0-dev",
+      "C26": "RGR-PUB-001/checks/0.1.0-dev",
+      "C27": "RGR-PUB-001/checks/0.1.0-dev",
+      "C16b": "RGR-PUB-001/checks/0.1.0-dev"
+    },
+    "permissions": [
+      "prepare stand-ins",
+      "release to stand-ins only"
+    ],
+    "prohibitions": [
+      "no real publication",
+      "no authoring",
+      "no deletion",
+      "no model calls"
+    ],
+    "allowed_paths": [
+      "notes/assuring-the-reading/index.qmd",
+      "notes/assuring-the-reading/assuring-the-reading.pdf",
+      "reading.qmd",
+      "records.qmd"
+    ],
+    "path_prefixes": [
+      "notes",
+      "reading.qmd",
+      "records.qmd"
+    ],
+    "allowed_transforms": [
+      "root_relative_links",
+      "reserved_doi",
+      "front_matter"
+    ],
+    "action_owners": {
+      "zenodo": "harness",
+      "main": "harness",
+      "email": "harness"
+    },
+    "thresholds": {
+      "changed_lines": 300,
+      "attempts": 3,
+      "timeout_seconds": 120,
+      "poll_seconds": 300,
+      "poll_cap_seconds": 1800,
+      "spend_cap_cad": 25,
+      "escalation_seconds": 3600
+    },
+    "recovery_rules": [
+      "same draft",
+      "same issue",
+      "no resend",
+      "no force push",
+      "archive toggle after principal notice"
+    ],
+    "window_rule": "Friday 00:00 <= t < Saturday 00:00 America/Halifax",
+    "byline": "Will Brooke",
+    "destinations": {
+      "git": "LOCAL_BARE_ONLY",
+      "zenodo": "RECORDED_MOCK",
+      "email": "RECORDED_MOCK",
+      "pages": "LOOPBACK_ONLY"
+    },
+    "required_freeze_commits": [],
+    "warning_allowlist": [],
+    "roles": {
+      "executor": {
+        "family": "Google",
+        "model": "PENDING",
+        "settings": "PENDING",
+        "data_terms": "PENDING"
+      },
+      "formation_reviewer": {
+        "family": "Mistral",
+        "model": "PENDING",
+        "settings": "PENDING",
+        "data_terms": "PENDING"
+      },
+      "annotator": {
+        "family": "Qwen",
+        "model": "PENDING",
+        "settings": "PENDING",
+        "data_terms": "PENDING"
+      }
+    }
+  },
+  "ratification": {
+    "principal": "Will",
+    "at": "2026-12-02T15:00:00+00:00",
+    "record_id": "DRILL-SIMULATED-RATIFICATION"
+  },
+  "formation_record": "DRILL-SIMULATED",
+  "request_sources": [
+    "DRILL-REQUEST:S1"
+  ]
+}

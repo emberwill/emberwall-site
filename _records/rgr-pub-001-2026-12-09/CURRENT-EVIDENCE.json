@@ -1,0 +1,100 @@
+{
+  "author": "OpenAI Codex (D41)",
+  "status": "CURRENT_BINDINGS_NOT_FREEZE",
+  "Tests": {
+    "commit": "d6834a97a20330f85378930980cd9b01dc9ca77d",
+    "commit_url": "https://github.com/emberwill/emberwall-site/commit/d6834a97a20330f85378930980cd9b01dc9ca77d",
+    "deployment": "https://github.com/emberwill/emberwall-site/actions/runs/48127232612",
+    "deployment_conclusion": "success",
+    "page": "https://emberwall.net/cases/weather-governed.html",
+    "packet_sha256": "162ee082d403d4838f0c9a249b4f6eb06bc0b19dfaf2464631ff372274bc6f63",
+    "private_publication_evidence": {
+      "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\wx-inspection-publication-20261208\\FREEZE-CANDIDATE-EVIDENCE-ADDENDUM.json",
+      "sha256": "6723325802de7fecf0afed03ee24cc9ad3f585f7c9194cdab8b87f6ade6b0cba",
+      "bytes": 7238
+    }
+  },
+  "A20": {
+    "path": "F:\\Workbench\\Claude outputs\\weather-governed-2026-12-08.md",
+    "sha256": "93afa36ea31662adc9e81de9c0f6b06887116acfe66d96050f70f4c16f7be458",
+    "version": "0.1",
+    "body_unchanged": true,
+    "only_authorized_edit": "version: \"PROVISIONAL-NOT-APPROVED\" -> version: \"0.1\"",
+    "prior_source_sha256": "b9e6b2ab0b0ad00d9865bdd5a7887b3cf50bd0ab6a1314137117cd69f402343b",
+    "declaration": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\weather-governed-final-a20-20261208\\FINAL-SOURCE-DECLARATION-v0.1.json",
+    "declaration_sha256": "d42f2295f0cc0eac2e18defd6ab3a3274715501283f04c81891f31a8d4a42eac"
+  },
+  "final_pdf": {
+    "sha256": "184bf1d986ce65fc3de7271d22324a38ad543678dc5298fbca8f694afb47d27e",
+    "pages": 12,
+    "warnings": 0,
+    "C14": "pass",
+    "all_pages_inspected": true
+  },
+  "A31": {
+    "sources": 3,
+    "hold": null,
+    "bibliography_sha256": "168f972acbd6d2c3fb8c4fe985dff66a978bba5753721169617b1b3905105ec1",
+    "raw_record_hashes": {
+      "saltzer1975protection": "8e8583089c6e9810df7215c8b4f29ddd8642973de58107e573498d4afb375ced",
+      "pan2023logiclm": "f2eec82fd46fa2b22a358c0db68ac961a3e10d4251e2aa168df5505d0ae49c7f",
+      "cosler2023nl2spec": "5b948e0c4be8598ca5db437e469cacec4fe54822f38737fe16c375dbf6a7ed0c"
+    },
+    "separate_author_approval": true
+  },
+  "verification": {
+    "tests": 478,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "protected_sets": 6,
+    "baseline": "5c97f50bb70b6fb71a06a08b2551951ec893ef1bffae197574ab4102b8a919c7"
+  },
+  "account_limits": {
+    "kind": "PARTIAL_ACCOUNT_RECONCILIATION_NOT_REFUND",
+    "account_observations": {
+      "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\ACCOUNT-CHECKS-CLAUDE-2026-12-08.md",
+      "sha256": "0e731f61b23657775e6b2cbfa5fd41ac93b1eb5b3606539bb71cb11407e9d1eb",
+      "bytes": 3509
+    },
+    "ledger": {
+      "path": "F:\\Workbench\\RGR-TEST-2\\harness\\records\\budget\\G\\spend.jsonl",
+      "sha256": "77899afa25a9626521ff0b0d14a8055b1e0832a6e9aca936035244eeabbe8f55",
+      "bytes": 2477
+    },
+    "reserved_cad": "4.6184768700",
+    "actual_total_cad": null,
+    "Gemini_study_billed_cad": "1.54",
+    "Gemini_period": "1 November to 8 December 2026; tax not shown",
+    "Mistral_org_estimates_study_models_usd": "0.79",
+    "Mistral_study_actual_usd": null,
+    "Mistral_limit": "Model estimates include non-study calls and cannot be reconciled as actual study spend",
+    "J_actual_usd": null,
+    "J_retained_max_reservation_usd": "0.40",
+    "refunds": 0,
+    "remaining_calls": {
+      "core_Gemini_initial_max": 3,
+      "core_Gemini_check_linked_repair_max": 3,
+      "Mistral_contingency_max": 2,
+      "annotator": 0
+    },
+    "hard_bound_core_plus_formation_cad": "39.4229589180",
+    "conditional_with_deferred_extra_cad": "51.1063401660",
+    "CAD60_headroom_conditional_cad": "8.8936598340",
+    "unconfirmed": {
+      "Gemini_study_billed_cad": "1.54",
+      "Mistral_study_actual_usd": null,
+      "J_actual_usd": null,
+      "Buttondown_plan_and_charges": "unconfirmed, Will to check",
+      "GitHub_Actions_usage_and_charges": "unconfirmed, Will to check",
+      "Zenodo_storage": "unconfirmed, Will to check",
+      "freeze_disposition": "Record these unknowns; they do not change frozen rules or block the record-only freeze. Confirm sufficient service capacity and fundable reservation before launch; no fee or tax is assumed zero."
+    },
+    "freeze_effect": "Unknown billing totals and nonmodel capacity are explicitly recorded, with prior reservations retained. They do not prevent freezing the rules. Capacity/prices/fundable complete reservation must be confirmed at each actual launch; no zero charge or authority for an extra is inferred."
+  },
+  "private_final_source_annex": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\weather-governed-final-a20-20261208\\FINAL-SOURCE-A20-A31-ADDENDUM.json",
+    "sha256": "abe37a3ba82c8ce2634af2b65cc9d1f71078c53def21e513a555df5ba14a4ee5",
+    "bytes": 6291
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "selected_at": "2026-12-08T10:38:29.588712+00:00",
+  "profile": "G-H-J-I-source-audit-removed",
+  "profile_path": "F:\\Workbench\\RGR-TEST-2\\harness\\records\\phase-b2\\audit-removal-adopted-20261208\\scope-profile.json",
+  "profile_sha256": "7807d6627fc54b836cb09c642e5c9b85b87854f71953c010a1b49753715b0714",
+  "adoption_path": "F:\\Workbench\\RGR-TEST-2\\harness\\records\\phase-b2\\audit-removal-adopted-20261208\\adoption.json",
+  "adoption_sha256": "e5b9a9f42c0215b0682c13713e42406b5f8bd44f51e6f13baef3a37bbdd6dff2",
+  "reporting_module": "pubharness.audit_scope_i",
+  "final_grant_activation": false,
+  "final_grant_requirement": "Must explicitly incorporate G/H/J/I, actual failed Sol result and removed audit; do not use historical G human-only defaults."
+}

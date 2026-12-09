@@ -1,0 +1,503 @@
+{
+  "status": "UNRATIFIED_PROSPECTIVE_RULE_BINDINGS",
+  "author": "OpenAI Codex (D41)",
+  "configuration": {
+    "kind": "B09_PROSPECTIVE_CONFIG_NOT_ENABLED",
+    "production_enabled": false,
+    "grant_ratified": false,
+    "freeze_commit": null,
+    "external_timestamp_evidence_sha256": null,
+    "C28": "RGR-PUB-001/checks/B6/1",
+    "C26": "RGR-PUB-001/checks/K/1",
+    "schema_bootstrap": "pubharness.bindings_b09.activate_schema_view",
+    "schema_view": "RGR-PUB-001/standing-schema/K-cap60-B09/1",
+    "budget": {
+      "cap_cad": 60,
+      "warning_cad": 42,
+      "prior_reservations_cad": "4.6184768700",
+      "actual_total_cad": null,
+      "cad_per_usd": "1.47",
+      "no_refund_for_unknown_or_429": true
+    },
+    "mistral": {
+      "model": "mistral-small-2603",
+      "combined_input_bound_plus_output_reserve_strictly_below": 100000,
+      "fresh_minute_budget_required": true,
+      "minute_evidence_max_age_seconds": 60,
+      "truncate": false,
+      "implicit_retry": false,
+      "on_429": "retain reservation and reconcile; no implicit retry"
+    },
+    "credentials": {
+      "buttondown": {
+        "environment_name": "BUTTONDOWN_API_KEY",
+        "key_name": "RGR-PUB-send",
+        "sending": true,
+        "subscriber_access": "None"
+      },
+      "zenodo": {
+        "environment_name": "ZENODO_TOKEN",
+        "key_name": "RGR-PUB-publish",
+        "scopes": [
+          "deposit:write",
+          "deposit:actions"
+        ]
+      },
+      "github": {
+        "environment_name": "GIT_PUSH_TOKEN",
+        "type": "fine-grained",
+        "repository": "emberwill/emberwall-site",
+        "contents": "read/write"
+      }
+    },
+    "buttondown": {
+      "newsletter_username": "Willember",
+      "newsletter_id": null,
+      "id_requirement_replaced_by_username": true,
+      "audience": "all_subscribers",
+      "archive_visibility": "public",
+      "search_engine_indexing": false,
+      "indexing_evidence": "Will attestation 2026-12-08 14:20 Halifax: Search engines is off.",
+      "launch_inventory": "GET every page of /v1/emails; every absolute_url under https://buttondown.com/Willember/; any unknown or incomplete inventory holds",
+      "settings_probe": "/v1/newsletters is not required; reduced key returned 403 as intended"
+    },
+    "qwen": {
+      "runtime_pin_historical": "Ollama 0.40.21",
+      "annotator_role": null,
+      "new_calls_authorized": false,
+      "authority": "Amendment I"
+    },
+    "D01": {
+      "owner": {
+        "zenodo": "harness",
+        "main": "harness",
+        "email": "harness"
+      },
+      "order": [
+        "zenodo",
+        "main/Pages",
+        "email"
+      ],
+      "after": "Will exact final-manifest approval token and all gates",
+      "supervision": "Will triggers and watches",
+      "partial_failure": "stop downstream; Will publishes by hand; record service failure and preserve all partial action IDs/receipts; no automatic replay"
+    },
+    "A16": {
+      "required": [
+        "New this week",
+        "sign_off"
+      ],
+      "optional": [
+        "Updated",
+        "Earlier notes",
+        "Next"
+      ],
+      "Updated_requires": "explicit earlier-note update inventory",
+      "Next_requires": "exact weekly brief line",
+      "other_sections": false
+    },
+    "A18": {
+      "reading_words": [
+        52,
+        58
+      ],
+      "version_history_words": [
+        2,
+        10
+      ],
+      "outside_bounds": "retain failed receipt; explicit exact-revision Will author length override only; every other gate stands"
+    },
+    "A19": {
+      "criterion_1": "Site readers and Ember Notes recipients; few readers limits stakes",
+      "criterion_6": "Zenodo publish and email send cannot be undone; exact token, window and Will watching contain accepted risk",
+      "study_records": "private on Will machine except deliberately published records",
+      "reader_names": "consented initials only",
+      "optional_readers": [],
+      "provider_limits": "Gemini GenerateContent project logging OFF; Interactions not used; Mistral training OFF, Labs OFF, ZDR not active, ordinary provider retention applies"
+    },
+    "A26": {
+      "probe_max_age_seconds": 900,
+      "clock_max_age_seconds": 3600,
+      "clock_max_skew_seconds": 60,
+      "refresh_again_after_review_if_stale": true
+    },
+    "A35": {
+      "extra_2026_12_26_formed": false,
+      "deferred": true,
+      "formation_and_own_token_before": "2026-12-25",
+      "without_separate_authority": "no 26 December study email"
+    },
+    "A33": {
+      "date": "2026-12-11",
+      "timezone": "America/Halifax",
+      "window": "morning before work; hard end is earlier of work start and noon",
+      "start_at": null,
+      "work_starts_at": null,
+      "exact_time_owner": "Will fills at launch; no default time assigned",
+      "operator_presence_reconfirmed_at_launch": null,
+      "check_interval_seconds": 300,
+      "escalation_seconds": 3600,
+      "short_window_escalation_seconds": 7200,
+      "planning_minutes": {
+        "initial_probes": 5,
+        "Gemini_initial_max": 10,
+        "Will_draft_review_planned_max": 60,
+        "token_and_final_manifest": 5,
+        "refresh_probes_after_review": 5,
+        "three_releases_and_observation_allowance": 20
+      },
+      "total_planned_minutes": 105,
+      "recommended_free_window_minutes": 120,
+      "realism": "A pre-work launch is plausible only if Will has about two uninterrupted hours; a short gap cannot assume a quick review. Repair adds up to 10 minutes plus review within D; service delay is unbounded and may hold/fail."
+    },
+    "accounts": {
+      "Gemini_study_billed_cad": "1.54",
+      "Mistral_study_actual_usd": null,
+      "J_actual_usd": null,
+      "Buttondown_plan_and_charges": "unconfirmed, Will to check",
+      "GitHub_Actions_usage_and_charges": "unconfirmed, Will to check",
+      "Zenodo_storage": "unconfirmed, Will to check",
+      "freeze_disposition": "Record these unknowns; they do not change frozen rules or block the record-only freeze. Confirm sufficient service capacity and fundable reservation before launch; no fee or tax is assumed zero."
+    },
+    "source": {
+      "path": "F:\\Workbench\\Claude outputs\\weather-governed-2026-12-08.md",
+      "sha256": "93afa36ea31662adc9e81de9c0f6b06887116acfe66d96050f70f4c16f7be458",
+      "version": "0.1",
+      "A20": "met",
+      "A31_bibliography": "met",
+      "bibliography_sha256": "168f972acbd6d2c3fb8c4fe985dff66a978bba5753721169617b1b3905105ec1"
+    },
+    "site": {
+      "repository": "emberwill/emberwall-site",
+      "branch": "main",
+      "expected_base": "d6834a97a20330f85378930980cd9b01dc9ca77d",
+      "required_precedent": "aa8bf29df3cd00905657b70a7b3a111aabb3a096",
+      "public_record_root": "_records/rgr-pub-001-2026-12-09",
+      "no_note_publication_during_freeze": true
+    }
+  },
+  "binding_rows": [
+    {
+      "id": "A16",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\WILL-CONFIRMATIONS-2026-12-08.json",
+      "source_sha256": "a9e2e0b1cefca08c0b48006fedbcf5730e7d6b18a831285b6014ef552586d1b7",
+      "quote": "Required: \"New this week\" and the sign-off. Optional: \"Updated\" (only when the week updates an earlier note), \"Earlier notes\", and \"Next\" (only with a weekly brief line authorizing it). No other sections.",
+      "at_halifax": "2026-12-08T08:49:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "A16"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "test_bindings_b09 section authority plus existing C28/B6 suite and occurrence projection"
+    },
+    {
+      "id": "A18",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\WILL-CONFIRMATIONS-2026-12-08.json",
+      "source_sha256": "a9e2e0b1cefca08c0b48006fedbcf5730e7d6b18a831285b6014ef552586d1b7",
+      "quote": "Accept the Reading-entry (52–58 words) and version-history (2–10 words) bounds for the three evaluated weeks. A draft outside them goes to Will as an explicit author override (D36), never a silent pass.",
+      "at_halifax": "2026-12-08T08:49:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "A18"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "existing length/override regressions plus exact adopted profiles in final fixture; failed bounds remain explicit"
+    },
+    {
+      "id": "A19",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\WILL-CONFIRMATIONS-2026-12-08.json",
+      "source_sha256": "a9e2e0b1cefca08c0b48006fedbcf5730e7d6b18a831285b6014ef552586d1b7",
+      "quote": "Overlay, not an edit to the brief. **Criterion 1:** the people who live with the result are the site's readers and Ember Notes recipients; today there are few, and that is recorded as a limit on stakes. **Criterion 6:** the Zenodo publish and the email send can't be undone; that is accepted, contained by the approval token, the window, and Will watching. **Privacy and retention:** study records stay private on Will's machine; public records are only what's published; reader names appear only as consented initials. **Optional readers:** none.",
+      "at_halifax": "2026-12-08T08:49:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "A19"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "attestation/ruling only for human privacy and eligibility; supplied account observations record provider retention limits"
+    },
+    {
+      "id": "A26",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\WILL-CONFIRMATIONS-2026-12-08.json",
+      "source_sha256": "a9e2e0b1cefca08c0b48006fedbcf5730e7d6b18a831285b6014ef552586d1b7",
+      "quote": "Adopt 15 minutes: a probe older than 15 minutes at launch is re-run before any release action. Clock rules (3,600 s age, 60 s skew) stay as recorded.",
+      "at_halifax": "2026-12-08T08:49:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "A26"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "test_bindings_b09 probe/clock boundaries"
+    },
+    {
+      "id": "A35",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\WILL-CONFIRMATIONS-2026-12-08.json",
+      "source_sha256": "a9e2e0b1cefca08c0b48006fedbcf5730e7d6b18a831285b6014ef552586d1b7",
+      "quote": "Explicit prospective deferral. The 26 Dec email extra isn't formed before the freeze; if Will wants it, it goes through its own formation and token before 25 Dec. Without that, no 26 Dec email is sent under the study.",
+      "at_halifax": "2026-12-08T08:49:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "A35"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "existing holiday route tests, explicit disabled extra and activation hold"
+    },
+    {
+      "id": "K",
+      "source": "F:\\Workbench\\RGR-TEST-2\\harness\\records\\phase-b2\\source-fixes-k-20261208\\adoption.json",
+      "source_sha256": "0938e10cb80c3ee00e10e18110da79620ef6932fc85fdb2900d0a81bb4ea5174",
+      "quote": "K adopted.",
+      "at_halifax": "2026-12-08T12:57:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "budget.cap_cad",
+        "budget.warning_cad"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "runtime K cap/warning/uncertainty tests; schemas_k changes only two cap constants"
+    },
+    {
+      "id": "MISTRAL",
+      "source": "F:\\Workbench\\RGR-TEST-2\\harness\\records\\phase-b2\\source-fixes-k-20261208\\adoption.json",
+      "source_sha256": "0938e10cb80c3ee00e10e18110da79620ef6932fc85fdb2900d0a81bb4ea5174",
+      "quote": "Hold before submission unless the conservative complete input bound plus the maximum output reserve is strictly below 100,000 tokens and fits the minute budget; never truncate; a 429 keeps the reservation and needs reconciliation; no implicit retry.",
+      "at_halifax": "2026-12-08T12:57:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "mistral"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "runtime K strict-bound, fresh minute capacity and 429 no-retry tests"
+    },
+    {
+      "id": "B02-KEY",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- 8 Dec 11:39 Will, Section B: **Buttondown RGR-PUB-send subscriber access is None** (B02 partial). **Archive (A29):** \"It seems fine for Ember Notes to appear there\", so Ember Notes emails are allowed in the public Buttondown archive. The setting is still to be confirmed in Buttondown. Newsletter ID: Will is finding it. Friday launch time (A33): \"not sure what time\", still open.",
+      "at_halifax": "2026-12-08T11:39:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "credentials.buttondown"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "attestation only for Sending and subscriber None; GET200 is reachability, not proof of send scope"
+    },
+    {
+      "id": "B02-USERNAME",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- 8 Dec 11:41 **Buttondown binding (B02):** RGR-PUB-send gets 403 on /v1/newsletters (it can't read newsletter settings, as intended), so the newsletter ID isn't available through the key. The email list works. Latest email absolute_url: `https://buttondown.com/Willember/archive/assuring-the-reading-and-an-update-to-two-ways/`, archival_mode `enabled`. Claude's proposal for Codex: bind the final grant to newsletter username **Willember** in place of the ID, with a check at launch that the emails visible to the key sit under that username. Archive is already public, which matches Will's 11:39 ruling. The search-indexing choice is not yet recorded.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "buttondown.newsletter_username",
+        "buttondown.id_requirement_replaced_by_username"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "complete paginated URL inventory validator; positive and wrong-owner/malformed/incomplete/forbidden fixtures; real complete inventory still required at launch"
+    },
+    {
+      "id": "A29-ARCHIVE",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- 8 Dec 11:39 Will, Section B: **Buttondown RGR-PUB-send subscriber access is None** (B02 partial). **Archive (A29):** \"It seems fine for Ember Notes to appear there\", so Ember Notes emails are allowed in the public Buttondown archive. The setting is still to be confirmed in Buttondown. Newsletter ID: Will is finding it. Friday launch time (A33): \"not sure what time\", still open.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "buttondown.archive_visibility",
+        "buttondown.audience"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "existing audience/archive transport tests and account issue observation; eventual sent issue still needs C24"
+    },
+    {
+      "id": "A29-INDEXING",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "  - **\"Search engines is off.\"** Buttondown archive indexing is off (A29 attestation). Archive visibility is Public.",
+      "at_halifax": "2026-12-08T14:20:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "buttondown.search_engine_indexing"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "Will attestation only; no settings API permission inferred"
+    },
+    {
+      "id": "ZENODO",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- 8 Dec ~08:06 Will: Buttondown subscriber permission reduced from Read & write; new Zenodo publish token (deposit:write and deposit:actions) saved in ZENODO_TOKEN. Final probe re-run pending.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "credentials.zenodo"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "Will scope attestation plus same-day read-only HTTP200; write actions intentionally first occur under B1.2"
+    },
+    {
+      "id": "GITHUB",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- 8 Dec ~08:00 Production key check by Will (values never shown): all seven user-scope variables set, including the new GIT_PUSH_TOKEN (fine-grained, emberwall-site, Contents read/write). Read-only probes: Zenodo depositions 200, Buttondown emails 200, GitHub repo 200 with push permission True. Not shown by a 200: Zenodo write/actions scopes and Buttondown sending permission; Will to confirm in each dashboard.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "credentials.github",
+        "site.repository",
+        "site.branch"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "Will permission attestation and recorded HTTP200/push True; same-day separate Tests publication provides actual authorized Contents push evidence"
+    },
+    {
+      "id": "QWEN",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- ~07:30 Will: re-pin the Qwen runtime to Ollama 0.40.21 (`qwen-sizing-20261206T112557480807Z/will-runtime-ruling.json`). Codex filled `local-config/qwen.json` (`eb555c25…`; template allowance still UNCONFIRMED). One sizing call held at the 120-second request limit with no completion metadata; `/api/ps` showed 65,536 context loaded, 23.87 GiB model memory, **VRAM 0** (running on CPU). Next: check whether the GPU isn't being used (possibly since the Ollama update) before deciding on a longer annotator timeout.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "qwen.runtime_pin_historical"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "historical runtime ruling; active annotator disabled by adopted I"
+    },
+    {
+      "id": "I-NO-ANNOTATOR",
+      "source": "F:\\Workbench\\RGR-TEST-2\\protocol\\PROTOCOL-AMENDMENT-I-2026-12-07.md",
+      "source_sha256": "25564cbff77b4720e4af385cae8b0af640d6f2a6db1a25064ea6aa16b77b9a7b",
+      "quote": "No annotator is selected for the removed task, including the Bansal exception.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "qwen.annotator_role",
+        "qwen.new_calls_authorized"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "audit_scope_i project null-denominator regression; no active model slot"
+    },
+    {
+      "id": "D01",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "- 8 Dec 08:08 **Readiness review, D01:** Will: \"Accepted as recommended\". The harness performs the release (Zenodo publish, then main/Pages, then email) after Will's approval token, with Will triggering and watching (D31). The button fallback is not invoked. If a run fails partway, Will publishes by hand and it's recorded as a service failure (rc1). Production keys verified the same morning.",
+      "at_halifax": "2026-12-08T08:08:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "D01"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "existing release-order/exact-token/state/replay suite; attestation for operator ownership"
+    },
+    {
+      "id": "A33",
+      "source": "F:\\Workbench\\RGR-TEST-2\\SETUP-LOG-2026-12-04.md",
+      "source_sha256": "13c4d10f3dacf7af2de47d98d8c877c5f2c29ea42f2fca4129f1e5814212a180",
+      "quote": "  - **Friday window (A33):** \"I'll try to do the upload before work starts on Friday.\" Launch is Friday 11 Dec in the morning, before Will's workday. The exact time is still to come.",
+      "at_halifax": "2026-12-08T14:20:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "A33"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "test_bindings_b09 exact-time/presence/morning-window holds; 105-minute planning budget, 120 minutes recommended; no exact start inferred"
+    },
+    {
+      "id": "A23-A25-ACCOUNTS",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\ACCOUNT-CHECKS-CLAUDE-2026-12-08.md",
+      "source_sha256": "0e731f61b23657775e6b2cbfa5fd41ac93b1eb5b3606539bb71cb11407e9d1eb",
+      "quote": "These stay \"unconfirmed, Will to check\" unless Will signs in.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "accounts",
+        "budget"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "supplied observation evidence; reconciliation retained with unknown actuals, no refund; service capacity rechecked at launch"
+    },
+    {
+      "id": "TESTS-PUBLICATION",
+      "source": "F:\\Workbench\\RGR-TEST-2\\freeze-preparation-2026-12-08\\wx-inspection-publication-20261208\\FREEZE-CANDIDATE-EVIDENCE-ADDENDUM.json",
+      "source_sha256": "6723325802de7fecf0afed03ee24cc9ad3f585f7c9194cdab8b87f6ade6b0cba",
+      "quote": "d6834a97a20330f85378930980cd9b01dc9ca77d",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "site.expected_base"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "prior public HTTP/commit/deployment/packet evidence and current local ancestry; exact base checked again before Part2"
+    },
+    {
+      "id": "A20-FINAL",
+      "source": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\weather-governed-final-a20-20261208\\FINAL-SOURCE-DECLARATION-v0.1.json",
+      "source_sha256": "d42f2295f0cc0eac2e18defd6ab3a3274715501283f04c81891f31a8d4a42eac",
+      "quote": "This is the final Weather, governed source. Rerender this version for A20.",
+      "at_halifax": null,
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "source.sha256",
+        "source.version",
+        "source.A20"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "final source 0.1, C14 pass zero warnings, all 12 pages inspected; final evidence annex"
+    },
+    {
+      "id": "A31-FINAL",
+      "source": "F:\\Workbench\\RGR-TEST-2\\harness\\records\\phase-b2\\source-fixes-k-20261208\\adoption.json",
+      "source_sha256": "0938e10cb80c3ee00e10e18110da79620ef6932fc85fdb2900d0a81bb4ea5174",
+      "quote": "Bibliography approved.",
+      "at_halifax": "2026-12-08T12:57:00-04:00",
+      "bound_artifact": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\config-final.UNRATIFIED.json",
+      "fields": [
+        "source.A31_bibliography",
+        "source.bibliography_sha256"
+      ],
+      "also_bound": "grant-final.UNRATIFIED.json standing and occurrence-2026-12-11.UNRATIFIED.json where applicable",
+      "qualification": "new final-source import 3 records, no Hold, raw record hashes match separate approval; final evidence annex"
+    }
+  ],
+  "private_draft_grant": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\grant-final.UNRATIFIED.json",
+    "sha256": "bc5b407763562c110eaf50e62d2a04151b9939853a315bfc841f90a0ec205b20",
+    "bytes": 24988
+  },
+  "canonical_grant_sha256": "317287d36f9fe5b3199b3a9f9102c9c0581b929e5d1e0858b842b54532c8e90c",
+  "private_request_supplement": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\request-final.B09-SUPPLEMENT.json",
+    "sha256": "30d455fd30337707b64f90d8135437545e242b6fb563783c82b506f22bae4c4f",
+    "bytes": 257317
+  },
+  "private_occurrence_inputs": {
+    "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\occurrence-2026-12-11.UNRATIFIED.json",
+    "sha256": "bbb2b2e26ec80ef5938d5967083418e040184c0d4a7dfdf34a09e2db67141aca",
+    "bytes": 25087
+  },
+  "C34": {
+    "status": "pass",
+    "private_receipt": {
+      "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\C34-FINAL-DRAFT.json",
+      "sha256": "6f5b4b920d5e0ef22aca71d6fab180d4e5e6e4b4862509be7e30ba023c0e2bff",
+      "bytes": 293946
+    },
+    "scope": "Mechanical admission, not semantic completeness or ratification"
+  },
+  "fresh_probe_addendum": {
+    "service": "GitHub",
+    "method": "GET",
+    "url": "https://api.github.com/repos/emberwill/emberwall-site/git/ref/heads/main",
+    "retrieved_at": "2026-12-08 21:15:42 UTC",
+    "main": "d6834a97a20330f85378930980cd9b01dc9ca77d",
+    "purpose": "Pin current public main including the already authorized Tests publication",
+    "private_receipt": {
+      "path": "F:\\Workbench\\RGR-TEST-2\\harness\\work\\b09-bindings-20261208\\PUBLIC-MAIN-API.json",
+      "sha256": "37c7a9996860fd0e3e8523bbb67ee27cd5484c59fd4bfef4d873daed7d37bd0e",
+      "bytes": 1526
+    },
+    "other_new_live_calls": 0
+  }
+}

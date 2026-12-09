@@ -1,0 +1,126 @@
+{
+  "email:New this week": {
+    "min": 33,
+    "max": 99,
+    "status": "adopted",
+    "sample_count": 1,
+    "observed": [
+      66
+    ],
+    "exemplar": "email-run0-2026-12-04.md",
+    "selector": "recurring section New this week",
+    "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+    "confirmation_reference": "C2"
+  },
+  "email:Updated": {
+    "min": 28,
+    "max": 84,
+    "status": "adopted",
+    "sample_count": 1,
+    "observed": [
+      56
+    ],
+    "exemplar": "email-run0-2026-12-04.md",
+    "selector": "recurring section Updated",
+    "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+    "confirmation_reference": "C2"
+  },
+  "email:Earlier notes": {
+    "min": 5,
+    "max": 15,
+    "status": "adopted",
+    "sample_count": 1,
+    "observed": [
+      10
+    ],
+    "exemplar": "email-run0-2026-12-04.md",
+    "selector": "recurring section Earlier notes",
+    "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+    "confirmation_reference": "C2"
+  },
+  "email:Next": {
+    "min": 3,
+    "max": 11,
+    "status": "adopted",
+    "sample_count": 1,
+    "observed": [
+      7
+    ],
+    "exemplar": "email-run0-2026-12-04.md",
+    "selector": "recurring section Next",
+    "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+    "confirmation_reference": "C2"
+  },
+  "email:sign_off": {
+    "min": 1,
+    "max": 1,
+    "status": "adopted",
+    "sample_count": 1,
+    "observed": [
+      1
+    ],
+    "exemplar": "email-run0-2026-12-04.md",
+    "selector": "recurring section sign_off",
+    "rationale": "Single exemplar: proposed half-to-1.5x observed section count; not empirical variability; Will must confirm before freeze",
+    "confirmation_reference": "C2"
+  },
+  "zenodo": {
+    "min": 42,
+    "max": 109,
+    "status": "derived",
+    "sample_count": 4,
+    "observed": [
+      66,
+      56,
+      42,
+      109
+    ],
+    "selector": "body excluding Notes: version note",
+    "rationale": "Observed min/max of four supplied descriptions; no round-number default"
+  },
+  "zenodo:related_text": {
+    "min": 0,
+    "max": 41,
+    "status": "adopted",
+    "sample_count": 1,
+    "observed": [
+      27
+    ],
+    "rationale": "Principal adopts optional 0–41 words from the proposed single-exemplar bound; may be empty; no extra evidence claimed.",
+    "confirmation_reference": "C62 / RULINGS-20261204.md finding 2; 4 Dec 2026 17:53 Halifax"
+  },
+  "reading_entry": {
+    "min": 52,
+    "max": 58,
+    "status": "derived",
+    "sample_count": 2,
+    "observed": [
+      58,
+      52
+    ],
+    "exemplar_sha256": "d238ce51e97588f98a77be8a8fa5331e5a6f7cb15f2af0bb139613fb814a3d6d",
+    "selector": "#bansal/#vasconcelos bodies excluding author/linked title",
+    "rationale": "Exact min/max from the two explicitly Will-written Run 0 blurbs; narrow and may hold legitimate longer drafts"
+  },
+  "version_history": {
+    "min": 2,
+    "max": 10,
+    "status": "derived",
+    "sample_count": 2,
+    "observed": [
+      2,
+      10
+    ],
+    "exemplar_sha256": "4c16578d1aba019c0d2fdc121e49c70a8b067de462dbaf54b9f040db283458e2",
+    "selector": "Version history Change cells",
+    "rationale": "Observed change-cell bounds; prior rows preserved, not subjected to new prose constraints"
+  },
+  "email:subject": {
+    "status": "adopted",
+    "sample_count": 1,
+    "pattern": "new note title; append \", and an update to [short title]\" when the week includes an update to an earlier note",
+    "observed_subject": "Assuring the Reading, and an update to Two Ways",
+    "confirmation_reference": "C62 / RULINGS-20261204.md finding 2; 4 Dec 2026 17:53 Halifax",
+    "rationale": "Exact title-based pattern confirmed by principal; one reported Run 0 subject, not a fabricated word-length range."
+  }
+}

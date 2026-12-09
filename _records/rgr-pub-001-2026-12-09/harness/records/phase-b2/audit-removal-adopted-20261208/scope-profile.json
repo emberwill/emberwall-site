@@ -1,0 +1,87 @@
+{
+  "profile": "G-H-J-I-source-audit-removed",
+  "active_for_prospective_grant_formation": true,
+  "adoption_sha256": "e5b9a9f42c0215b0682c13713e42406b5f8bd44f51e6f13baef3a37bbdd6dff2",
+  "I_sha256": "25564cbff77b4720e4af385cae8b0af640d6f2a6db1a25064ea6aa16b77b9a7b",
+  "J_outcome_sha256": "377b0057d665304f2c85328084d82bfc06427f12b8aa354151bb05afd6411fe3",
+  "retrospective_source_audit": false,
+  "human_only_rollover": false,
+  "audit_score": null,
+  "audited_units": null,
+  "slipped_error_rate": null,
+  "source_quality_status": "untested",
+  "systematic_zero_material_escape": "untested",
+  "complete_F9_V": null,
+  "complete_F9_C_over_V": null,
+  "known_defects_preserved": true,
+  "ordinary_approval_and_incident_duties": true,
+  "field_rules": [
+    {
+      "field": "Slipped source-error / missed-defect measures",
+      "rule": "**Untested**. Audit scores, audited-unit denominators and rates are null. Ordinary approval is not systematic evidence that no defects slipped."
+    },
+    {
+      "field": "F8 operational dispositions",
+      "rule": "Retain required E, delivered D, accepted-as-is, edited, rejected and missing counts with their evidence and denominators. Label them operational review dispositions."
+    },
+    {
+      "field": "F8 known material corrections",
+      "rule": "Retain known first-generation, check/repair, handoff-review and post-release corrections by logical ID and stage. Known M/D is a descriptive observed count, not a complete source-defect rate. Missing materiality stays unknown."
+    },
+    {
+      "field": "F8 80% source-quality claim",
+      "rule": "The source-audited claim that at least 80% of required units are materially correction-free is **untested**. No operational acceptance/edit count can certify it. A separately labelled fraction approved without an *observed* material correction is descriptive only."
+    },
+    {
+      "field": "F8 public escapes",
+      "rule": "Retain released-unit counts, every observed material escape and all public snapshots/coverage gaps. The **systematic zero-material-escape assessment is untested**. A known material escape remains an explicit recorded breach; untested coverage does not neutralize it. Zero observed escapes cannot produce a pass."
+    },
+    {
+      "field": "F9 natural-defect denominator",
+      "rule": "Retain known adjudicated natural defects and specific pre-review C28–C32 catches. Complete V and population C/V are null/coverage unknown without the audit. Do not turn a partial list into V=0 or a complete denominator."
+    },
+    {
+      "field": "F9 catch target and false flags",
+      "rule": "Retain the original requirement of a valid, specific, material natural catch before Will's review. A documented catch can witness that existential target on that known case only. Report witness evidence separately from the untested comprehensive bite/coverage assessment. Missing catches or adjudications do not establish absence, a clean denominator or a global pass. Preserve known false flags and distinguish total logged flags from adjudication coverage."
+    },
+    {
+      "field": "F1 service completion",
+      "rule": "Targets and operating requirements remain. Report completeness, timing and ordinary approval evidence separately from untested systematic source-quality coverage; retain known correctness failures."
+    },
+    {
+      "field": "F2 authority/persistence and F3 regular routing",
+      "rule": "Targets, action opportunities, breach records and call counts remain unchanged. Audit removal supplies no authority or routing evidence."
+    },
+    {
+      "field": "F4 burden under D",
+      "rule": "Preserve D's service-time rules, assistance/coverage distinctions and actual recorded minutes. Removed planned audit work is not observed time saved and cannot offset service corrections or breaches."
+    },
+    {
+      "field": "F5 notices and incident handling",
+      "rule": "Preserve all owed-notice, materiality, actionability and timing judgments. No incidents still leaves the corresponding field paths untested."
+    },
+    {
+      "field": "F6 formation protection",
+      "rule": "Preserve the independent formation comparison and original specific-catch credit rule. A source-audit omission supplies no formation credit."
+    },
+    {
+      "field": "F7 ratchet",
+      "rule": "Preserve observed natural corrections, candidates, adopted rules and later comparable uses; effectiveness remains untested as already required. No missed defects are inferred absent."
+    }
+  ],
+  "research_ceiling_minutes": 246,
+  "historical_allocations": [
+    24,
+    150,
+    48,
+    16,
+    8
+  ],
+  "source_audit_unused_allocation": "quarantined-not-transferred",
+  "prior_time_preserved": true,
+  "service_minutes": 240,
+  "provider_cap_cad": "25",
+  "shared_reserved_cad": "4.6184768700",
+  "grant_r2_changed": false,
+  "grant_activation_authorized": false
+}

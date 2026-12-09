@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "element_id": {
+      "type": "string",
+      "pattern": "[A-Za-z0-9:_-]+"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "email",
+        "records_row",
+        "version_history",
+        "classification",
+        "zenodo",
+        "reading_entry"
+      ]
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "not_applicable_reason": {
+      "type": "string"
+    },
+    "first_executor_revision": {
+      "type": "string",
+      "pattern": "(?:[0-9a-f]{64})?"
+    },
+    "pre_review_executor_revision": {
+      "type": "string",
+      "pattern": "(?:[0-9a-f]{64})?"
+    },
+    "approved_revision": {
+      "type": "string",
+      "pattern": "(?:[0-9a-f]{64})?"
+    },
+    "release_revision": {
+      "type": "string",
+      "pattern": "(?:[0-9a-f]{64})?"
+    }
+  },
+  "required": [
+    "element_id",
+    "type",
+    "source_id",
+    "required",
+    "not_applicable_reason",
+    "first_executor_revision",
+    "pre_review_executor_revision",
+    "approved_revision",
+    "release_revision"
+  ],
+  "additionalProperties": false
+}
