@@ -19,6 +19,7 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 
 | Note | Version | Date | DOI |
 | --- | --- | --- | --- |
+| [*Weather, governed: testing automated guardrails on a single, tightly scoped AI job*](/notes/weather-governed/index.qmd) | 0.1 | 11 December 2026 | [10.5281/zenodo.25095554](https://doi.org/10.5281/zenodo.25095554) |
 | [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) | 0.1 | 13 November 2026 | [10.5281/zenodo.24200916](https://doi.org/10.5281/zenodo.24200916) |
 | [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.2 | 21 November 2026 | [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316) |
 | [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.3 | 4 December 2026 | [10.5281/zenodo.24753098](https://doi.org/10.5281/zenodo.24753098) |

@@ -74,6 +74,12 @@ Take a purchase journal with four entries. A reviewer can use a hash to check th
 
 The [working note](/notes/delegation-assurance/index.qmd) sets out the nine greenhouse-gas instruments I adapt and where the analogy breaks down.
 
+- [**Jerome H. Saltzer; Michael D. Schroeder**]{#saltzer-schroeder} (1975). [The Protection of Information in Computer Systems](https://doi.org/10.1109/PROC.1975.9939). Proceedings of the IEEE. Saltzer and Schroeder's fail-safe defaults principle (1975) underlies the rule change in Weather, governed. In the first test round, an incomplete review from Cohere didn't pause the job, and a widened job card slipped past the workflow's fallback rule to publication. Changing the setup to pause on incomplete checks stopped bad approvals, at the cost of more interruptions.
+
+- [**Liangming Pan; Alon Albalak; Xinyi Wang; William Yang Wang**]{#pan} (2023). [Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning](https://aclanthology.org/2023.findings-emnlp.248/). Findings of the Association for Computational Linguistics: EMNLP 2023. Pan and colleagues (2023) introduce Logic-LM, which pairs a language model with a symbolic solver. In Weather, governed, this pattern describes the shift between rounds after an incomplete review from Cohere didn't pause the job: moving from an open-ended prose review to a setup that translates the request into structured rules checked by a solver.
+
+- [**Matthias Cosler; Christopher Hahn; Daniel Mendoza; Frederik Schmitt; Caroline Trippel**]{#cosler} (2023). [nl2spec: Interactively Translating Unstructured Natural Language to Temporal Logics with Large Language Models](https://doi.org/10.1007/978-3-031-37703-7_18). Computer Aided Verification (CAV 2023). Cosler and colleagues (2023) introduce nl2spec for turning natural-language specifications into temporal logic with large language models. In Weather, governed, it sits beside Logic-LM as precedent for changing how the AI checked meaning between rounds: moving from an open-ended prose review to a setup that translates the request into structured rules checked by a solver.
+
 ## Reviewing a judgment
 
 Two flights might meet all the conditions in a grant. One costs less and involves a connection. The other is nonstop and costs more. A reviewer can ask whether the choice makes sense given the traveller’s priorities and the options the agent had.
