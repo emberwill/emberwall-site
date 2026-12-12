@@ -32,9 +32,9 @@ The cases on this site are made up. Real ones are better. If you've seen a deleg
 
 ## Verify one delegation · VERIFY-001 · about 20 minutes
 
-*Suits anyone with audit, verification or regulatory experience. No knowledge of AI is needed. Open until Thursday 10 December 2026.*
+*Suits anyone with audit, verification or regulatory experience. No knowledge of AI is needed. Closed 10 December 2026.*
 
-An AI agent was given authority to update one number in a synthetic weather report, and every step was recorded. You get the protocol and the records, and you decide whether the records support two claims about each of two grants. Responses go by email. [Details and the packet](/cases/verify-001.qmd)
+An AI agent was given authority to update one number in a synthetic weather report, and every step was recorded. You get the protocol and the records, and you decide whether the records support two claims about each of two grants. The round closed with three responses; the answer key is now published. [Details and the packet](/cases/verify-001.qmd)
 
 ## Verify the flight case · a 20-minute call
 

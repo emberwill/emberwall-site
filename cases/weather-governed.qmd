@@ -12,7 +12,7 @@ resources:
 
 An agent could change one atmospheric-pressure field in a synthetic report, using a named observation and meeting a deadline. A frozen publishing gate enforced the active job card; an AI reviewer checked meaning that might have been lost when the request became that card. The station, observations and cases were synthetic. The records show what happened in this trial, including failures in its design; they do not establish a general error rate or an independent assurance opinion.
 
-Working records behind the working note *Weather, governed* (posting 11 December 2026)
+Working records behind the working note [*Weather, governed*](/notes/weather-governed/index.qmd)
 
 ## What the packet lets you inspect
 

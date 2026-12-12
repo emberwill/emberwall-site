@@ -27,6 +27,8 @@ You don't need to know anything about AI. If you've done audit, verification or 
 
 Packet SHA-256 (zip): `2321c15f1454c816563465a0f64cb32bb1dc379897a1867b6c40cf7249b66932`
 
+**Update, 12 December 2026.** The round closed on 10 December with three responses. The answer key was due on 11 December and was published a day late, unchanged: [Read the unchanged VERIFY-001 answer key](VERIFY-001-answer-key.txt). A write-up is planned to follow on 8 January 2027.
+
 ```{=html}
 <script>
 /* Counts clicks on the packet download, the same way count.html counts page views:

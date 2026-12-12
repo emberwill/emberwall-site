@@ -19,12 +19,12 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 
 | Note | Version | Date | DOI |
 | --- | --- | --- | --- |
-| [*Weather, governed: testing automated guardrails on a single, tightly scoped AI job*](/notes/weather-governed/index.qmd) | 0.1 | 11 December 2026 | [10.5281/zenodo.25095554](https://doi.org/10.5281/zenodo.25095554) |
 | [*Assuring one delegation*](/notes/delegation-assurance/index.qmd) | 0.1 | 13 November 2026 | [10.5281/zenodo.24200916](https://doi.org/10.5281/zenodo.24200916) |
 | [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.2 | 21 November 2026 | [10.5281/zenodo.24564316](https://doi.org/10.5281/zenodo.24564316) |
 | [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd) | 0.3 | 4 December 2026 | [10.5281/zenodo.24753098](https://doi.org/10.5281/zenodo.24753098) |
 | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd) | 0.1 | 27 November 2026 | [10.5281/zenodo.24564025](https://doi.org/10.5281/zenodo.24564025) |
 | [*Assuring the Reading*](/notes/assuring-the-reading/index.qmd) | 0.1 | 4 December 2026 | [10.5281/zenodo.24753350](https://doi.org/10.5281/zenodo.24753350) |
+| [*Weather, governed: testing automated guardrails on a single, tightly scoped AI job*](/notes/weather-governed/index.qmd) | 0.1 | 11 December 2026 | [10.5281/zenodo.25095554](https://doi.org/10.5281/zenodo.25095554) |
 
 ### Protocols, specifications and templates
 
@@ -43,7 +43,7 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 | [Café gate records (zip)](/cases/cafe-gate.qmd#downloads) | `52573602bb572317869ad5b9b8a1dbf05db08f4d89e79799ce3c82e51f774e9a` |
 | [Flight contract 0.3 records (zip)](/cases/flight-v03.qmd#about-the-downloads) | `94cc3bfa493636492d94d83385ab46491177dc1f9b92e2c469349f5786b662fe` |
 | [VERIFY-001 packet (zip)](/cases/verify-001.qmd) | `2321c15f1454c816563465a0f64cb32bb1dc379897a1867b6c40cf7249b66932` |
-| VERIFY-001 answer key, to be published 11 December 2026 (or 15 January 2027 if the round is extended) | `b91b98aaccefbb88be8cd52f44520b9d7b71cd49072ef083eb6ff02e691f3948` |
+| [VERIFY-001 answer key](/cases/VERIFY-001-answer-key.txt), published 12 December 2026 (due 11 December) | `b91b98aaccefbb88be8cd52f44520b9d7b71cd49072ef083eb6ff02e691f3948` |
 | [RGR-SG-001 freeze manifest](https://github.com/emberwill/emberwall-site/blob/aa8bf29df3cd00905657b70a7b3a111aabb3a096/_records/rgr-sg-001-2026-11-30/FREEZE-2026-11-30.json) | `3b4b09ab88b8c6293e94cd2939cc577dfa8b5c577e2f97ec4dbfc29c94e0b9c3` |
 
 ## Live and still changing
@@ -58,6 +58,6 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 
 ## Planned
 
-- *Weather, governed*, a case paper on the weather trial, planned for 11 December 2026.
+- *Before You Hand It Over*, planned for 18 December 2026.
 
 Dates for planned notes can move. Each becomes citable once it is posted and deposited.
