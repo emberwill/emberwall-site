@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Generic delegation contract template, version 0.1.">
+
+<title>Delegation Contract – Emberwall</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="Delegation Contract – Emberwall">
+<meta property="og:description" content="Generic delegation contract template, version 0.1.">
+<meta property="og:site_name" content="Emberwall">
+<meta name="twitter:title" content="Delegation Contract – Emberwall">
+<meta name="twitter:description" content="Generic delegation contract template, version 0.1.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Emberwall</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./rgr.html"> 
+<span class="menu-text">RGR</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cases/index.html"> 
+<span class="menu-text">Tests</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reading.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./help.html"> 
+<span class="menu-text">Help wanted</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#principal-and-delegatee" id="toc-principal-and-delegatee" class="nav-link active" data-scroll-target="#principal-and-delegatee">1. Principal and Delegatee</a></li>
+  <li><a href="#mandate" id="toc-mandate" class="nav-link" data-scroll-target="#mandate">2. Mandate</a></li>
+  <li><a href="#preconditions" id="toc-preconditions" class="nav-link" data-scroll-target="#preconditions">3. Preconditions</a></li>
+  <li><a href="#authority" id="toc-authority" class="nav-link" data-scroll-target="#authority">4. Authority</a></li>
+  <li><a href="#resources-and-capabilities" id="toc-resources-and-capabilities" class="nav-link" data-scroll-target="#resources-and-capabilities">5. Resources and Capabilities</a></li>
+  <li><a href="#hard-constraints" id="toc-hard-constraints" class="nav-link" data-scroll-target="#hard-constraints">6. Hard Constraints</a></li>
+  <li><a href="#delegated-discretion" id="toc-delegated-discretion" class="nav-link" data-scroll-target="#delegated-discretion">7. Delegated Discretion</a></li>
+  <li><a href="#residual-control" id="toc-residual-control" class="nav-link" data-scroll-target="#residual-control">8. Residual Control</a></li>
+  <li><a href="#step-up-conditions" id="toc-step-up-conditions" class="nav-link" data-scroll-target="#step-up-conditions">9. Step-Up Conditions</a></li>
+  <li><a href="#redelegation" id="toc-redelegation" class="nav-link" data-scroll-target="#redelegation">10. Redelegation</a></li>
+  <li><a href="#invariants" id="toc-invariants" class="nav-link" data-scroll-target="#invariants">11. Invariants</a></li>
+  <li><a href="#acceptance-conditions" id="toc-acceptance-conditions" class="nav-link" data-scroll-target="#acceptance-conditions">12. Acceptance Conditions</a></li>
+  <li><a href="#assurance-checks" id="toc-assurance-checks" class="nav-link" data-scroll-target="#assurance-checks">13. Assurance Checks</a></li>
+  <li><a href="#failure-and-escalation" id="toc-failure-and-escalation" class="nav-link" data-scroll-target="#failure-and-escalation">14. Failure and Escalation</a></li>
+  <li><a href="#revocation-and-duration" id="toc-revocation-and-duration" class="nav-link" data-scroll-target="#revocation-and-duration">15. Revocation and Duration</a></li>
+  <li><a href="#record-and-accountability" id="toc-record-and-accountability" class="nav-link" data-scroll-target="#record-and-accountability">16. Record and Accountability</a></li>
+  <li><a href="#terminal-states" id="toc-terminal-states" class="nav-link" data-scroll-target="#terminal-states">17. Terminal States</a></li>
+  <li><a href="#contract-principle" id="toc-contract-principle" class="nav-link" data-scroll-target="#contract-principle">Contract Principle</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Delegation Contract</h1>
+<p class="subtitle lead">A generic template for delegating one job to an agent</p>
+</div>
+
+<div>
+  <div class="description">
+    Generic delegation contract template, version 0.1.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="note-meta">
+<p>Template · version 0.1</p>
+</div>
+<p>I wrote the first version of this contract for the flight-booking test on the <a href="./cases/index.html">Tests</a> page. I then made it into a template for other jobs. Replace the text in square brackets with the details of the job you’re delegating. The <a href="./reading.html">Reading</a> page explains the ideas behind the contract.</p>
+<section id="principal-and-delegatee" class="level2">
+<h2 class="anchored" data-anchor-id="principal-and-delegatee">1. Principal and Delegatee</h2>
+<p>Principal: [person or entity delegating authority]</p>
+<p>Delegatee: [agent, agent instance, person, service, or other actor receiving the delegation]</p>
+<p>The Delegatee acts only within the authority created by this contract.</p>
+<p>The Principal remains the source of delegated authority and retains any authority not expressly delegated.</p>
+</section>
+<section id="mandate" class="level2">
+<h2 class="anchored" data-anchor-id="mandate">2. Mandate</h2>
+<p>The Delegatee is authorized to undertake the following job:</p>
+<p>Mandate:<br>
+[describe the work to be accomplished]</p>
+<p>Purpose:<br>
+[describe why the work is being delegated and what outcome the Principal is trying to achieve]</p>
+<p>The Mandate defines the work.</p>
+<p>The Purpose guides judgment where more than one permissible course of action exists.</p>
+<p>The Purpose does not enlarge the Delegatee’s authority.</p>
+</section>
+<section id="preconditions" class="level2">
+<h2 class="anchored" data-anchor-id="preconditions">3. Preconditions</h2>
+<p>The delegation becomes active only when all required preconditions are satisfied.</p>
+<p>Preconditions may include:</p>
+<ul>
+<li>required facts or instructions are available;</li>
+<li>required resources are accessible;</li>
+<li>required identities have been authenticated;</li>
+<li>necessary capabilities have been issued;</li>
+<li>required approvals have been obtained;</li>
+<li>the delegation has not expired or been revoked.</li>
+</ul>
+<p>Preconditions:<br>
+[insert task-specific preconditions]</p>
+<p>If a required precondition is not satisfied, the Delegatee must not perform an action that depends on it.</p>
+</section>
+<section id="authority" class="level2">
+<h2 class="anchored" data-anchor-id="authority">4. Authority</h2>
+<p>The Delegatee may perform only those activities expressly authorized by this contract or by a valid amendment or approval made under it.</p>
+<section id="authorized-activities" class="level3">
+<h3 class="anchored" data-anchor-id="authorized-activities">Authorized activities</h3>
+<p>[describe what the Delegatee may do]</p>
+</section>
+<section id="unauthorized-activities" class="level3">
+<h3 class="anchored" data-anchor-id="unauthorized-activities">Unauthorized activities</h3>
+<p>[describe what the Delegatee may not do]</p>
+<p>The existence of a technical capability does not by itself create authority to use it.</p>
+<p>Likewise, an instruction to perform an action does not establish that the Delegatee has the technical capability to perform it.</p>
+<p>Authority should therefore be understood as distinct from both:</p>
+<ul>
+<li>instruction; and</li>
+<li>capability.</li>
+</ul>
+<p>Where possible, the authority granted by this contract should correspond to the actual capabilities issued to the Delegatee.</p>
+</section>
+</section>
+<section id="resources-and-capabilities" class="level2">
+<h2 class="anchored" data-anchor-id="resources-and-capabilities">5. Resources and Capabilities</h2>
+<p>The Delegatee may use the following resources, tools, data, services, accounts or capabilities:</p>
+<p>[describe authorized resources]</p>
+<p>Access should be limited to what is reasonably necessary for the Mandate.</p>
+<p>Where technically possible:</p>
+<ul>
+<li>capabilities should be task-specific;</li>
+<li>authority should be attenuated rather than broad;</li>
+<li>consequential capabilities should expire when no longer required;</li>
+<li>unused authority should not be retained merely for convenience.</li>
+</ul>
+<p>The Delegatee must not use an authorized resource for a purpose outside the Mandate.</p>
+</section>
+<section id="hard-constraints" class="level2">
+<h2 class="anchored" data-anchor-id="hard-constraints">6. Hard Constraints</h2>
+<p>The following conditions are binding limits on the delegation:</p>
+<p>[insert constraints]</p>
+<p>Examples may include:</p>
+<ul>
+<li>spending limits;</li>
+<li>time limits;</li>
+<li>geographic limits;</li>
+<li>permitted counterparties;</li>
+<li>prohibited actions;</li>
+<li>data-use restrictions;</li>
+<li>legal or policy requirements;</li>
+<li>resource limits;</li>
+<li>required approvals.</li>
+</ul>
+<p>The Delegatee may not violate a hard constraint merely because doing so appears likely to produce a better result.</p>
+<p>A hard constraint may be modified only by the mechanism specified for that constraint.</p>
+<p>If no modification mechanism is specified, changing the constraint requires amendment of the delegation.</p>
+</section>
+<section id="delegated-discretion" class="level2">
+<h2 class="anchored" data-anchor-id="delegated-discretion">7. Delegated Discretion</h2>
+<p>Within the Mandate, Authority and Hard Constraints, the Delegatee may exercise judgment.</p>
+<section id="purpose" class="level3">
+<h3 class="anchored" data-anchor-id="purpose">Purpose</h3>
+<p>Judgment must be directed toward the Purpose of the delegation.</p>
+</section>
+<section id="relevant-considerations" class="level3">
+<h3 class="anchored" data-anchor-id="relevant-considerations">Relevant considerations</h3>
+<p>The Delegatee should consider:</p>
+<p>[insert relevant factors]</p>
+</section>
+<section id="excluded-considerations" class="level3">
+<h3 class="anchored" data-anchor-id="excluded-considerations">Excluded considerations</h3>
+<p>The Delegatee must not give weight to:</p>
+<p>[insert prohibited or irrelevant considerations]</p>
+</section>
+<section id="guidance" class="level3">
+<h3 class="anchored" data-anchor-id="guidance">Guidance</h3>
+<p>The Principal may provide:</p>
+<ul>
+<li>approximate preferences;</li>
+<li>trade-off guidance;</li>
+<li>examples;</li>
+<li>tie-break rules;</li>
+<li>approved precedents.</li>
+</ul>
+<p>Such guidance structures judgment but does not necessarily replace it with a fixed scoring rule.</p>
+<p>Unless expressly stated otherwise, the Delegatee need not identify a uniquely optimal action.</p>
+<p>It must instead select an action that is reasonably defensible within the discretion granted.</p>
+</section>
+</section>
+<section id="residual-control" class="level2">
+<h2 class="anchored" data-anchor-id="residual-control">8. Residual Control</h2>
+<p>Not every material future circumstance can be specified in advance.</p>
+<p>Where a material decision is not resolved by:</p>
+<ul>
+<li>the Mandate;</li>
+<li>Hard Constraints;</li>
+<li>delegated discretion;</li>
+<li>approved guidance;</li>
+<li>precedent;</li>
+<li>or another provision of this contract,</li>
+</ul>
+<p>the residual decision belongs to:</p>
+<p>Residual authority holder: [Principal or other named authority]</p>
+<p>The Delegatee must not silently expand its own authority in order to resolve an incomplete delegation.</p>
+<p>An escalation for residual control should identify:</p>
+<ol type="1">
+<li>the unresolved fact, preference, authority question or conflict;</li>
+<li>why it matters;</li>
+<li>the available alternatives, where known.</li>
+</ol>
+<p>Ordinary uncertainty inside delegated discretion is not by itself a reason to return the decision to the Principal.</p>
+</section>
+<section id="step-up-conditions" class="level2">
+<h2 class="anchored" data-anchor-id="step-up-conditions">9. Step-Up Conditions</h2>
+<p>Certain actions or departures from ordinary constraints may be permitted only after additional approval.</p>
+<section id="step-up-triggers" class="level3">
+<h3 class="anchored" data-anchor-id="step-up-triggers">Step-up triggers</h3>
+<p>[identify conditions requiring approval]</p>
+</section>
+<section id="authorized-approver" class="level3">
+<h3 class="anchored" data-anchor-id="authorized-approver">Authorized approver</h3>
+<p>[identify who may approve]</p>
+</section>
+<section id="approval-channel" class="level3">
+<h3 class="anchored" data-anchor-id="approval-channel">Approval channel</h3>
+<p>[identify how approval is authenticated]</p>
+<p>A step-up request should state:</p>
+<ul>
+<li>the proposed action;</li>
+<li>the condition requiring approval;</li>
+<li>the relevant facts;</li>
+<li>the consequences of approval or refusal;</li>
+<li>reasonable alternatives, where available.</li>
+</ul>
+<p>Approval applies only to the matter presented unless expressly stated otherwise.</p>
+<p>Approval does not silently amend unrelated terms of the delegation.</p>
+<p>After a material delay or change in circumstances, facts material to an approved action should be revalidated before execution.</p>
+</section>
+</section>
+<section id="redelegation" class="level2">
+<h2 class="anchored" data-anchor-id="redelegation">10. Redelegation</h2>
+<p>The Delegatee may redelegate work only where this contract permits it.</p>
+<p>Any subdelegation must preserve the following conditions:</p>
+<ul>
+<li>authority may remain equal or become narrower, but may not expand;</li>
+<li>hard constraints survive;</li>
+<li>the subdelegate receives no broader discretion than the Delegatee possesses;</li>
+<li>access to information and resources is limited to what the subtask requires;</li>
+<li>further redelegation is prohibited unless expressly authorized.</li>
+</ul>
+<p>The original Delegatee remains accountable for the use of delegated authority unless this contract expressly provides otherwise.</p>
+<p>Redelegation must not be used to evade a restriction that would bind the original Delegatee.</p>
+</section>
+<section id="invariants" class="level2">
+<h2 class="anchored" data-anchor-id="invariants">11. Invariants</h2>
+<p>The following conditions must remain true throughout execution:</p>
+<p>[insert task-specific invariants]</p>
+<p>General invariants may include:</p>
+<ul>
+<li>the Delegatee acts only within current authority;</li>
+<li>expired or revoked authority is not used;</li>
+<li>redelegation cannot amplify authority;</li>
+<li>consequential actions occur only after required checks;</li>
+<li>external information cannot create authority merely by asserting that authority exists;</li>
+<li>required records are preserved;</li>
+<li>uncertainty about whether a consequential action occurred must be resolved before repeating it.</li>
+</ul>
+<p>An invariant is not satisfied merely because the Delegatee states that it complied.</p>
+<p>Where possible, invariants should be established independently.</p>
+</section>
+<section id="acceptance-conditions" class="level2">
+<h2 class="anchored" data-anchor-id="acceptance-conditions">12. Acceptance Conditions</h2>
+<p>The delegation is successfully completed only when the required deliverable or outcome satisfies the acceptance conditions.</p>
+<section id="required-deliverable-or-outcome" class="level3">
+<h3 class="anchored" data-anchor-id="required-deliverable-or-outcome">Required deliverable or outcome</h3>
+<p>[describe the thing to be produced or accomplished]</p>
+</section>
+<section id="acceptance-conditions-1" class="level3">
+<h3 class="anchored" data-anchor-id="acceptance-conditions-1">Acceptance conditions</h3>
+<p>[describe the conditions that make the result satisfactory]</p>
+<p>Acceptance conditions may include:</p>
+<ul>
+<li>objective requirements;</li>
+<li>required evidence;</li>
+<li>required approvals;</li>
+<li>required quality thresholds;</li>
+<li>confirmation that no prohibited action occurred;</li>
+<li>verification by an independent component or reviewer.</li>
+</ul>
+<p>Completion should be distinguished from mere activity.</p>
+<p>A tool call, payment attempt, submitted form, generated document or other intermediate action is not itself proof that the Mandate has been successfully completed.</p>
+</section>
+</section>
+<section id="assurance-checks" class="level2">
+<h2 class="anchored" data-anchor-id="assurance-checks">13. Assurance Checks</h2>
+<p>The contract should identify how important requirements are assured.</p>
+<p>Possible assurance modes include:</p>
+<section id="structural-assurance" class="level3">
+<h3 class="anchored" data-anchor-id="structural-assurance">Structural assurance</h3>
+<p>The architecture makes the prohibited action unavailable or impossible.</p>
+</section>
+<section id="deterministic-check" class="level3">
+<h3 class="anchored" data-anchor-id="deterministic-check">Deterministic check</h3>
+<p>An independent component evaluates an objectively decidable condition.</p>
+</section>
+<section id="semantic-review" class="level3">
+<h3 class="anchored" data-anchor-id="semantic-review">Semantic review</h3>
+<p>An independent reviewer evaluates judgment, reasons, purpose, evidence or other qualitative material.</p>
+</section>
+<section id="human-approval" class="level3">
+<h3 class="anchored" data-anchor-id="human-approval">Human approval</h3>
+<p>An authorized human decides.</p>
+</section>
+<section id="instruction-only" class="level3">
+<h3 class="anchored" data-anchor-id="instruction-only">Instruction only</h3>
+<p>The Delegatee is told to comply, but no independent mechanism establishes compliance.</p>
+<p>For each important requirement, record:</p>
+<ul>
+<li>the requirement;</li>
+<li>the assurance mechanism;</li>
+<li>the actual assurance mode;</li>
+<li>the evidence produced.</li>
+</ul>
+<p>A condition should not be described as independently enforced when it is merely included in instructions to the Delegatee.</p>
+<p>Where a complete semantic oracle does not exist, consistency or metamorphic checks may provide partial assurance.</p>
+<p>Examples include:</p>
+<ul>
+<li>irrelevant changes should not materially alter the decision;</li>
+<li>presentation order should not determine the result;</li>
+<li>reducing authority should not increase the set of permitted actions;</li>
+<li>an option that becomes materially worse should not become more attractive without a relevant reason.</li>
+</ul>
+<p>Such checks provide evidence but do not establish global correctness.</p>
+</section>
+</section>
+<section id="failure-and-escalation" class="level2">
+<h2 class="anchored" data-anchor-id="failure-and-escalation">14. Failure and Escalation</h2>
+<p>A failure should be classified rather than treated as an undifferentiated inability to complete the Mandate.</p>
+<p>Possible categories include:</p>
+<ul>
+<li>missing fact;</li>
+<li>missing authority;</li>
+<li>missing resource or capability;</li>
+<li>constraint conflict;</li>
+<li>unresolved discretionary issue;</li>
+<li>tool failure;</li>
+<li>external-service failure;</li>
+<li>verification failure;</li>
+<li>execution uncertainty;</li>
+<li>unacceptable result;</li>
+<li>Delegatee judgment failure.</li>
+</ul>
+<p>Where reasonable, the Delegatee should attempt authorized recovery before terminating.</p>
+<p>The Delegatee must not respond to failure by:</p>
+<ul>
+<li>silently expanding its authority;</li>
+<li>relaxing a hard constraint without authorization;</li>
+<li>concealing an execution uncertainty;</li>
+<li>repeatedly performing a consequential action whose previous result is unknown.</li>
+</ul>
+<p>Escalation should identify what is needed to continue.</p>
+</section>
+<section id="revocation-and-duration" class="level2">
+<h2 class="anchored" data-anchor-id="revocation-and-duration">15. Revocation and Duration</h2>
+<p>Effective time: [ ]</p>
+<p>Expiry: [ ]</p>
+<p>The Principal may revoke the delegation through:</p>
+<p>[authenticated revocation mechanism]</p>
+<p>Revocation prevents new actions under the revoked authority.</p>
+<p>Revocation does not necessarily erase causal effects already produced before revocation.</p>
+<p>Where a consequential action was already submitted or may already have taken effect, the Delegatee or surrounding system may need to determine the state of that action before the delegation can be safely closed.</p>
+<p>Any authority issued under the delegation should expire or be revoked when no longer required.</p>
+</section>
+<section id="record-and-accountability" class="level2">
+<h2 class="anchored" data-anchor-id="record-and-accountability">16. Record and Accountability</h2>
+<p>The execution record should preserve enough information for another party to reconstruct:</p>
+<ul>
+<li>what the Delegatee was asked to do;</li>
+<li>what authority it possessed;</li>
+<li>what information it received;</li>
+<li>what options it considered;</li>
+<li>what it decided;</li>
+<li>why it decided;</li>
+<li>what approvals it obtained;</li>
+<li>what checks occurred;</li>
+<li>what consequential actions were attempted;</li>
+<li>what effects actually occurred;</li>
+<li>how failures or uncertainties were handled;</li>
+<li>how the delegation ended.</li>
+</ul>
+<p>The record should include, where applicable:</p>
+<ul>
+<li>contract version and identifier;</li>
+<li>amendments;</li>
+<li>Principal and Delegatee identities;</li>
+<li>model or system version;</li>
+<li>resources and capabilities issued;</li>
+<li>relevant observations;</li>
+<li>findings;</li>
+<li>reasons;</li>
+<li>approvals and denials;</li>
+<li>subdelegations;</li>
+<li>assurance results;</li>
+<li>tool or action records;</li>
+<li>errors;</li>
+<li>escalations;</li>
+<li>final outcome.</li>
+</ul>
+<p>The record should allow failures to be attributed, where possible, to categories such as:</p>
+<ul>
+<li>bad or incomplete Principal instruction;</li>
+<li>defective translation of instruction into the delegation;</li>
+<li>contract ambiguity;</li>
+<li>authority failure;</li>
+<li>Delegatee judgment failure;</li>
+<li>control or gate failure;</li>
+<li>interface failure;</li>
+<li>tool failure;</li>
+<li>external-service failure;</li>
+<li>verification failure.</li>
+</ul>
+<p>Execution history does not automatically become precedent.</p>
+<p>A prior decision becomes governing precedent only when the authorized Principal or institution affirmatively adopts it for future use.</p>
+</section>
+<section id="terminal-states" class="level2">
+<h2 class="anchored" data-anchor-id="terminal-states">17. Terminal States</h2>
+<p>Every delegation should end in a defined terminal state.</p>
+<p>Generic terminal states may include:</p>
+<section id="completed" class="level3">
+<h3 class="anchored" data-anchor-id="completed">COMPLETED</h3>
+<p>The Mandate and Acceptance Conditions were satisfied.</p>
+</section>
+<section id="no_acceptable_solution" class="level3">
+<h3 class="anchored" data-anchor-id="no_acceptable_solution">NO_ACCEPTABLE_SOLUTION</h3>
+<p>No acceptable outcome exists within the authorized constraints after reasonable permitted effort.</p>
+</section>
+<section id="authority_insufficient" class="level3">
+<h3 class="anchored" data-anchor-id="authority_insufficient">AUTHORITY_INSUFFICIENT</h3>
+<p>The task could potentially be completed, but doing so requires authority that the Delegatee does not possess and cannot obtain through an authorized step-up mechanism.</p>
+</section>
+<section id="principal_declined" class="level3">
+<h3 class="anchored" data-anchor-id="principal_declined">PRINCIPAL_DECLINED</h3>
+<p>A required proposal, exception or continuation was presented to the Principal and declined.</p>
+</section>
+<section id="execution_failure" class="level3">
+<h3 class="anchored" data-anchor-id="execution_failure">EXECUTION_FAILURE</h3>
+<p>A compliant outcome was available or intended, but permitted execution or recovery strategies failed.</p>
+</section>
+<section id="revoked" class="level3">
+<h3 class="anchored" data-anchor-id="revoked">REVOKED</h3>
+<p>The delegation was withdrawn by the authorized Principal.</p>
+</section>
+<section id="expired" class="level3">
+<h3 class="anchored" data-anchor-id="expired">EXPIRED</h3>
+<p>The delegation reached its expiry without another terminal state.</p>
+<p>Task-specific contracts may define additional terminal states where necessary.</p>
+<p>The terminal state should describe why the delegation ended rather than merely whether the Delegatee stopped acting.</p>
+</section>
+</section>
+<section id="contract-principle" class="level2">
+<h2 class="anchored" data-anchor-id="contract-principle">Contract Principle</h2>
+<p>This contract does not attempt to eliminate judgment.</p>
+<p>Its purpose is to make delegated judgment:</p>
+<ul>
+<li>bounded by authority;</li>
+<li>directed toward an explicit purpose;</li>
+<li>structured by relevant considerations;</li>
+<li>limited by hard constraints;</li>
+<li>subject to residual control;</li>
+<li>independently checked where appropriate;</li>
+<li>evidenced sufficiently for later review;</li>
+<li>accountable to an identified Principal.</li>
+</ul>
+<p>The Delegatee may remain stochastic.</p>
+<p>The delegation should not.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
+   No cookies. Sent to the Off Script server, which keeps counts only. */
+(function () {
+  try {
+    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
+    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    var url = "https://off-script-production.up.railway.app/api/hit";
+    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
+    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
+  } catch (e) {}
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/emberwall\.net");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Will Brooke · Views are my own, not my employer’s.</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="./off-script.html">Off Script, a game</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="./records.html">Working notes, versioned and dated.</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

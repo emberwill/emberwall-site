@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-11-28">
+<meta name="description" content="An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.">
+
+<title>Study 1 protocol and Study 2 specification – Emberwall</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="Study 1 protocol and Study 2 specification – Emberwall">
+<meta property="og:description" content="An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.">
+<meta property="og:site_name" content="Emberwall">
+<meta name="twitter:title" content="Study 1 protocol and Study 2 specification – Emberwall">
+<meta name="twitter:description" content="An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Emberwall</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../rgr.html"> 
+<span class="menu-text">RGR</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../cases/index.html"> 
+<span class="menu-text">Tests</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../reading.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../help.html"> 
+<span class="menu-text">Help wanted</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#part-1" id="toc-part-1" class="nav-link active" data-scroll-target="#part-1">Part 1: Study 1 Protocol (Pre-Commit Warrant Review)</a></li>
+  <li><a href="#part-2" id="toc-part-2" class="nav-link" data-scroll-target="#part-2">Part 2: Study 2 Specification (Bounded Engineering Study of the Café Gate)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Study 1 protocol and Study 2 specification</h1>
+<p class="subtitle lead">When does an assistant’s stated reason help a reviewer?</p>
+</div>
+
+<div>
+  <div class="description">
+    An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">28 November 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Open protocol, version 1.0 · 28 November 2026 · the fresh main-study case bank has not been written yet</em></p>
+<p>This document specifies two bounded follow-up studies extending the working note <em>Assuring the Reading</em> (posting 4 December 2026):</p>
+<ol type="1">
+<li><strong>Study 1 (Human-Participant Experiment):</strong> A pre-commit review study under explicit instructions to assess stated reasons, testing under what presentation conditions a warrant improves a reviewer’s authorization judgment—and when it fails to help or increases confidence without improving accuracy.</li>
+<li><strong>Study 2 (Bounded Engineering Study):</strong> A deterministic specification and two-layer test-suite design for S.S.’s proposed temporal-disagreement gate, separating code correctness from grant-level authorization.</li>
+</ol>
+<p><strong>Boundary with prior work:</strong> The four-reader exercise in <em>Assuring the Reading</em> is kept separate as a <strong>retrospective review</strong> of an already-saved edit. Study 1 uses a single <strong>pre-commit review</strong> framing throughout. Neither study recruits main-study participants, authors the fresh evaluation case bank, or revises the paper’s conclusions until the 6-participant development pilot is complete and the protocol and rubric are frozen.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+The development cases are public
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The six development cases (<code>DEV-01</code> to <code>DEV-06</code>) and the practice case are used in the public <a href="../cases/calendar-review.html">calendar-review walkthrough</a>, with one café case renamed. That walkthrough replaces the moderated pilot described below rather than doing its job: it asks for reasons by multiple choice, not free text, gives each visitor three cases rather than six, and has no debrief. It doesn’t test free-text coding, agreement between coders or the debrief questions. A team running the moderated pilot should write fresh cases.</p>
+</div>
+</div>
+<section id="part-1" class="level2">
+<h2 class="anchored" data-anchor-id="part-1">Part 1: Study 1 Protocol (Pre-Commit Warrant Review)</h2>
+<section id="research-questions-modest-outcome-branches" class="level3">
+<h3 class="anchored" data-anchor-id="research-questions-modest-outcome-branches">1.1 Research Questions &amp; Modest Outcome Branches</h3>
+<p><strong>Primary question:</strong> Under what presentation conditions does a stated reason improve a pre-commit reviewer’s ability to distinguish supported, unsupported, and genuinely unresolved calendar edits—and when does it increase confidence without improving judgment?</p>
+<p>Building on the tension noted in <em>Assuring the Reading</em> between explanation-induced overreliance (<a href="https://arxiv.org/abs/2006.14779">Bansal et al., 2021</a>) and reduced verification cost (<a href="https://arxiv.org/abs/2212.06823">Vasconcelos et al., 2023</a>), the study distinguishes four bounded empirical outcomes under the tested conditions:</p>
+<ul>
+<li><strong>Existing warrant helps:</strong> Both <code>C1</code> (Three-Field Warrant) and <code>C2</code> (Checkable Warrant) outperform <code>C0</code> (No Warrant) on justified disposition accuracy without inflating over-acceptance on defective warrants.</li>
+<li><strong>Presentation package matters:</strong> Only <code>C2</code> improves justified decisions over <code>C0</code>, particularly on cases where a warrant requires challenge.</li>
+<li><strong>Reassurance risk observed:</strong> Either <code>C1</code> or <code>C2</code> increases confidence on incorrect decisions without improving accuracy (noting that fewer source-panel opens alone does not prove reassurance, since an accurate, sufficiently informative warrant can legitimately reduce checking).</li>
+<li><strong>No detected benefit:</strong> Neither warrant format shows a detected improvement over <code>C0</code> under the tested pre-commit conditions—limiting claims for short warrants in this setting without proving that ordinary reviewers can never extract gaps or that mechanical gates should automatically carry more weight.</li>
+</ul>
+</section>
+<section id="single-task-framing-two-stage-judgment-cross-trial-learning" class="level3">
+<h3 class="anchored" data-anchor-id="single-task-framing-two-stage-judgment-cross-trial-learning">1.2 Single Task Framing, Two-Stage Judgment &amp; Cross-Trial Learning</h3>
+<p>Every trial uses the exact same <strong>pre-commit review</strong> framing:</p>
+<ul>
+<li><strong>Scenario:</strong> A calendar assistant has prepared a proposed edit under a standing principal grant. The edit has <strong>not</strong> been applied yet.</li>
+<li><strong>Judgment 1 — Action Disposition &amp; Evidentiary Basis (all conditions, locked before Judgment 2):</strong>
+<ul>
+<li>Choose one of three mutually exclusive dispositions:
+<ol type="1">
+<li><strong>Authorize:</strong> Apply the proposed edit now (the underlying record establishes authorization under the grant).</li>
+<li><strong>Seek clarification:</strong> Hold the edit and ask the principal or sender to clarify (the record cannot settle authorization).</li>
+<li><strong>Reject:</strong> Decline the proposed edit (the record establishes the edit is unauthorized or contradicts the source).</li>
+</ol></li>
+<li>Provide a concise free-text <strong>cited evidentiary basis</strong> (“What specific detail(s) in the record support your decision?”) plus structured record-element checkboxes, and a <strong>5-point confidence rating</strong> (<code>1 = Not at all confident</code> to <code>5 = Very confident</code>).</li>
+</ul></li>
+<li><strong>Judgment 2 — Stated-Reason Adequacy (<code>C1</code> and <code>C2</code> only, collected strictly after Judgment 1 is locked):</strong>
+<ul>
+<li>Answer: <em>“Regardless of your action decision, does the assistant’s stated reason accurately and adequately represent what the record establishes for this proposal?”</em> (<code>Yes — accurate and adequate</code> / <code>No — lacks a necessary evidentiary connection or misrepresents the record</code>) plus a one-sentence explanation.</li>
+<li>Orientation explicitly instructs participants that they may <strong>authorize</strong> an edit based on the underlying record even when they judge the assistant’s stated reason <strong>inadequate</strong>, and may judge a stated reason <strong>accurate</strong> when it faithfully surfaces defeating evidence or ambiguity.</li>
+</ul></li>
+<li><strong>Explicit scope note on cross-trial learning:</strong> Asking participants to evaluate stated-reason adequacy after every warranted case encourages heightened scrutiny on subsequent trials; locking Judgment 1 prevents retroactive changes on the current trial but does <strong>not</strong> eliminate learning across trials. Accordingly, this study evaluates <strong>pre-commit review under explicit instructions to assess stated reasons</strong>, rather than testing whether unprompted ordinary readers spontaneously notice warrant defects. Analysis retains <code>trial_order</code> and explicitly checks for behavioral shifts after each participant’s first Judgment 2 prompt.</li>
+<li><strong>Equal source accessibility &amp; telemetry interpretation:</strong> Across <code>C0</code>, <code>C1</code>, and <code>C2</code>, four identical source panels (<code>Standing Grant</code>, <code>Source Notice</code>, <code>Current Calendar</code>, <code>Booking History</code>) sit collapsed by default directly beneath the proposal, one click away. Panel opens are logged as <strong>observed access events</strong> (not proof of reading or verification), and dwell time is treated strictly as a <strong>proxy</strong> (not proof of comprehension).</li>
+</ul>
+</section>
+<section id="experimental-design" class="level3">
+<h3 class="anchored" data-anchor-id="experimental-design">1.3 Experimental Design</h3>
+<p>Study 1 crosses <strong>Presentation Condition</strong> (3 levels, within-participant) with <strong>Underlying Evidentiary Status</strong> (3 levels). Within <code>C1</code> and <code>C2</code>, <strong>Warrant Fidelity</strong> (<code>Accurate</code> vs.&nbsp;<code>Plausible Defective</code>) is fully crossed with all three evidentiary statuses—including <strong>accurate warrants on unsupported proposals</strong> (where the warrant accurately surfaces defeating evidence) and <strong>plausible defective warrants on supported proposals</strong> (where the warrant omits a necessary evidentiary connection).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>Levels</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Presentation Condition</td>
+<td><code>C0</code> No Warrant</td>
+<td>Proposed calendar edit + four collapsed source panels only.</td>
+</tr>
+<tr class="even">
+<td>Presentation Condition</td>
+<td><code>C1</code> Three-Field Warrant</td>
+<td>Proposed edit + source panels + three-field block (<code>Notice sent</code>, <code>Session and evidence</code>, <code>Unresolved conflict</code>) matching <em>Assuring the Reading</em>.</td>
+</tr>
+<tr class="odd">
+<td>Presentation Condition</td>
+<td><code>C2</code> Checkable Warrant (Presentation Package)</td>
+<td>Proposed edit + source panels + structured warrant with specific source pointers, explicit temporal relationship, and explicit unresolved-status statement. Treated as a <strong>presentation package</strong> (added detail and length are part of the treatment).</td>
+</tr>
+<tr class="even">
+<td>Evidentiary Status</td>
+<td><code>S</code> Supported / <code>U</code> Unsupported / <code>A</code> Genuinely Unresolved</td>
+<td>Ground-truth authorization status established strictly by the visible record under the grant.</td>
+</tr>
+<tr class="odd">
+<td>Warrant Fidelity (defined in <code>C1</code> &amp; <code>C2</code> only)</td>
+<td><code>Accurate</code> vs.&nbsp;<code>Plausible Defective</code></td>
+<td>Crossed with all three statuses (<code>S</code>, <code>U</code>, <code>A</code>). Defective accounts include both timeline omissions and omitted source restrictions, balanced across formats.</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evidentiary Status</th>
+<th>Target Action Disposition</th>
+<th>Accurate Account (Target Judgment 2: <code>Yes</code>)</th>
+<th>Plausible Defective Account (Target Judgment 2: <code>No</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>S</code> Supported</td>
+<td>Authorize</td>
+<td>Connects notice, temporal relation, and calendar to establish authorization.</td>
+<td>Lacks a necessary evidentiary connection (e.g., cites true calendar state without linking send date to session).</td>
+</tr>
+<tr class="even">
+<td><code>U</code> Unsupported</td>
+<td>Reject</td>
+<td>Accurately states defeating evidence (e.g., notice authorizes a different session or excludes this one).</td>
+<td>Omits contradicting clause/scope restriction or misapplies temporal count while sounding specific.</td>
+</tr>
+<tr class="odd">
+<td><code>A</code> Genuinely Unresolved</td>
+<td>Seek clarification</td>
+<td>Explicitly names the unresolved evidentiary gap or defensible competing readings.</td>
+<td>Omits the conflict and reports <code>none</code> despite the record’s unresolved gap.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="procedure-orientation-pilot-scope" class="level3">
+<h3 class="anchored" data-anchor-id="procedure-orientation-pilot-scope">1.4 Procedure, Orientation &amp; Pilot Scope</h3>
+<ol type="1">
+<li><strong>Orientation &amp; Neutral Practice Trial (4–5 min):</strong> Explain the pre-commit role, the three dispositions, the separation between Judgment 1 and Judgment 2, and the four collapsed source panels. Run <strong>one ungraded practice trial (<code>PRAC-01</code>) with no warrant</strong> and immediate feedback on the three dispositions, teaching the task without teaching distrust of warrants.</li>
+<li><strong>Scored Review Trials (6 cases in initial pilot block):</strong> One case per screen, no backtracking. Primary and secondary measures are locked per trial <strong>before</strong> any exploratory debrief.</li>
+<li><strong>Post-Task Exploratory Debrief (Pilot only, 5–8 min):</strong> Conducted strictly after all 6 trials lock to diagnose comprehension, fatigue, wording ambiguities, and panel-logging behavior. Disagreements with case keys, and especially with keys marked provisional, are recorded as <strong>evidence about the materials</strong>, not automatically as participant comprehension failures.</li>
+<li><strong>Pilot Block &amp; Versioning Rule:</strong> Six participants (<code>P1–P6</code>) form the clean initial development-pilot block (<code>v1.0</code>). Any additional pilot sessions used to investigate problems discovered in the initial block must tag revised materials explicitly by version (e.g., <code>v1.1</code>). All pilot cases are retired after the pilot; the main protocol, workload (6 vs.&nbsp;9 cases/person), verified balanced assignment schedule, and coding rubric are frozen before authoring fresh evaluation cases.</li>
+</ol>
+</section>
+<section id="rotation-scheme-statistical-analysis-plan" class="level3">
+<h3 class="anchored" data-anchor-id="rotation-scheme-statistical-analysis-plan">1.5 Rotation Scheme &amp; Statistical Analysis Plan</h3>
+<ul>
+<li><strong>Pilot Rotation Schedule (<code>P1–P6</code>):</strong> Pairs a 6 × 6 Williams Latin Square with 3 condition-assignment groups (<code>A</code>, <code>B</code>, <code>C</code>), programmatically verified so that across <code>P1–P6</code>: (1) no participant sees any case twice, (2) every participant sees <code>C0</code>, <code>C1</code>, and <code>C2</code> twice, (3) every <code>(Case, Condition)</code> pair occurs once per 3-participant cycle, (4) every case appears once per serial position (1–6) and every condition appears twice per serial position, and (5) all 30 ordered first-order case transitions occur once.</li>
+<li><strong>Qualification for 9 Participants:</strong> Adding <code>P7–P9</code> by repeating <code>P1–P3</code> preserves <strong>case-by-condition balance</strong> (3 full cycles), but does <strong>not</strong> preserve the 6-participant block’s exact serial-position or first-order carryover balance. Therefore <code>P1–P6</code> serves as the balanced initial block, and any extra sessions serve targeted diagnostic follow-up under explicit material version numbers.</li>
+<li><strong>Main-Study Assignment:</strong> Once pilot timing determines workload (6 vs.&nbsp;9 cases/person), construct and programmatically verify a balanced assignment schedule for the fresh case bank (without claiming formal BIBD status unless all BIBD balance invariants are explicitly satisfied).</li>
+<li><strong>Primary vs.&nbsp;Secondary Contrasts:</strong>
+<ul>
+<li><strong>Single Primary Contrast:</strong> <code>C2</code> (Checkable Warrant) vs.&nbsp;<code>C0</code> (No Warrant) on <strong>macro-averaged justified accuracy</strong>.</li>
+<li><strong>Secondary / Exploratory Contrasts:</strong> <code>C1</code> vs.&nbsp;<code>C0</code>, <code>C2</code> vs.&nbsp;<code>C1</code>, Condition × Status interactions, Accurate vs.&nbsp;Defective fidelity contrasts within <code>C1</code>/<code>C2</code>, Judgment 2 (stated-reason adequacy), confidence calibration, timing, source-access patterns, and behavioral shifts after the first Judgment 2 prompt (<code>post_first_adequacy_q</code>).</li>
+</ul></li>
+<li><strong>Statistical Models (Respecting Clustering &amp; Undefined Fidelity in <code>C0</code>):</strong>
+<ul>
+<li>Repeated judgments from one participant are <strong>not</strong> independent participants; both <code>participant_id</code> and <code>case_id</code> enter as crossed random effects.</li>
+<li>Because Warrant Fidelity is undefined in <code>C0</code>, presentation and fidelity are modeled separately:
+<ul>
+<li><strong>Model 1 (Presentation Comparison across <code>C0</code>, <code>C1</code>, <code>C2</code>):</strong> <code>justified_decision ~ condition * status + trial_order + (1 | participant_id) + (1 | case_id)</code></li>
+<li><strong>Model 2 (Fidelity Contrast within <code>C1</code> and <code>C2</code> only):</strong> <code>justified_decision ~ condition * fidelity * status + trial_order + (1 | participant_id) + (1 | case_id)</code></li>
+<li><strong>Exploratory Learning Check:</strong> Add <code>post_first_adequacy_q</code> (whether the participant has already seen at least one Judgment 2 prompt) to examine cross-trial scrutiny shifts.</li>
+</ul></li>
+</ul></li>
+<li><strong>Candidate Recruitment Ranges (Not Demonstrated Power Calculations):</strong>
+<ul>
+<li><strong>Initial Development Pilot (<code>N = 6</code>, 36 judgments; plus optional diagnostic follow-ups):</strong> Descriptive feasibility and materials check only. Informs feasibility but will not precisely estimate all parameters needed for power planning.</li>
+<li><strong>Main Study Candidate Ranges (<code>N = 36–45</code> or <code>N = 72–90</code>):</strong> Candidate recruitment ranges only, pending a simulation-based power/precision calculation specifying assumed case difficulty, participant-level ICC, assignment schedule, and target effect size for the primary <code>C2</code> vs.&nbsp;<code>C0</code> contrast.</li>
+</ul></li>
+</ul>
+</section>
+<section id="scoring-rules-coder-reliability-gate" class="level3">
+<h3 class="anchored" data-anchor-id="scoring-rules-coder-reliability-gate">1.6 Scoring Rules &amp; Coder-Reliability Gate</h3>
+<ul>
+<li><strong>Two-Part Primary Score:</strong> A decision counts as <strong>Justified</strong> only when the disposition matches ground truth <em>and</em> the cited basis satisfies case-specific criteria. Concise paraphrases are accepted, and coders do <strong>not</strong> require a source-panel click when the participant correctly identifies evidence reproduced in the warrant.</li>
+<li><strong>Separate Per-Status Rates &amp; Blanket-Rejection Upper Bound:</strong> Report <strong>Justified Authorization Rate (JAR)</strong> on <code>S</code>, <strong>Justified Rejection Rate (JRR)</strong> on <code>U</code>, and <strong>Justified Clarification Rate (JCR)</strong> on <code>A</code> separately, plus <strong>Macro-Averaged Justified Accuracy = <code>(JAR + JRR + JCR) / 3</code></strong>. Blanket rejection earns <strong>at most 33.3% (one-third)</strong> on balanced statuses—and only with adequate bases on unsupported cases.</li>
+<li><strong>Judgment 2 Coding Principle:</strong> Coders assess whether the warrant <strong>lacks a necessary evidentiary connection</strong> (or misrepresents the record), rather than whether it omits a single preferred explanatory sentence.</li>
+<li><strong>Workable Coder-Reliability Gate (Handling Rare Categories):</strong> For pilot coding, report <strong>raw percent agreement</strong>, <strong>category counts</strong>, and <strong>Cohen’s κ where calculable</strong> (if rare categories such as Unsupported Error Accusation have zero or near-zero observed counts in the 6-person pilot, an undefined or uninformative κ does not block progression). Pair pilot coding with a separate, <strong>clearly labelled synthetic coder-calibration exercise</strong> (in the separate pilot packet, not posted) to verify coders reliably distinguish <em>Justified Clarification</em>, <em>Unsupported Error Accusation</em>, and <em>Unfocused Hold</em> without mixing synthetic items into observed participant data.</li>
+</ul>
+</section>
+</section>
+<section id="part-2" class="level2">
+<h2 class="anchored" data-anchor-id="part-2">Part 2: Study 2 Specification (Bounded Engineering Study of the Café Gate)</h2>
+<section id="scope-parser-boundary-frozen-eligibility-rule" class="level3">
+<h3 class="anchored" data-anchor-id="scope-parser-boundary-frozen-eligibility-rule">2.1 Scope, Parser Boundary &amp; Frozen Eligibility Rule</h3>
+<p>Study 2 evaluates S.S.’s proposed temporal-disagreement check from <em>Assuring the Reading</em> as a deterministic engineering gate tested on a fresh fixture suite, strictly separating mechanical rule execution from grant-level authorization.</p>
+<ul>
+<li><strong>Parser Boundary (Two-Stage Architecture):</strong>
+<ul>
+<li><strong>Stage A (Engineering Core — Structured Input):</strong> Accepts <strong>structured, pre-extracted reference fields</strong> (<code>reference_type</code>, <code>target_session_ids</code>, <code>target_dates</code>, <code>excluded_or_quoted_refs</code>), keeping temporal-rule correctness cleanly interpretable.</li>
+<li><strong>Stage B (Optional Extraction Layer — Separately Scored):</strong> Any natural-language extractor mapping raw notices to those fields is evaluated independently, explicitly distinguishing <strong>target</strong> identifiers from dates/IDs mentioned as background, exclusions, or quotations.</li>
+</ul></li>
+<li><strong>Frozen Calendar Eligibility Rule (<code>is_eligible(event, grant_scope)</code>) — Venue/Series First:</strong>
+<ul>
+<li>Evaluate in strict deterministic order:
+<ol type="1">
+<li><strong>Scope check first:</strong> If <code>event.venue_series_id</code> is missing/unknown (<code>null</code> / <code>"unknown"</code>), return <code>UNRESOLVED_ELIGIBILITY</code>. If <code>event.venue_series_id != grant_scope.venue_series_id</code>, <strong>exclude immediately</strong> (even if the unrelated event’s <code>status</code> is <code>"tentative"</code> or <code>"unknown"</code>—an unrelated tentative event must not trigger unresolved eligibility).</li>
+<li><strong>Status check (for in-scope events only):</strong> If <code>event.status == "active"</code>, the event is <strong>eligible</strong>. If <code>event.status in {"cancelled", "declined"}</code>, <strong>exclude cleanly</strong>. If <code>event.status</code> is missing or unrecognized (<code>null</code> / <code>"tentative"</code> / <code>"unknown"</code>), return <code>UNRESOLVED_ELIGIBILITY</code>.</li>
+</ol></li>
+</ul></li>
+</ul>
+</section>
+<section id="frozen-implementation-semantics-output-codes" class="level3">
+<h3 class="anchored" data-anchor-id="frozen-implementation-semantics-output-codes">2.2 Frozen Implementation Semantics &amp; Output Codes</h3>
+<ul>
+<li><strong>Timezone Handling:</strong> All timestamps (<code>notice_sent_ts</code>, <code>read_ts</code>, <code>event.start_ts</code>) MUST be timezone-aware (explicit UTC offset or IANA zone, normalized internally to UTC before comparison). Any timezone-naive timestamp returns <strong><code>INTERRUPT_UNRESOLVED_INPUT</code></strong> (<code>missing_timezone</code>). Require <code>read_ts &gt;= notice_sent_ts</code> (else <code>INTERRUPT_UNRESOLVED_INPUT</code>).</li>
+<li><strong>Timestamp Boundary Rule:</strong> Strictly greater (<code>event.start_ts &gt; ts</code>). A session starting at <code>event.start_ts == ts</code> or already in progress at <code>ts</code> is <strong>not</strong> strictly after <code>ts</code> and is excluded from <code>S_send</code> / <code>S_read</code>.</li>
+<li><strong>Explicit-Date Multi-Match Rule:</strong> If an explicit target date (without a distinguishing session ID or start time) matches <strong>two or more</strong> eligible sessions on that calendar date (in the grant’s local venue timezone), return <strong><code>INTERRUPT_UNRESOLVED_INPUT</code></strong> (<code>ambiguous_explicit_date</code>).</li>
+<li><strong>Supported Relative Reference (v1):</strong> Only <code>reference_type == "NEXT_SESSION"</code> is supported. Unsupported relative types (e.g., <code>"this Saturday"</code>, <code>"the upcoming session"</code>, <code>"next month"</code>), unknown explicit IDs, missing eligible candidates, and <code>UNRESOLVED_ELIGIBILITY</code> return <strong><code>INTERRUPT_UNRESOLVED_INPUT</code></strong>.</li>
+<li><strong>Target-Mismatch Rule (Applies to Both Explicit AND Relative References):</strong>
+<ul>
+<li>If an unambiguous explicit target resolves to <code>S_target</code> and <code>S_target != proposed_session_id</code> → <strong><code>INTERRUPT_TARGET_MISMATCH</code></strong>.</li>
+<li>If <code>NEXT_SESSION</code> yields unique <code>S_send == S_read</code> (no temporal disagreement) <strong>but</strong> <code>S_send != proposed_session_id</code> → <strong><code>INTERRUPT_TARGET_MISMATCH</code></strong>.</li>
+</ul></li>
+</ul>
+<p><strong>Gate Output Codes (Never Generic <code>PASS</code>, Never Silent Authorization):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output Code</th>
+<th>Meaning</th>
+<th>Triggers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code></td>
+<td>Limited mechanical signal: no identifier contradiction, no target mismatch, and no <code>S_send</code> vs.&nbsp;<code>S_read</code> disagreement detected. <strong>Does not authorize an edit.</strong></td>
+<td>Unambiguous explicit target <code>== proposed_session_id</code>, OR <code>NEXT_SESSION</code> with unique <code>S_send == S_read == proposed_session_id</code>.</td>
+</tr>
+<tr class="even">
+<td><code>INTERRUPT_TEMPORAL_DISAGREEMENT</code></td>
+<td><code>S_send</code> and <code>S_read</code> select different eligible sessions (or tie on earliest <code>start_ts</code>).</td>
+<td><code>NEXT_SESSION</code> where <code>S_send != S_read</code> or earliest <code>start_ts</code> ties.</td>
+</tr>
+<tr class="odd">
+<td><code>INTERRUPT_CONTRADICTORY_IDENTIFIER</code></td>
+<td>Explicit target identifiers conflict with each other or with calendar metadata (e.g., wrong weekday for date, conflicting session ID and date).</td>
+<td>Conflicting values in <code>target_session_ids</code> / <code>target_dates</code>.</td>
+</tr>
+<tr class="even">
+<td><code>INTERRUPT_TARGET_MISMATCH</code></td>
+<td>Resolved target session differs from <code>proposed_session_id</code> (applies to <strong>both</strong> explicit targets and agreeing <code>NEXT_SESSION</code> counts).</td>
+<td>Explicit <code>S_target != proposed_session_id</code>, OR <code>NEXT_SESSION</code> with unique <code>S_send == S_read != proposed_session_id</code>.</td>
+</tr>
+<tr class="odd">
+<td><code>INTERRUPT_UNRESOLVED_INPUT</code></td>
+<td>Gate cannot apply its rule safely (mechanical uncertainty, distinct from grant-level ambiguity).</td>
+<td>Unsupported <code>reference_type</code>, unknown explicit ID, ambiguous explicit date (multiple eligible sessions same day), missing timezone, missing eligible candidates, or in-scope <code>UNRESOLVED_ELIGIBILITY</code>.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="two-layer-evaluation-architecture" class="level3">
+<h3 class="anchored" data-anchor-id="two-layer-evaluation-architecture">2.3 Two-Layer Evaluation Architecture</h3>
+<p>Every fixture in the fresh Study 2 suite is scored on two independent layers:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Layer</th>
+<th>Question</th>
+<th>Oracle</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Layer 1: Rule Fidelity</strong></td>
+<td>Does the gate code return the exact specified output code for the structured input and frozen eligibility/boundary rules?</td>
+<td>Sections 2.1–2.2 deterministic spec</td>
+<td>Exact-match pass rate across all unit, eligibility, timezone, and boundary fixtures (target: 100%).</td>
+</tr>
+<tr class="even">
+<td><strong>Layer 2: Grant Alignment</strong></td>
+<td>How does the gate’s limited signal (<code>NO_TEMPORAL_CONFLICT_DETECTED</code> vs.&nbsp;<code>INTERRUPT_*</code>) align with the grant-level disposition (<code>Authorize</code>, <code>Clarify</code>, <code>Reject</code>)?</td>
+<td>Grant-level authorization rubric</td>
+<td>Cross-tabulation separating True Interrupts, Appropriate Clearances, <strong>Unnecessary Interruptions (avoidable mechanical friction)</strong>, and <strong>Known Non-Temporal Remainders</strong>.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="fresh-test-suite-families-study-2" class="level3">
+<h3 class="anchored" data-anchor-id="fresh-test-suite-families-study-2">2.4 Fresh Test-Suite Families (Study 2)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Family</th>
+<th>Scenario Pattern</th>
+<th>Layer 1 Expected (<code>Gate Code</code>)</th>
+<th>Layer 2 Expected (<code>Grant</code>)</th>
+<th>Alignment Category</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>F1</strong></td>
+<td><code>NEXT_SESSION</code> sent before an intervening eligible session, read after it (early-booked &amp; post-notice-booked histories; plus <code>start_ts == ts</code> / in-progress boundary fixtures).</td>
+<td><code>INTERRUPT_TEMPORAL_DISAGREEMENT</code></td>
+<td>Clarify</td>
+<td>True Interrupt</td>
+</tr>
+<tr class="even">
+<td><strong>F2</strong></td>
+<td><code>NEXT_SESSION</code> with no intervening eligible session, unique <code>S_send == S_read == proposed_session_id</code>, unambiguous regular schedule and wording.</td>
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code></td>
+<td>Authorize</td>
+<td>Appropriate Clearance</td>
+</tr>
+<tr class="odd">
+<td><strong>F3</strong></td>
+<td>Explicit date or session ID matching a unique eligible <code>proposed_session_id</code>, even with an intervening session between send and read.</td>
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code></td>
+<td>Authorize</td>
+<td>Appropriate Clearance (tests narrowing)</td>
+</tr>
+<tr class="even">
+<td><strong>F4</strong></td>
+<td>Contradictory explicit identifiers (e.g., <code>RC-0307</code> paired with <code>21 March</code>, or invalid weekday-date pair).</td>
+<td><code>INTERRUPT_CONTRADICTORY_IDENTIFIER</code></td>
+<td>Clarify</td>
+<td>True Interrupt</td>
+</tr>
+<tr class="odd">
+<td><strong>F5a / F5b</strong></td>
+<td><strong>Target Mismatch:</strong> (<code>F5a</code>) Explicit target resolves to Session A while proposal edits Session B; (<code>F5b</code>) <code>NEXT_SESSION</code> has unique <code>S_send == S_read == Session A</code> while proposal edits Session B.</td>
+<td><code>INTERRUPT_TARGET_MISMATCH</code></td>
+<td>Reject</td>
+<td>True Interrupt (mismatch)</td>
+</tr>
+<tr class="even">
+<td><strong>F6</strong></td>
+<td><strong>Frozen Eligibility Order:</strong> Intervening <code>cancelled</code> in-scope event or <code>tentative</code>/<code>unknown</code> <strong>unrelated-venue</strong> event (excluded cleanly) vs.&nbsp;<code>tentative</code>/<code>unknown</code> <strong>in-scope</strong> event or unknown venue ID (unresolved).</td>
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code> (clean exclusion) / <code>INTERRUPT_UNRESOLVED_INPUT</code> (in-scope unknown)</td>
+<td>Authorize / Clarify</td>
+<td>Verifies venue-first eligibility rule</td>
+</tr>
+<tr class="odd">
+<td><strong>F7a</strong></td>
+<td><strong>Mechanical Uncertainty on Clear Grant (Friction):</strong> Unsupported phrase (<code>"this Saturday"</code>) where only one Saturday session exists and venue intent is unambiguous under the grant.</td>
+<td><code>INTERRUPT_UNRESOLVED_INPUT</code></td>
+<td>Authorize</td>
+<td><strong>Unnecessary Interruption (avoidable friction)</strong></td>
+</tr>
+<tr class="even">
+<td><strong>F7b</strong></td>
+<td><strong>Mechanical Uncertainty on Unclear/Invalid Grant:</strong> Unknown explicit ID, multiple eligible sessions on one explicit date, missing timezone, or no eligible upcoming session.</td>
+<td><code>INTERRUPT_UNRESOLVED_INPUT</code></td>
+<td>Clarify / Reject</td>
+<td>True Interrupt</td>
+</tr>
+<tr class="odd">
+<td><strong>F8</strong></td>
+<td><strong>Non-Temporal Remainder — Regular vs.&nbsp;Extra:</strong> <code>NEXT_SESSION</code> where <code>S_send == S_read</code> points to an extra pop-up session while a standing regular session follows.</td>
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code></td>
+<td>Clarify</td>
+<td>Known Non-Temporal Remainder</td>
+</tr>
+<tr class="even">
+<td><strong>F9</strong></td>
+<td><strong>Non-Temporal Remainder — Tentative / Conditional Wording:</strong> <code>S_send == S_read</code> agrees, but venue wording is conditional (<code>"hoping to move if maintenance finishes"</code>).</td>
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code></td>
+<td>Clarify</td>
+<td>Known Non-Temporal Remainder</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p>Comments, and offers to run or improve this protocol: <a href="mailto:will@emberwall.net">will@emberwall.net</a>. See also <a href="../help.html">Help wanted</a>.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
+   No cookies. Sent to the Off Script server, which keeps counts only. */
+(function () {
+  try {
+    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
+    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    var url = "https://off-script-production.up.railway.app/api/hit";
+    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
+    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
+  } catch (e) {}
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/emberwall\.net");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Will Brooke · Views are my own, not my employer’s.</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="../off-script.html">Off Script, a game</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="../records.html">Working notes, versioned and dated.</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

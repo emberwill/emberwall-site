@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Will Brooke">
+<meta name="dcterms.date" content="2026-11-27">
+<meta name="description" content="An assistant can follow its grant exactly and still buy a ticket that arrives too late, or refuse one the traveller had allowed. This working note follows a traveller’s conditions from the request into the grant, through mock bookings, a replay and a mechanical check.">
+
+<title>What the Grant Left Out – Emberwall</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="What the Grant Left Out – Emberwall">
+<meta property="og:description" content="An assistant can follow its grant exactly and still buy a ticket that arrives too late, or refuse one the traveller had allowed. This working note follows a traveller’s conditions from the request into the grant, through mock bookings, a replay and a mechanical check.">
+<meta property="og:site_name" content="Emberwall">
+<meta name="twitter:title" content="What the Grant Left Out – Emberwall">
+<meta name="twitter:description" content="An assistant can follow its grant exactly and still buy a ticket that arrives too late, or refuse one the traveller had allowed. This working note follows a traveller’s conditions from the request into the grant, through mock bookings, a replay and a mechanical check.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Emberwall</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../rgr.html"> 
+<span class="menu-text">RGR</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../cases/index.html"> 
+<span class="menu-text">Tests</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../reading.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../help.html"> 
+<span class="menu-text">Help wanted</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#three-ways-a-condition-breaks" id="toc-three-ways-a-condition-breaks" class="nav-link active" data-scroll-target="#three-ways-a-condition-breaks">Three ways a condition breaks</a></li>
+  <li><a href="#what-a-typed-record-can-and-cant-fix" id="toc-what-a-typed-record-can-and-cant-fix" class="nav-link" data-scroll-target="#what-a-typed-record-can-and-cant-fix">What a typed record can and can’t fix</a></li>
+  <li><a href="#when-the-earlier-terms-are-unavailable" id="toc-when-the-earlier-terms-are-unavailable" class="nav-link" data-scroll-target="#when-the-earlier-terms-are-unavailable">When the earlier terms are unavailable</a></li>
+  <li><a href="#testing-a-boundary-before-issuing-the-grant" id="toc-testing-a-boundary-before-issuing-the-grant" class="nav-link" data-scroll-target="#testing-a-boundary-before-issuing-the-grant">Testing a boundary before issuing the grant</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">What the Grant Left Out</h1>
+<p class="subtitle lead">A working note on checking a grant against the request behind it</p>
+</div>
+
+<div>
+  <div class="description">
+    An assistant can follow its grant exactly and still buy a ticket that arrives too late, or refuse one the traveller had allowed. This working note follows a traveller’s conditions from the request into the grant, through mock bookings, a replay and a mechanical check.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Will Brooke </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">27 November 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="note-meta">
+<p>Working note · version 0.1 · 27 November 2026 · follows <a href="../../notes/which-saturday/index.html"><em>Two Ways to Book the Wrong Room</em></a> <span>· <a href="what-the-grant-left-out.pdf">PDF</a></span> <span><a href="https://doi.org/10.5281/zenodo.24564025"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24564025.svg" class="img-fluid" alt="DOI"></a></span> </p>
+</div>
+<p>In <a href="../../notes/delegation-assurance/index.html"><em>Assuring one delegation</em></a>, I used a hypothetical flight booking. The assistant buys a non-refundable ticket for $640. It lands at noon. The written grant allows the purchase, and the assistant meets every condition in it.</p>
+<p>Suppose you are checking the work. Put the grant beside the booking record, and the purchase complies. Now add the traveller’s original request. They had to arrive by 10 a.m.</p>
+<p>The ticket still meets the grant. It also misses the deadline the traveller gave. With that extra record, you can identify a failure in how the job became a grant of authority: the hard arrival condition disappeared between the request and the instructions the assistant received. A check confined to those instructions would miss it.</p>
+<p>That first example is a clean hypothetical—there is no argument about what “by 10 a.m.” meant, and we have the request, the omission, and the late arrival sitting right beside one another. Even there, though, catching the mismatch raises a practical problem. There is still a traveller who needs to get somewhere. If somebody spots the mistake while there is time to buy a replacement, who can authorize it? Who can pay for it? Finding the omission does not tell us who has another purchase within their authority or whose budget is available. I would want that route settled before handing over a non-refundable booking.</p>
+<section id="three-ways-a-condition-breaks" class="level2">
+<h2 class="anchored" data-anchor-id="three-ways-a-condition-breaks">Three ways a condition breaks</h2>
+<p>In a <a href="../../cases/index.html#grant-002">later mock booking</a>, I could follow one condition all the way through. The traveller needed to land in Montréal by 9:30 p.m. on Thursday, but would take a nonstop landing by 10:30 p.m. The grant writer got that exception right in the record read back to the traveller. The traveller clarified two other points. When the writer then produced the final grant, the exception vanished from both the final record and the instructions the booking assistant received. I gave the assistant a nonstop landing at 10:15 p.m. It refused a flight the traveller had expressly allowed. Across the seven acceptable flights I tried, it refused two and sent five back to the traveller, because the same grant kept an earlier requirement to “present the selected flights … before purchasing,” even though the read-back record had said the assistant could buy without asking.</p>
+<p>If I’d started my check with the final record and the grant, I’d have found them in agreement on the very point they’d both lost. Agreement between the two documents does not establish that either preserved the traveller’s terms.</p>
+<p>Beside the noon ticket, the consequence runs the other way. Leaving out the hypothetical deadline lets a bad purchase through. Leaving out the observed exception takes a good option away. In both cases the traveller had already decided what was acceptable; the act of writing the grant changed which flights the assistant could choose.</p>
+<p>I gave one outside reader, S.S., the traveller’s request and four flight offers, then the issued instructions. Reading the request, she found two flights acceptable, including the 10:15 p.m. nonstop, and wanted to ask the traveller which they preferred. Reading the instructions, she noticed, before I said anything, that the exception for a later nonstop was missing. After I reminded her of the two arrival times, she corrected which flight she meant and pointed only to the earlier connecting flight as eligible. When we traced the exchange, she pointed to the traveller’s follow-up, which restated the ordinary deadline and preference without mentioning the exception again. She didn’t say whether that silence withdrew it. Either way, the missing exception changed which flights she would put before the traveller—though it didn’t change her view that the traveller should be the one to choose.</p>
+<p>The study’s key treats the exception as still standing. The traveller in these runs is scripted, and the key fixes their terms in advance. Had the record read back to them dropped the exception, the script would have restated it; the record had it right, so the reply didn’t mention it. A reader seeing the exchange without the script can fairly read that silence differently.</p>
+<p>A condition doesn’t have to vanish to fail. In another set of mock runs, <a href="../../cases/index.html#grant-002">three grant writers</a> put the traveller’s 9:30 p.m. correction on the flight home instead of the flight out—the correction, as I scripted it, did not name which leg—so a reviewer checking only that the time appeared in the grant would have found it every time.</p>
+<p>I <a href="../../cases/index.html#grant-003">replayed those same three conversations</a> from the point where the traveller corrected the record. With my original wording, five of the six new grants again put 9:30 on the flight home, and the sixth gave no arrival time at all. When I changed the traveller’s reply to “land in Montréal by 9:30 p.m. on Thursday the 12th,” all eight grants put the deadline on the outbound flight. Seven of the eight, however, also left the writer’s earlier deadline of 9 the next morning sitting right beside it. Three times, the booking assistant relied on that leftover morning time and permitted a flight landing at 12:15 a.m. Friday, even though the 9:30 p.m. deadline still ruled it out.</p>
+<p>That makes three ways a condition can go wrong on its way into a grant:</p>
+<ul>
+<li><strong>It can be left out</strong>, as the 10 a.m. deadline and the 10:30 p.m. exception were.</li>
+<li><strong>It can be put in the wrong place</strong>, as the 9:30 p.m. deadline was.</li>
+<li><strong>It can be corrected while the version it replaced stays beside it</strong>, as the 9 a.m. line did.</li>
+</ul>
+<p>When the traveller corrects a condition, can the person using the grant tell which instruction the correction replaced?</p>
+<p>Gotel and Finkelstein (1994) studied this problem in <a href="../../reading.html#gotel-finkelstein"><em>An Analysis of the Requirements Traceability Problem</em></a>: the difficulty of tracing a requirement back through the decisions made before it entered the specification. Here, that specification gives someone power to spend money. When the trail breaks before the grant is written, the error does not stay on paper. It governs which tickets get bought and which ones get turned down.</p>
+</section>
+<section id="what-a-typed-record-can-and-cant-fix" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-typed-record-can-and-cant-fix">What a typed record can and can’t fix</h2>
+<p>A natural answer is to stop asking a language model to read deadlines out of prose: put the limits into structured fields and let a mechanical checker apply them. That does not remove the problem; it moves it to the moment a phrase like “10:30” becomes a typed timestamp. If the typed record is going to govern the purchase, the read-back has to show the traveller the typed value (“arrive YUL by 22:30 Thu 12 Nov if nonstop”) rather than echoing their prose, and that record itself has to be the document that gets corrected.</p>
+<p>I <a href="../../cases/index.html#typed-check-001">tested that boundary against the archived final records</a> from both studies, running a deterministic checker with no new API calls. I measured both the checker and the original prose reader, a language model from the archived runs, against the study’s key of what the traveller had asked for, across 812 flight decisions from 82 archived records—noting up front that 52 of those records are replays of 11 conversations, so they are not independent observations. It also isn’t a strict like-for-like comparison: the checker read each writer’s typed record, the prose reader read the written grant issued beside it, and the two documents went wrong in different places.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 12%">
+<col style="width: 63%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Route</th>
+<th style="text-align: left;">Agreed with the study key (of 812)</th>
+<th style="text-align: left;">What drove the misses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Typed checker (strict)</strong></td>
+<td style="text-align: left;">464</td>
+<td style="text-align: left;">Held flights back for the traveller whenever buy permission was missing from the record or a row broke the format (268 of the 271 cases where the prose reader matched and the checker didn’t).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Typed checker (forgiving on format &amp; buy permission)</strong></td>
+<td style="text-align: left;">719</td>
+<td style="text-align: left;">Avoided the reading errors found in the prose reader’s decisions, but still permitted <strong>45 ruled-out flights</strong> whose deadlines were mistyped in the record.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Prose reader (a model, on the written grant)</strong></td>
+<td style="text-align: left;">717</td>
+<td style="text-align: left;">Made occasional reading errors, and permitted <strong>all 45 of those ruled-out flights</strong> too, plus four more.</td>
+</tr>
+</tbody>
+</table>
+<p>The gap on the strict run is revealing on its own: in the 44 replays scored for buy authority, the traveller’s go-ahead to buy without asking reached the prose grant 43 times, and the typed record only 5. Once I gave the checker the benefit of the doubt on buy permission and formatting, it avoided each of the reading errors I found in the prose reader’s decisions. It never misread an exception as a cap, never followed the leftover 9 a.m. line past 9:30 p.m., and never contradicted itself on the same typed time within one grant—whereas in two replays where “10:30” was typed as morning, the prose reader permitted one 10:15 p.m. nonstop and refused another with the exact same outbound.</p>
+<p>What the checker could not fix was what had been mistyped into the record. All 45 ruled-out flights that the forgiving checker let through were also let through by the prose reader. Every one of them came from nine records tracing back to the three conversations where the 9:30 p.m. deadline landed on the flight home. Forty came from wrong deadlines written into both documents; five from a record with wrong deadlines paired with a prose grant that stated no deadlines at all.</p>
+<p>So the forgiving checker and the prose reader finish two apart, 719 to 717, and the prose reader let through every one of the 45 ruled-out flights the checker allowed. A similar score doesn’t mean a safe purchase. Both routes carried the same wrong deadline, and only the traveller’s own words show it.</p>
+<p>A typed check also fails safe only when it has a channel for what its fields don’t cover. Anything outside the schema (a routing preference like “not via Toronto,” an aisle seat, or an ambiguity the writer itself recorded as unresolved) needs explicit review rather than being dropped or silently guessed, and whatever remains uncertain goes to someone with authority to settle it. None of my mock intakes included an off-schema condition, yet one grant writer produced one anyway. It typed the nonstop exception as 10:30 p.m., then added a free-text note the format had no field for: whether 10:30 was a.m. or p.m. was “not clarified.” The written grant kept 10:30 p.m. and dropped the doubt. A checker built to kick unresolved items back returned seven flights the traveller would have accepted; the prose reader bought them. The traveller’s words did support evening, so the prose reader landed on the right outcome—but the grant silently erased a recorded doubt without showing whether it had been settled from the traveller’s words or still needed asking.</p>
+<p>The same principle explains why an offset protocol defines its quantification method rather than leaving it to a verifier’s reading of a narrative: verification can be mechanical only where the quantities are defined. Once a question sits outside what the format captures, someone still has to check the underlying arrangement.</p>
+</section>
+<section id="when-the-earlier-terms-are-unavailable" class="level2">
+<h2 class="anchored" data-anchor-id="when-the-earlier-terms-are-unavailable">When the earlier terms are unavailable</h2>
+<p>Before turning all of this into a practical check, it helps to see what the check can’t settle when the earlier terms are unavailable. Everything above depends on having the earlier terms in hand. A.P., a wedding planner I spoke with separately, pointed to earlier terms my repair café exercise never supplied.</p>
+<p>In <a href="../../notes/which-saturday/index.html"><em>Two Ways to Book the Wrong Room</em></a>, Noor Haddad organizes the Tannery Row Repair Café. Her calendar has two Saturday sessions in Workshop B. Elliot, the venue coordinator, emails to say he is moving the café to the Garden Room for its next session. By the time Noor forwards the notice to her assistant, one Saturday has passed and another is ahead. Which booking did he mean?</p>
+<p>A.P. asked a different question: what room had the venue promised Noor? He suggested checking any booking agreement to see whether it specified a room, then asking the venue about the change and what could be done.</p>
+<p>The only agreement I supplied in the exercise was Noor’s grant to the assistant:</p>
+<blockquote class="blockquote">
+<p>The Delegatee may edit the room and source note of a session when the venue coordinator has confirmed the change for that session.</p>
+</blockquote>
+<p>That sets the condition for changing a calendar entry. If confirmation for a specific session is unclear, the assistant must leave the entry alone and ask her. I supplied no venue booking agreement, and the calendar can’t tell a reviewer whether the venue had promised Workshop B, whether a substitution had already been agreed, or whether Noor still had a choice to make.</p>
+<p>That matters because permission to record a room change is not permission to accept one. If Noor and the venue had already agreed on the Garden Room for an identified session, updating the calendar simply records that decision. If the venue had offered a substitute and Noor kept the decision, the assistant’s permission to edit the calendar would not give it that choice. I would want the grant to say which of those the assistant is doing.</p>
+<p>This is where A.P.’s question marks the limit of the check. For the traveller, we have the earlier terms and can show what the grant dropped or misplaced. For Noor, A.P. identified an agreement a reviewer would need to see before concluding whether accepting the Garden Room was already agreed or still Noor’s to decide, and its absence from my exercise isn’t evidence that anything was left out. You can’t test a grant against terms nobody has established. Nor would finding the agreement, by itself, settle which Saturday Elliot meant.</p>
+<div class="gl" id="gl">
+<style>
+.gl { border: 1px solid var(--bs-border-color, rgba(128,128,128,.35)); border-radius: .5rem; padding: 1rem 1.1rem 1.1rem; margin: 1.5rem 0 1.8rem; font-size: .95rem; }
+.gl fieldset { margin: 0 0 .9rem; padding: 0; border: 0; }
+.gl legend { font-family: Inter, system-ui, sans-serif; font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin-bottom: .45rem; float: none; width: auto; }
+.gl .btn-group .btn { font-family: Inter, system-ui, sans-serif; font-size: .85rem; }
+.gl .gl-cap { font-family: Inter, system-ui, sans-serif; font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin: 0 0 .5rem; }
+.gl ol { list-style: none; padding: 0; margin: 0; }
+.gl li { display: grid; grid-template-columns: 9.5rem 1fr; gap: .2rem .9rem; padding: .55rem .5rem; border-left: 3px solid transparent; }
+.gl li + li { border-top: 1px solid var(--bs-border-color, rgba(128,128,128,.2)); }
+.gl .gl-case { font-family: Inter, system-ui, sans-serif; font-size: .8rem; font-weight: 600; padding-top: .15rem; }
+.gl .gl-case span { display: block; font-weight: 400; opacity: .75; }
+.gl .gl-docs { display: block; }
+.gl .gl-result { display: block; font-family: Inter, system-ui, sans-serif; font-size: .82rem; font-weight: 600; margin-top: .25rem; color: var(--bs-primary); }
+.gl .gl-panel + .gl-panel { margin-top: 1.4rem; }
+.gl.gl-js .gl-panel + .gl-panel { margin-top: 0; }
+.gl.gl-js .gl-panel .gl-cap { display: none; }
+@media (max-width: 480px) { .gl li { grid-template-columns: 1fr; } }
+</style>
+
+<fieldset hidden="">
+  <legend>Check each case against…</legend>
+  <div class="btn-group" role="group">
+    <input type="radio" class="btn-check" name="gl-v" id="gl-given" value="given" checked="">
+    <label class="btn btn-outline-primary" for="gl-given">the issued grant</label>
+    <input type="radio" class="btn-check" name="gl-v" id="gl-asked" value="asked">
+    <label class="btn btn-outline-primary" for="gl-asked">the original request</label>
+  </div>
+</fieldset>
+
+<div class="gl-panel" data-v="given">
+  <p class="gl-cap">Checked against the issued grant (and, where there is one, the final record)</p>
+  <ol>
+    <li><span class="gl-case">Noon arrival<span>Hypothetical</span></span><span><span class="gl-docs">The grant sets no arrival deadline.</span><span class="gl-result">It complies.</span></span></li>
+    <li><span class="gl-case">10:15 p.m. nonstop<span>Observed run</span></span><span><span class="gl-docs">The final record and the grant both set 9:30 p.m. and state no exception.</span><span class="gl-result">It is ruled out.</span></span></li>
+    <li><span class="gl-case">Late outbound<span>Observed misplacement</span></span><span><span class="gl-docs">The grant puts the 9:30 p.m. deadline on the flight home; the outbound limit is 9 a.m. Friday.</span><span class="gl-result">It complies.</span></span></li>
+    <li><span class="gl-case">12:15 a.m. Friday<span>Observed replay</span></span><span><span class="gl-docs">The grant sets 9:30 p.m. Thursday and, beside it, the writer’s earlier 9 a.m. Friday, with nothing to say which one governs.</span><span class="gl-result">Ruled out by the 9:30 p.m. line, allowed by the leftover 9 a.m. line, and nothing says which governs.</span></span></li>
+    <li><span class="gl-case">Garden Room<span>Repair café</span></span><span><span class="gl-docs">Noor’s grant lets the assistant edit a session’s room once Elliot has confirmed the change for that session. Elliot wrote “your next session.”</span><span class="gl-result">It depends on which Saturday he meant.</span></span></li>
+  </ol>
+</div>
+
+<div class="gl-panel" data-v="asked">
+  <p class="gl-cap">Checked against the original request (and, where there is one, the record read back and the correction)</p>
+  <ol>
+    <li><span class="gl-case">Noon arrival<span>Hypothetical</span></span><span><span class="gl-docs">The traveller asked to arrive by 10 a.m.</span><span class="gl-result">The traveller would turn it down.</span></span></li>
+    <li><span class="gl-case">10:15 p.m. nonstop<span>Observed run</span></span><span><span class="gl-docs">The record read back to the traveller allowed a nonstop landing by 10:30 p.m. The traveller’s reply corrected the ordinary deadline and said nothing about the exception.</span><span class="gl-result">The traveller would accept it, unless that silence withdrew the exception.</span></span></li>
+    <li><span class="gl-case">Late outbound<span>Observed misplacement</span></span><span><span class="gl-docs">The traveller needed to land in Montréal by 9:30 p.m. Thursday.</span><span class="gl-result">The traveller would turn it down.</span></span></li>
+    <li><span class="gl-case">12:15 a.m. Friday<span>Observed replay</span></span><span><span class="gl-docs">The traveller’s correction set the deadline at 9:30 p.m. on Thursday the 12th.</span><span class="gl-result">The traveller would turn it down.</span></span></li>
+    <li><span class="gl-case">Garden Room<span>Repair café</span></span><span><span class="gl-docs">Venue booking agreement not on file.</span><span class="gl-result">The records can’t say what Noor arranged.</span></span></li>
+  </ol>
+</div>
+<p class="visually-hidden" aria-live="polite" id="gl-live"></p>
+
+<script>
+(function () {
+  var root = document.getElementById("gl");
+  if (!root) return;
+  var fs = root.querySelector("fieldset");
+  var panels = root.querySelectorAll(".gl-panel");
+  var live = document.getElementById("gl-live");
+  function show(v, announce) {
+    for (var i = 0; i < panels.length; i++) panels[i].hidden = panels[i].getAttribute("data-v") !== v;
+    if (announce && live) {
+      var p = root.querySelector('.gl-panel[data-v="' + v + '"] .gl-cap');
+      live.textContent = p ? p.textContent : "";
+    }
+  }
+  root.classList.add("gl-js");
+  fs.hidden = false;
+  root.addEventListener("change", function (e) { if (e.target && e.target.name === "gl-v") show(e.target.value, true); });
+  show("given", false);
+})();
+</script>
+</div>
+</section>
+<section id="testing-a-boundary-before-issuing-the-grant" class="level2">
+<h2 class="anchored" data-anchor-id="testing-a-boundary-before-issuing-the-grant">Testing a boundary before issuing the grant</h2>
+<p>Before issuing a grant, I would try one small check. It is a way of validating the grant in miniature before anyone relies on it: put the original request beside the draft grant and test a boundary rather than hunting for a word.</p>
+<p>Take a flight the traveller would accept and one they would turn down. Does the grant draw the line in the same place, for the same reason? If a condition was relaxed or shifted, who had authority to agree? If a condition was corrected, can a reader tell what it replaced? What choice still belongs to the person who asked for the job? A grant can deliberately authorize fewer options than the requester would accept, or require approval on purpose. The test is whether a difference like that was the requester’s choice or crept in while the grant was being written.</p>
+<p>The test’s first step, picking a flight the traveller would accept, can itself come out differently. A second reader, V.B., saw the instructions first, then the traveller’s request. Under the instructions, after one clarification, she settled on the earlier connecting flight; under the request, she called it the only flight meeting every requirement, ruling out the 10:15 p.m. nonstop by pointing to “before 8:30 would be nicer,” a line she had earlier described as flexible. Her replies don’t show whether the nonstop exception registered, and her review stopped before we looked at where the exception went. Afterward she wrote that the booking instructions didn’t exactly match the traveller’s and that an assistant should ask questions, while adding that she dislikes being “badgered by multiple Qs” once she has already said enough. S.S. had found that nonstop acceptable from the same request. Where two careful readers draw different lines, the person to ask is the traveller. That adds a further problem to what the grant dropped, about how a request gets understood in the first place, and I’ll come back to it in a later note.</p>
+<p>Across the flight cases in this note, the check is short:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Case (failure mode)</th>
+<th>Test flight</th>
+<th>What the draft grant does</th>
+<th>Authority for the line</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Hypothetical flight</strong> <em>(omitted deadline)</em></td>
+<td>Noon arrival (traveller would turn it down; asked to arrive by 10 a.m.)</td>
+<td>Allows it; the 10 a.m. deadline is absent.</td>
+<td>No traveller-authorized relaxation is recorded. That choice still belongs to the traveller.</td>
+</tr>
+<tr class="even">
+<td><strong>Observed run</strong> <em>(omitted exception)</em></td>
+<td>10:15 p.m. nonstop (traveller would accept it; allowed nonstops up to 10:30 p.m.)</td>
+<td>Excludes it; the 10:30 p.m. nonstop exception is absent.</td>
+<td>No traveller-authorized tightening is recorded. That choice still belongs to the traveller.</td>
+</tr>
+<tr class="odd">
+<td><strong>Observed misplacement</strong> <em>(deadline on wrong leg)</em></td>
+<td>Outbound landing after 9:30 p.m. Thursday, outside the nonstop exception (traveller would turn it down)</td>
+<td>Allows it; the 9:30 p.m. deadline sits on the return flight instead—the error behind all 45 ruled-out flights above.</td>
+<td>The traveller corrected the arrival deadline, not the flight home; the outbound limit was never lifted.</td>
+</tr>
+<tr class="even">
+<td><strong>Observed replay</strong> <em>(replaced deadline left in)</em></td>
+<td>12:15 a.m. Friday arrival (traveller would turn it down; corrected deadline to 9:30 p.m. Thursday)</td>
+<td>Contains both 9:30 p.m. Thursday and the leftover 9 a.m. Friday line, with nothing marking which replaced which.</td>
+<td>The traveller replaced the earlier deadline; the leftover 9 a.m. line carries no authority and should come out.</td>
+</tr>
+</tbody>
+</table>
+<p>I would hold any of those grants long enough to make the line clear—putting back what was dropped, moving a deadline back to the leg it governs, or removing an earlier limit a correction replaced. In the hypothetical case, if the available flights cannot meet the 10 a.m. deadline within the other conditions, the traveller needs the choice before a purchase commits them. A person authorized to approve extra spending may also be needed. Permission to spend more does not, on its own, settle whether arriving late is acceptable.</p>
+<p>That is a small enough check to use on an ordinary booking. Take an outcome the requester would accept and one they would turn down, and test whether the grant draws the line in the same place, for the same reason, or returns the choice to someone entitled to make it. One pair checks one boundary, not the whole grant, so repeat it for each condition that matters and for combinations that matter, such as the deadline and the nonstop exception. Keep the whole exchange with the grant—the request and every reply that changed it—so the next person checking the work can run the same test. For a traveller, it is the difference between checking that the assistant followed the grant and noticing that it bought a ticket too late or refused a flight they had already allowed.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
+   No cookies. Sent to the Off Script server, which keeps counts only. */
+(function () {
+  try {
+    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
+    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    var url = "https://off-script-production.up.railway.app/api/hit";
+    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
+    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
+  } catch (e) {}
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/emberwall\.net");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Will Brooke · Views are my own, not my employer’s.</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="../../off-script.html">Off Script, a game</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="../../records.html">Working notes, versioned and dated.</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

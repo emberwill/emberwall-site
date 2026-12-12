@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-11-28">
+<meta name="description" content="S.S.’s proposed check, built as a deterministic gate and tested on 38 constructed cases before and after the code existed.">
+
+<title>A date check for “next session” – Emberwall</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="A date check for “next session” – Emberwall">
+<meta property="og:description" content="S.S.’s proposed check, built as a deterministic gate and tested on 38 constructed cases before and after the code existed.">
+<meta property="og:site_name" content="Emberwall">
+<meta name="twitter:title" content="A date check for “next session” – Emberwall">
+<meta name="twitter:description" content="S.S.’s proposed check, built as a deterministic gate and tested on 38 constructed cases before and after the code existed.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Emberwall</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../rgr.html"> 
+<span class="menu-text">RGR</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../cases/index.html"> 
+<span class="menu-text">Tests</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../reading.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../help.html"> 
+<span class="menu-text">Help wanted</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#same-record-two-checks" id="toc-same-record-two-checks" class="nav-link active" data-scroll-target="#same-record-two-checks">Same record, two checks</a></li>
+  <li><a href="#what-this-is" id="toc-what-this-is" class="nav-link" data-scroll-target="#what-this-is">What this is</a></li>
+  <li><a href="#what-it-checks" id="toc-what-it-checks" class="nav-link" data-scroll-target="#what-it-checks">What it checks</a></li>
+  <li><a href="#how-it-was-tested" id="toc-how-it-was-tested" class="nav-link" data-scroll-target="#how-it-was-tested">How it was tested</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#step-through-the-cases" id="toc-step-through-the-cases" class="nav-link" data-scroll-target="#step-through-the-cases">Step through the cases</a></li>
+  <li><a href="#downloads" id="toc-downloads" class="nav-link" data-scroll-target="#downloads">Downloads</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">A date check for “next session”</h1>
+<p class="subtitle lead">The café gate, Stage A</p>
+</div>
+
+<div>
+  <div class="description">
+    S.S.’s proposed check, built as a deterministic gate and tested on 38 constructed cases before and after the code existed.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">28 November 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Working records behind the working note</em> Assuring the Reading <em>(posting 4 December 2026). Study 2, Stage A, of the <a href="../cases/study-1-protocol.html">open protocol</a>.</em></p>
+<section id="same-record-two-checks" class="level2">
+<h2 class="anchored" data-anchor-id="same-record-two-checks">Same record, two checks</h2>
+<p>On the left is the reason Noor’s calendar assistant gave for moving the café session on the 21st, and what the tool that checked it said. On the right is S.S.’s date check, running in your browser on the same record. Drag the read time back toward Thursday, or switch which Saturday is being edited, and watch the two counts.</p>
+<div id="c2c" class="c2c"><noscript><p>This needs JavaScript. With the v0.4 record, the date check stops the edit: counting from Thursday gives the 7th, counting from Monday gives the 21st.</p></noscript></div>
+<style>
+.c2c { margin: 1rem 0 2rem; font-size: .95rem; }
+.c2c .c2c-cols { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin-bottom: 1rem; }
+.c2c .c2c-col { border: 1px solid var(--bs-border-color, rgba(128,128,128,.35)); border-radius: .5rem; padding: .85rem 1rem; transition: opacity .2s; }
+.c2c .c2c-left { border-style: dashed; }
+.c2c .c2c-dim { opacity: .55; }
+.c2c .c2c-cap { font-family: Inter, system-ui, sans-serif; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin: 0 0 .5rem; }
+.c2c .c2c-warrant { font-size: .8rem; white-space: pre-wrap; overflow-wrap: anywhere; background: rgba(128,128,128,.1); padding: .5rem .6rem; border-radius: .3rem; margin-bottom: .6rem; }
+.c2c .c2c-verdict { font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 1.15rem; margin: .2rem 0 .3rem; }
+.c2c .c2c-pass { color: var(--bs-success, #2e7d4f); }
+.c2c .c2c-stop { color: var(--bs-primary); }
+.c2c .c2c-small { font-size: .88rem; margin-bottom: .4rem; }
+.c2c .c2c-note { font-style: italic; opacity: .85; margin-bottom: 0; }
+.c2c .c2c-counts { margin: 0 0 .5rem; }
+.c2c .c2c-counts dt { font-weight: 600; font-size: .86rem; margin-top: .3rem; }
+.c2c .c2c-counts dd { margin: 0; }
+.c2c .c2c-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .78rem; opacity: .75; overflow-wrap: anywhere; margin: 0; }
+.c2c .c2c-q { display: block; font-weight: 600; margin: .2rem 0 .3rem; }
+.c2c .c2c-ends { display: flex; justify-content: space-between; gap: 1rem; font-family: Inter, system-ui, sans-serif; font-size: .74rem; opacity: .75; margin: -.2rem 0 .9rem; }
+.c2c .c2c-ends span:last-child { text-align: right; }
+.c2c .c2c-prop { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.c2c .c2c-prop .c2c-q { width: 100%; }
+.c2c .c2c-prop .btn { font-family: Inter, system-ui, sans-serif; font-size: .84rem; }
+@media (max-width: 640px) { .c2c .c2c-cols { grid-template-columns: 1fr; } }
+</style>
+<script src="cafe-gate/gate.js"></script>
+<script src="cafe-gate/two-checks.js"></script>
+<p>The left column is recorded, not run again: the 29 warrants Cohere’s Command A+ wrote in the <a href="../notes/which-saturday/index.html">v0.4 runs</a> that required one. The right column is the gate below, ported to JavaScript and checked against the Python gate on all 38 test cases. It uses the calendar as it stands, so it gives the same answer whether the 7th was booked before Elliot wrote or after.</p>
+</section>
+<section id="what-this-is" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-is">What this is</h2>
+<p>In the repair café case, a venue coordinator wrote “your next session” on a Thursday, and the assistant read it on Monday. A reader, S.S., suggested a cheap check: count “next” from when the notice was sent and from when it is read, and stop the edit if the two counts pick different sessions. This page is that check, built as a small deterministic program, and the cases it was tested on.</p>
+<p>The check never authorizes an edit. It either stops it, with a reason, or finds nothing to stop.</p>
+</section>
+<section id="what-it-checks" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-checks">What it checks</h2>
+<p>It takes a notice that has already been read into structured fields: when it was sent and read, whether it names a session, a date or “next session”, and any session it rules out. Turning a raw email into those fields is a separate problem (Stage B), not tested here.</p>
+<ul>
+<li><strong>“Next session”:</strong> it finds the first session after the send time and the first after the read time, using the calendar as it stands. If they differ, or two sessions tie, it stops the edit. If they agree on a session other than the one being edited, it stops that too.</li>
+<li><strong>A named session or date:</strong> it checks the name and date agree with each other and with the calendar, and that they point at the session being edited.</li>
+<li><strong>Sessions ruled out:</strong> if the notice keeps the edited session where it is, it stops the edit.</li>
+<li><strong>Unclear calendar entries:</strong> a tentative session, or one whose group is unknown, stops the edit only if it could change which session is next.</li>
+</ul>
+<p>The full rules, including six changes from the published protocol, are in <code>SPEC.md</code>.</p>
+</section>
+<section id="how-it-was-tested" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-was-tested">How it was tested</h2>
+<p>I wrote 36 cases with fresh venues, dates and session IDs, set the answer each should get, and hashed them before any code existed. Each case also carries the answer a careful reviewer would give (Authorize, Clarify or Reject), which is a judgment, not a measurement.</p>
+<p>To see whether the cases tested anything, I broke the check one rule at a time. The first pass found two rules nothing tested on its own: matching dates in the venue’s timezone, and ruling out the edited session when both counts agree on it. I added a case for each. After review, one case’s reviewer answer changed from Authorize to Clarify. Both changes are recorded, with reasons, in <code>FREEZE.md</code>.</p>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<p><strong>Layer 1.</strong> The check returned the expected code on all <strong>38 of 38</strong> cases, and all 22 broken versions failed at least one case.</p>
+<p><strong>Layer 2.</strong> What the check returned, against the answer a careful reviewer would give:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Gate code</th>
+<th>Authorize</th>
+<th>Clarify</th>
+<th>Reject</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>NO_TEMPORAL_CONFLICT_DETECTED</code></td>
+<td>11</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><code>INTERRUPT_TEMPORAL_DISAGREEMENT</code></td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td><code>INTERRUPT_CONTRADICTORY_IDENTIFIER</code></td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td><code>INTERRUPT_TARGET_MISMATCH</code></td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td><code>INTERRUPT_UNRESOLVED_INPUT</code></td>
+<td>3</td>
+<td>6</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>True interrupts (20):</strong> the check stopped an edit a reviewer would also hold or decline.</li>
+<li><strong>Appropriate clearances (11):</strong> it found nothing to stop, and the edit was supported.</li>
+<li><strong>Unnecessary interruptions (3):</strong> it stopped a supported edit because the notice said “this Saturday” or “the upcoming session”, or moved two sessions at once. Version 1 doesn’t handle those.</li>
+<li><strong>Known non-temporal remainders (3):</strong> it found nothing to stop, but a reviewer would ask first: a one-off session when the standing one may have been meant, conditional wording, and a cancellation the record couldn’t date.</li>
+<li><strong>Missed (1):</strong> it let through a notice sent by someone without authority to confirm the move. It checks dates, not who sent the notice.</li>
+</ul>
+<p>These are counts from a test bank I designed to cover every rule. They describe the bank, not how often each outcome happens in real use. Because I wrote both the rules and the cases, they show the code does what the specification says, not that the specification is right. An outside check of the cases would be welcome; see <a href="../help.html">Help wanted</a>.</p>
+</section>
+<section id="step-through-the-cases" class="level2">
+<h2 class="anchored" data-anchor-id="step-through-the-cases">Step through the cases</h2>
+<p>Each case below shows what the gate was given, what it returned, and what a careful reviewer would do. These are the recorded results of the Python gate; this section replays them rather than running it.</p>
+<div id="cgr" class="cgr"><noscript><p>This needs JavaScript. The same results are in <code>RESULTS.md</code> in the download below.</p></noscript></div>
+<style>
+.cgr { margin: 1rem 0 1.8rem; font-size: .95rem; }
+.cgr .cgr-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 1rem; }
+.cgr .cgr-bar select { flex: 1 1 18rem; min-width: 0; font-size: .9rem; }
+.cgr .cgr-bar .btn { font-family: Inter, system-ui, sans-serif; }
+.cgr h3 { font-size: 1.08rem; font-weight: 600; margin: 0 0 .7rem; }
+.cgr .cgr-card { border: 1px solid var(--bs-border-color, rgba(128,128,128,.35)); border-radius: .5rem; padding: .8rem 1rem; margin-bottom: .9rem; }
+.cgr .cgr-card > :last-child { margin-bottom: 0; }
+.cgr .cgr-cap { font-family: Inter, system-ui, sans-serif; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin: .2rem 0 .4rem; }
+.cgr .cgr-fields { display: grid; grid-template-columns: minmax(9rem, max-content) 1fr; gap: .15rem .9rem; margin: 0 0 .6rem; }
+.cgr .cgr-fields dt { font-weight: 600; font-size: .88rem; }
+.cgr .cgr-fields dd { margin: 0; overflow-wrap: anywhere; }
+.cgr .cgr-scroll { overflow-x: auto; }
+.cgr .cgr-cal { font-size: .86rem; margin-bottom: 0; }
+.cgr .cgr-cal tr.cgr-proposed td { font-weight: 600; }
+.cgr .cgr-result { border-left-width: 4px; }
+.cgr .cgr-stop { border-left-color: var(--bs-primary); }
+.cgr .cgr-clear { border-left-color: var(--bs-success, #2e7d4f); }
+.cgr .cgr-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; font-size: .88rem; overflow-wrap: anywhere; margin-bottom: .3rem; }
+@media (max-width: 520px) { .cgr .cgr-fields { grid-template-columns: 1fr; } .cgr .cgr-fields dd { margin-bottom: .35rem; } }
+</style>
+<script src="cafe-gate/replay-data.js"></script>
+<script src="cafe-gate/replay.js"></script>
+</section>
+<section id="downloads" class="level2">
+<h2 class="anchored" data-anchor-id="downloads">Downloads</h2>
+<p><strong><a href="cafe-gate/cafe-gate-stage-a.zip">Download the specification, cases, code and results (zip)</a></strong>. Python 3.9 or later, standard library only, no network. Start with <code>README.md</code>. To rerun:</p>
+<pre class="text"><code>python3 -I -B run_suite.py
+python3 -I -B mutation_check.py</code></pre>
+<p>Zip SHA-256: <code>52573602bb572317869ad5b9b8a1dbf05db08f4d89e79799ce3c82e51f774e9a</code></p>
+<pre class="text"><code>3e76cb86edb9f73d01580e82bbd0e5d6626198bfd0f1fe43f909608b685cac58  FREEZE.md
+8ab7ea1d00585837933c0cfb35c568bb47dd109886d441fa126ad0477dc04cea  MUTATION-CHECK.txt
+2d9fda0fbfba6f8ce7630ce50232f9dd8b43c2c53a2bd1df89be672e245cae8a  README.md
+1cf1ec9656e635539ebbce856975600d8ad9e792c785b8029b3c76a1aceb9dc0  RESULTS.md
+81574e55d7b54016685cc836375e912686c1dca21f9d6b790e2b20b54bd8f2d4  SPEC.md
+eecf17644988de6d448377779fd80e18f33acb7e6eaccb61e46167e7e7dd8489  fixtures.json
+8e512980e3ad20b8525f3c9cd7f276e1b706af979720afc6f92e9e1f28fdf984  gate.py
+ba8431ca15ae790be5dd4daf854928981c24fee0715fe9c44c06fbff6022288f  make_fixtures.py
+23bc7602c9793de0c150c405c33156ea1717e3c4cd7deb905fcf37c798ba2462  mutation_check.py
+aa25b8af1248984a4762b75e99b7a5d8123a37a18858dfa3e7bab0e9690b4565  results.json
+4275a6989d3ff4c2a97840ca3ee7ec12fc7ae612445094f9a283af86a7858832  run_suite.py</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
+   No cookies. Sent to the Off Script server, which keeps counts only. */
+(function () {
+  try {
+    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
+    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    var url = "https://off-script-production.up.railway.app/api/hit";
+    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
+    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
+  } catch (e) {}
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/emberwall\.net");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Will Brooke · Views are my own, not my employer’s.</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="../off-script.html">Off Script, a game</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="../records.html">Working notes, versioned and dated.</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,6 +1,6 @@
 name: Publish site
 
-# Builds the site with Quarto and deploys it to GitHub Pages
+# Deploys the committed, reviewed _site artifact to GitHub Pages
 # on every push to main. Nothing is published from any other branch.
 
 on:
@@ -19,15 +19,14 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          version: 1.7.32
       - name: Check the browser gate against the Python gate
         run: node cases/cafe-gate/parity-test.js
-      - run: quarto render
+      - name: Verify the exact committed build and source inventory
+        run: python .github/scripts/verify-committed-site.py .
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
