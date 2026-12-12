@@ -1,0 +1,6 @@
+# The verifier hashes checked-out sources as well as the built site.
+* text=auto eol=lf
+
+# Preserve the reviewed build and manifest byte for byte.
+_site/** -text
+_site-manifest.json -text

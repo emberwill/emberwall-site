@@ -71,6 +71,8 @@
   },
   "schema": "emberwall/exact-committed-build/1",
   "source_files": {
+    ".gitattributes": "952e2bd0355f736fe792d5c993a278d98091f14809b14e16bc6db0cfa1aca261",
+    ".github/scripts/test-windows-checkout.py": "0924df449fca4529dea5a3c62074d546cfa7eff6c4c6dc479db0dae4442c85b1",
     ".github/scripts/verify-committed-site.py": "e005b4e14630fe2a5b9bb39a7e2f180bfdac004fbd226dcb624c5161f406255e",
     ".github/workflows/publish.yml": "2b0910ed58afcdd5941af2e8fd340408b90bbe16a4ea229ad2f54df19be4f70a",
     ".gitignore": "a07fa0b1b181342d785b94f6063f3130443c622ed808176b18b1e259e09e6384",
