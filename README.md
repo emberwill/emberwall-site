@@ -1,6 +1,6 @@
 # Emberwall: site source
 
-Source for [emberwall.net](https://emberwall.net), working notes by Will Brooke. The site is built with [Quarto](https://quarto.org) from plain Markdown (`.qmd`) files and published by GitHub Pages.
+Source for [relativelygoodregulation.org](https://relativelygoodregulation.org), working notes by Will Brooke. The site is built with [Quarto](https://quarto.org) from plain Markdown (`.qmd`) files and published by GitHub Pages.
 
 ## What's here
 
@@ -26,7 +26,8 @@ Source for [emberwall.net](https://emberwall.net), working notes by Will Brooke.
 | `theme.scss` | Fonts and layout shared by both modes |
 | `theme-light.scss`, `theme-dark.scss` | Colours for light and dark mode |
 | `pdf-links.lua` | Turns links between pages into full web addresses in the PDF |
-| `.github/workflows/publish.yml` | Builds and publishes the site on every push to `main` |
+| `.github/workflows/publish.yml` | Checks and publishes the committed `_site` build on every push to `main` |
+| `count.html` | Page-view counter (GoatCounter, no cookies), added to every page |
 
 ## Editing and previewing
 
@@ -40,7 +41,7 @@ Source for [emberwall.net](https://emberwall.net), working notes by Will Brooke.
    A browser opens, and it reloads every time a file is saved.
 3. Edit the `.qmd` files in any text editor.
 
-Every push to `main` rebuilds and publishes the site.
+Pushes to `main` publish the committed `_site` build. The publish workflow checks it against `_site-manifest.json` first, so render locally and commit `_site` with the source.
 
 ## Notes and versions
 

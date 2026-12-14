@@ -8,7 +8,7 @@ project:
 website:
   title: "Emberwall"
   description: "Working notes by Will Brooke on assurance, delegation and the instruments regulators already have."
-  site-url: "https://emberwall.net"
+  site-url: "https://relativelygoodregulation.org"
   page-navigation: false
   open-graph: true
   twitter-card: true
