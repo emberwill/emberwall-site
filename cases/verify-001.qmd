@@ -35,7 +35,7 @@ Packet SHA-256 (zip): `2321c15f1454c816563465a0f64cb32bb1dc379897a1867b6c40cf724
    the path only, no cookies. A click is not proof of a completed download. */
 (function () {
   try {
-    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
+    if (!/(^|\.)relativelygoodregulation\.org$/.test(location.hostname)) return;
     document.querySelectorAll('a[href$="VERIFY-001-packet.zip"]').forEach(function (a) {
       a.addEventListener("click", function () {
         var body = JSON.stringify({ p: "/download/VERIFY-001-packet.zip", r: document.referrer || "" });

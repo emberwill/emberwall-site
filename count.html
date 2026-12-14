@@ -1,13 +1,13 @@
 <script>
-/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
-   No cookies. Sent to the Off Script server, which keeps counts only. */
+/* Counts page views with GoatCounter: no cookies, and unique visitors are estimated
+   without storing anything on the reader's device.
+   Before switch day, replace GOATCOUNTER_CODE with the site code from the GoatCounter account. */
 (function () {
-  try {
-    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
-    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
-    var url = "https://off-script-production.up.railway.app/api/hit";
-    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
-    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
-  } catch (e) {}
+  if (!/(^|\.)relativelygoodregulation\.org$/.test(location.hostname)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://GOATCOUNTER_CODE.goatcounter.com/count");
+  document.head.appendChild(s);
 })();
 </script>
