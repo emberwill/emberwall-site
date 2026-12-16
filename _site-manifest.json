@@ -44,10 +44,10 @@
     "off-script.html": "6b91a3bcfff91876131bc52ff8825efea5c333534c967642332fb8f6be9f2797",
     "off-script/index.html": "981c2eec39b9a0a6f586cd953dea96c1c779b4b6b91ba539ecc8020a9e1db439",
     "reading.html": "dae90170e8b164b20dbe1575faa5f1a593fc8d2f36909a7d35608784df743fa7",
-    "records.html": "99c36238cde0b919a3649eb74084638f8e329f18ad9f925271445627e6bf5c3e",
+    "records.html": "6286a672b78861e1e3ee456748fb557da1eac62f46f2a56bda5e077534cc7ce1",
     "rgr.html": "df77709ca7b36c06f5dbf48cef1762405224d27c9a57ce5c9b2a42a85523e90a",
     "robots.txt": "fed7a3c5ef7df28b1e896f494d86116e0c9334954167e5ca214579effcc768e7",
-    "search.json": "9308e851b84eee1fa145d442712bd212566b35cc1e4d0a27b9b8bc784af2d035",
+    "search.json": "31e04b6c138375f5c5d295979dd35cedf486be383db825b78e227c49a7662c1d",
     "site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css": "089a05246e90bbceefb76ce88f010e888598bbd81ca906b71455bfe6d3c22ebe",
     "site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css": "d09a0a420e84e43df58c917c524eb57a151e955ef823bcf7f4fb2428786138f0",
     "site_libs/bootstrap/bootstrap-icons.css": "152fd5debd2be7258c7cd5e1bedb0555205864cb7fbb86f6f03a3ae647ce52d0",
@@ -70,7 +70,9 @@
     "site_libs/quarto-search/autocomplete.umd.js": "f48d81545d5edda68f4a8fc0e8aa8f542e7698703993669ba84fc1cb47ae4cfc",
     "site_libs/quarto-search/fuse.min.js": "c57339c3fa16b1d69d9a6b46749a8139ef8d4fc9bbfe48144ff897aa7d4222ec",
     "site_libs/quarto-search/quarto-search.js": "b685d6ad9b22c04e3f55bcf54e56db7fed463bc881bc92007406e9879a0ec6be",
-    "sitemap.xml": "c94acc8a54d7803b8fb78ec7b309216c4677652102f8c8eb39fdeee92fe1851c"
+    "sitemap.xml": "871b73aaba73b6a2294278c9ca24bb64b7368a9dea8dde5cc2801543dbd48fad",
+    "try/what-would-have-stopped-the-work/index.html": "e4c24653d0f7297989a0f1773e0dcda529d2a19fbb6e0bf9709a2dc8902321f9",
+    "try/what-would-have-stopped-the-work/rgr-0.1-exercise-v0.2.zip": "118aae9529efaa4b58ca60cc52fb8c21c43c4512b3c5a3eca687bf25ee983e9b"
   },
   "schema": "emberwall/exact-committed-build/1",
   "source_files": {
@@ -304,10 +306,12 @@
     "off-script/index.html": "981c2eec39b9a0a6f586cd953dea96c1c779b4b6b91ba539ecc8020a9e1db439",
     "pdf-links.lua": "bfe68d8f0ffece8031dc83e62c163ea3d492b9179d2d61b440cd87962010793c",
     "reading.qmd": "faafbdea6a8364f9d88bac9e4de803af92c1ba5f585f5c68ac08fea5201f7392",
-    "records.qmd": "e844096edddcd11616ffaf9a4aab59ef3cee2b5f059a6a78a0bbb1a9fd953fd1",
+    "records.qmd": "361bd2ee3fb27287e678fa4eec8f910096d0169240d20b430678a0678ac161e0",
     "rgr.qmd": "edc5ab209a94b5bd90c8a6efead32feb3be674f05f120cf41777512fc46120d7",
     "theme-dark.scss": "b5ca7a63973e739a8b37dc7c63cdde5c89e2977960762c19306573c5ec22864f",
     "theme-light.scss": "d159cc1bf3a5c6d7ec0f3e5e7f00f2f36afdb0e214a360fc59dcf8e545ebd5f9",
-    "theme.scss": "57de8c94001396aec0a5e5cdced9c8d4a9dcfdbcd3181c6adc779353802926b6"
+    "theme.scss": "57de8c94001396aec0a5e5cdced9c8d4a9dcfdbcd3181c6adc779353802926b6",
+    "try/what-would-have-stopped-the-work/index.qmd": "240ed213262ce9465c13e3f8e155dc67ee270f1972f6d1cbfd01a64ff5516ce4",
+    "try/what-would-have-stopped-the-work/rgr-0.1-exercise-v0.2.zip": "118aae9529efaa4b58ca60cc52fb8c21c43c4512b3c5a3eca687bf25ee983e9b"
   }
 }

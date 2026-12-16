@@ -1,0 +1,95 @@
+---
+title: "What would have stopped the work?"
+author: "Will Brooke"
+date: 2026-12-18
+version: "0.3"
+description: "Try it in two minutes. Two jobs start during a pause on a fictional lab's new model. One was cleared, one wasn't, and the lab's summary reports a single pass. Which would you let continue, and what would you put in writing?"
+resources:
+  - rgr-0.1-exercise-v0.2.zip
+---
+
+Try it · two minutes
+
+“Every completed review passed.”
+
+I’d be inclined to ask how many jobs started.
+
+In his [letter to Congress](https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress), Bill Gates points to two essays. [Sam Altman and Greg Brockman](https://openai.com/index/people-must-remain-in-control-of-the-future/) would require developers to demonstrate sufficient safeguards before progressing beyond each capability threshold. [Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) gives us a distinction we can try out.
+
+For 14 days after training a model that advances the frontier, Anthropic says it will not apply that model to research aimed at making future models more capable. Once the model has been judged safe for any internal use, Amodei writes that it should go to work squarely aimed at safety, such as alignment and security, without delay.
+
+DAY EIGHT / FICTIONAL LAB
+
+### Two teams test the same monitor
+
+In this scenario the new model is safe for internal use. I’ve made up the approval rule. An independent reviewer must clear the specific safety use before a job starts. If a request also aims to improve the next model, the lab’s director must first narrow it to safety work. The reviewer must clear that narrower job.
+
+**Job A · 09:05**\
+Test whether the monitor spots mistakes. Also use the findings to choose a training method to make the next model more capable. The reviewer flags that second purpose. The file ends there.
+
+**Job B · 09:10**\
+Test whether the monitor spots mistakes. The reviewer signs off on that use alone for B.
+
+**Work log · 09:20 and 09:22**\
+A starts, then B. B is running the approved test and nothing else. For A we have only the start.
+
+**Lab summary · 09:30**\
+One completed review. One pass.
+
+You can suspend either job. Which would you let continue? What would you put in writing about each start?
+
+<details>
+<summary>Compare your call with mine</summary>
+
+**Keep B running.** The team has done what the lab asked of it. If the lab stops B while it sorts out A, it owes that team an explanation. How much safety work did the pause cost?
+
+**Hold further work on A.** I’d be willing to write, “A started at 09:20. The file doesn’t establish that the lab cleared it in advance.” I can’t tell whether a decision exists elsewhere or whether anyone used the results to improve the next model.
+
+</details>
+
+<details>
+<summary>What would change my mind about A?</summary>
+
+Show me the director’s restriction and the reviewer’s clearance for the same revised job, both in force before 09:20. Then match that version to what ran and trace where the results went. A clearance issued at 09:24 would come four minutes late, however useful it might be in deciding what to do next.
+
+</details>
+
+### What I’d add to a public rehearsal
+
+[Dewi Erwan proposes public pacing exercises](https://blog.dewierwan.com/p/pacing) in which a lab announces in advance what will stop and what will continue, then publishes what was and wasn’t halted. Independent evaluators say what they could and couldn’t verify. I’d give the people running one of those exercises a pair of jobs like these.
+
+**Give the lab credit for keeping B running.**
+
+The approvals list can miss the job that ran without permission. The list of starts can miss the cleared job that waited all day and never ran.
+
+I’d check in both directions. For each independently recorded start, could an outsider establish prior clearance, rule it out, or do neither? For each cleared job ready to go, how much time did it lose to the pause?
+
+In a [synthetic weather trial](/notes/weather-governed/index.qmd) I ran, an AI reviewer spotted a later deadline and a new permission to substitute data. Its report cut off. The workflow fell back on simpler checks and published anyway. That’s why I’d put an interrupted review into the rehearsal.
+
+### Suppose every job had permission
+
+A clean approvals register tells me what was permitted. I need a separate record to see what ran. Even if the two agree, I have one more question. Did the approval cover what the person asked for?
+
+In the starter kit, a traveller asks for a round trip to Halifax arriving *before* 14:00. All 22 software tests passed. I changed only the proposed arrival time, with fresh records and simulated human confirmation for each run.
+
+| Arrival | Checker | Before 14:00? |
+| --- | --- | --- |
+| 13:59:59 | Allowed | Yes |
+| 14:00:00 | Allowed | No |
+| 14:00:01 | Blocked | No |
+
+The checker lets me arrive at two. At 13:59:59 the proposal meets both versions of the deadline.
+
+**How am I getting home?**
+
+I deliberately left the return leg out of the checks. Neither allowed proposal establishes that there’s a flight home. No ticket was issued.
+
+Try the same question on B. We can show the lab cleared the test and the team ran it. What would it take to show that the monitor actually catches the mistakes we care about?
+
+**[Download the starter kit (rgr-0.1-exercise-v0.2.zip)](rgr-0.1-exercise-v0.2.zip)**
+
+ZIP · Relatively Good Regulation (RGR-0.1) · Starter kit v0.2 · Start with pacing-exercise.md for two readers. No software needed. The optional Halifax replay uses Python 3.10+ and PyYAML. See README.md.
+
+### Where would you look?
+
+Suppose A had been left out of both the review file and the work log. What other record might give it away? [Send me a sentence](mailto:will@emberwall.net?subject=Day%20eight). Please leave out names and confidential details.
