@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 920" width="960" height="920" role="img" aria-labelledby="bh-title bh-desc" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="bh-title">Gathering instructions, checking them, and turning them on</title>
+  <desc id="bh-desc">Keep original answers and every change. If it is someone else's call, hold for the right people. If key facts are missing, do early research and hold the rest with a date. When ready for a specific step, check draft permissions; return dropped details or mismatches to gathering. After a pass, the right person approves, and only that specific step is turned on.</desc>
+  <defs>
+    <marker id="bh-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6470"/></marker>
+    <style>
+      .bh-box{fill:#f4f5f7;stroke:#5b6470;stroke-width:1.4}
+      .bh-hold{fill:#fdf0d5;stroke:#a8741a;stroke-width:1.6}
+      .bh-ok{fill:#e3f1e6;stroke:#3d7a4c;stroke-width:1.6}
+      .bh-line{stroke:#5b6470;stroke-width:1.6;fill:none;marker-end:url(#bh-arrow)}
+      text{fill:#1f2328;font-size:18px;text-anchor:middle}
+      .bh-heading{font-weight:700}
+      .bh-small{font-size:15px;fill:#4a525c}
+      .bh-tag{font-size:15px;fill:#4a525c;font-weight:600}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="918" rx="10" fill="#fff" stroke="#d0d4da"/>
+  <rect class="bh-box" x="285" y="26" width="390" height="98" rx="8"/>
+  <text x="480" y="61" class="bh-heading">1. Gather instructions</text>
+  <text x="480" y="90" class="bh-small">(keep original answers, log every change)</text>
+  <path class="bh-line" d="M480,124 V159"/>
+  <polygon class="bh-box" points="480,162 630,265 480,368 330,265"/>
+  <text x="480" y="252" class="bh-heading">Is it their call?</text>
+  <text x="480" y="281">Are key facts available?</text>
+  <path class="bh-line" d="M330,265 H164 V363"/>
+  <text x="173" y="242" class="bh-tag">Someone else's call</text>
+  <rect class="bh-hold" x="28" y="366" width="272" height="108" rx="8"/>
+  <text x="164" y="404" class="bh-heading">Hold for the right people</text>
+  <text x="164" y="435" class="bh-small">(V.B.’s bridge group)</text>
+  <path class="bh-line" d="M630,265 H796 V363"/>
+  <text x="793" y="242" class="bh-tag">Key facts missing</text>
+  <rect class="bh-hold" x="660" y="366" width="272" height="108" rx="8"/>
+  <text x="796" y="397" class="bh-heading">Early research now;</text>
+  <text x="796" y="425" class="bh-heading">hold the rest with a date</text>
+  <text x="796" y="453" class="bh-small">(S.S.’s June trip)</text>
+  <path d="M480,368 V405" stroke="#5b6470" stroke-width="1.6" fill="none"/>
+  <path class="bh-line" d="M480,446 V498"/>
+  <text x="480" y="432" class="bh-tag">Ready for a specific step</text>
+  <rect class="bh-box" x="285" y="501" width="390" height="113" rx="8"/>
+  <text x="480" y="534" class="bh-heading">2. Check draft permissions</text>
+  <text x="480" y="563" class="bh-small">(software check + independent review</text>
+  <text x="480" y="588" class="bh-small">against original answers)</text>
+  <path class="bh-line" d="M285,558 H20 V75 H282"/>
+  <rect x="30" y="513" width="240" height="27" fill="#fff"/>
+  <text x="150" y="532" class="bh-tag">Dropped detail or mismatch</text>
+  <path class="bh-line" d="M480,614 V681"/>
+  <text x="525" y="652" class="bh-tag">Passes</text>
+  <rect class="bh-box" x="285" y="684" width="390" height="88" rx="8"/>
+  <text x="480" y="718" class="bh-heading">3. Right person approves</text>
+  <text x="480" y="747" class="bh-small">(weight matched to the stakes)</text>
+  <path class="bh-line" d="M480,772 V805"/>
+  <rect class="bh-ok" x="285" y="808" width="390" height="92" rx="8"/>
+  <text x="480" y="831" class="bh-heading">Turn it on</text>
+  <text x="480" y="854" class="bh-heading">for this specific step only</text>
+  <text x="480" y="874" class="bh-small">(S.S.’s shortlist, not a booking)</text>
+</svg>

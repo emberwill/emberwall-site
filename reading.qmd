@@ -17,8 +17,8 @@ I’m testing whether these ideas can work together so that an outsider can foll
 
 | Stage | Question | Case or status |
 | --- | --- | --- |
-| Before the grant | What did the person want, and who was entitled to authorize the job? | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd), from the [grant-writing tests](/cases/index.qmd#grant-002). |
-| Forming the grant | Does the written grant capture the task, its limits, and what the agent may decide? | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd), from the [grant-writing tests](/cases/index.qmd#grant-002), the [replays](/cases/index.qmd#grant-003) and the [typed check](/cases/index.qmd#typed-check-001). |
+| Before the grant | What did the person want, and who was entitled to authorize the job? | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd), from the [grant-writing tests](/cases/index.qmd#grant-002); three real requests walked through in [*Before You Hand It Over*](/notes/before-you-hand-it-over/index.qmd). |
+| Forming the grant | Does the written grant capture the task, its limits, and what the agent may decide? | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd), from the [grant-writing tests](/cases/index.qmd#grant-002), the [replays](/cases/index.qmd#grant-003) and the [typed check](/cases/index.qmd#typed-check-001); what a read-back can and can't establish, in [*Before You Hand It Over*](/notes/before-you-hand-it-over/index.qmd). |
 | Issuing authority | What could the agent actually cause, directly or indirectly? | [Read-only code review](/cases/index.qmd#read-only-code-review-dce-0002). |
 | Judgment | Was the agent’s choice authorized, and was it defensible given the facts and priorities in the grant? | [Flight booking](/cases/index.qmd#flight-booking-flight-dce-001) and the repair café in [*Two Ways to Book the Wrong Room*](/notes/which-saturday/index.qmd); the AI reviewer's meaning check in [*Weather, governed*](/notes/weather-governed/index.qmd). |
 | Execution | What happened, and which controls allowed or blocked it? | [Flight booking](/cases/index.qmd#flight-booking-flight-dce-001) and [weather report](/cases/index.qmd#weather-report-weather-001), written up in [*Weather, governed*](/notes/weather-governed/index.qmd). |
@@ -42,6 +42,10 @@ I’m testing whether these ideas can work together so that an outsider can foll
 - [**Gotel and Finkelstein.**]{#gotel-finkelstein} Most problems blamed on poor requirements traceability come from being unable to trace a requirement back to where it came from, before it entered the specification. I use this for what happens between a request and the grant written from it. [An Analysis of the Requirements Traceability Problem](https://doi.org/10.1109/ICRE.1994.292398)
 
 I use Miller to think about what an agent can cause and Davis to think about how it should choose within those limits.
+
+- [**John W. Payne; James R. Bettman; David A. Schkade**]{#byhio-payne1999preferences} (1999). [Measuring Constructed Preferences: Towards a Building Code](https://doi.org/10.1023/a:1007843931054). Journal of Risk and Uncertainty. Payne, Bettman, and Schkade describe figuring out what people want as architecture rather than archaeology, because preferences are often still forming during the conversation. Before You Hand It Over draws on that view in keeping five kinds of statement separate, so an assistant cannot quietly turn an assumption or suggestion into a rule without evidence. DOI: [10.1023/a:1007843931054](https://doi.org/10.1023/a:1007843931054).
+
+- [**Paul Rogers; Marcia Blenko**]{#byhio-rogers2006decides} (2006). [Who Has the D? How Clear Decision Roles Enhance Organizational Performance](https://hbr.org/2006/01/who-has-the-d-how-clear-decision-roles-enhance-organizational-performance). Harvard Business Review. Rogers and Blenko show how unclear decision roles stall work. Before You Hand It Over cites that observation because one person rarely has the final say on spending, sharing, retention, and commitments to other people. For every important open question, the notes should record who decides and how to reach them. Silence is never consent.
 
 ## Where this shows up in the contract
 

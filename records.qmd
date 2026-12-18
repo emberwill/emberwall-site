@@ -25,6 +25,7 @@ Some things here are fixed: a note version deposited on Zenodo, a frozen protoco
 | [*What the Grant Left Out*](/notes/what-the-grant-left-out/index.qmd) | 0.1 | 27 November 2026 | [10.5281/zenodo.24564025](https://doi.org/10.5281/zenodo.24564025) |
 | [*Assuring the Reading*](/notes/assuring-the-reading/index.qmd) | 0.1 | 4 December 2026 | [10.5281/zenodo.24753350](https://doi.org/10.5281/zenodo.24753350) |
 | [*Weather, governed: testing automated guardrails on a single, tightly scoped AI job*](/notes/weather-governed/index.qmd) | 0.1 | 11 December 2026 | [10.5281/zenodo.25095554](https://doi.org/10.5281/zenodo.25095554) |
+| [*Before You Hand It Over: what a read-back can and can't establish*](/notes/before-you-hand-it-over/index.qmd) | 0.1 | 18 December 2026 | [10.5281/zenodo.25384366](https://doi.org/10.5281/zenodo.25384366) |
 
 ### Protocols, specifications and templates
 

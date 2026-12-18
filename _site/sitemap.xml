@@ -2,86 +2,90 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://emberwall.net/rgr.html</loc>
-    <lastmod>2026-12-12T11:29:04.110Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.140Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/reading.html</loc>
-    <lastmod>2026-12-12T11:29:04.110Z</lastmod>
+    <lastmod>2026-12-18T13:28:37.895Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/notes/which-saturday/index.html</loc>
-    <lastmod>2026-12-12T11:29:04.109Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.139Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/notes/weather-governed/index.html</loc>
-    <lastmod>2026-12-12T11:29:04.108Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.135Z</lastmod>
   </url>
   <url>
-    <loc>https://emberwall.net/notes/assuring-the-reading/index.html</loc>
-    <lastmod>2026-12-12T11:29:04.107Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/help.html</loc>
-    <lastmod>2026-12-12T11:29:04.107Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/contract.html</loc>
-    <lastmod>2026-12-12T11:29:04.107Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/verify-001.html</loc>
-    <lastmod>2026-12-12T11:29:04.103Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/index.html</loc>
-    <lastmod>2026-12-12T19:44:22.417Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/calendar-review.html</loc>
-    <lastmod>2026-12-12T11:29:04.102Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/about.html</loc>
-    <lastmod>2026-12-12T11:29:04.101Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/cafe-gate.html</loc>
-    <lastmod>2026-12-12T11:29:04.101Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/flight-v03.html</loc>
-    <lastmod>2026-12-12T11:29:04.103Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/study-1-protocol.html</loc>
-    <lastmod>2026-12-12T11:29:04.103Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/cases/weather-governed.html</loc>
-    <lastmod>2026-12-12T11:29:04.103Z</lastmod>
-  </url>
-  <url>
-    <loc>https://emberwall.net/glossary.html</loc>
-    <lastmod>2026-12-12T11:29:04.107Z</lastmod>
+    <loc>https://emberwall.net/notes/before-you-hand-it-over/index.html</loc>
+    <lastmod>2026-12-18T13:28:41.899Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/index.html</loc>
-    <lastmod>2026-12-12T11:29:04.107Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/glossary.html</loc>
+    <lastmod>2026-12-18T13:17:21.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/weather-governed.html</loc>
+    <lastmod>2026-12-18T13:17:21.128Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/study-1-protocol.html</loc>
+    <lastmod>2026-12-18T13:17:21.128Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/flight-v03.html</loc>
+    <lastmod>2026-12-18T13:17:21.127Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/cafe-gate.html</loc>
+    <lastmod>2026-12-18T13:17:21.124Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/about.html</loc>
+    <lastmod>2026-12-18T13:17:21.121Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/calendar-review.html</loc>
+    <lastmod>2026-12-18T13:17:21.126Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/index.html</loc>
+    <lastmod>2026-12-18T13:17:21.128Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/cases/verify-001.html</loc>
+    <lastmod>2026-12-18T13:17:21.128Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/contract.html</loc>
+    <lastmod>2026-12-18T13:17:21.132Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/help.html</loc>
+    <lastmod>2026-12-18T13:17:21.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://emberwall.net/notes/assuring-the-reading/index.html</loc>
+    <lastmod>2026-12-18T13:17:21.134Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/notes/delegation-assurance/index.html</loc>
-    <lastmod>2026-12-12T11:29:04.108Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.134Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/notes/what-the-grant-left-out/index.html</loc>
-    <lastmod>2026-12-12T11:29:04.109Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.138Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/off-script.html</loc>
-    <lastmod>2026-12-12T11:29:04.109Z</lastmod>
+    <lastmod>2026-12-18T13:17:21.139Z</lastmod>
   </url>
   <url>
     <loc>https://emberwall.net/records.html</loc>
-    <lastmod>2026-12-12T11:29:04.110Z</lastmod>
+    <lastmod>2026-12-18T13:28:37.929Z</lastmod>
   </url>
 </urlset>
