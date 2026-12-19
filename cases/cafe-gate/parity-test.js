@@ -12,6 +12,7 @@
    pass --require-python to make that a failure. */
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm"), cp = require("child_process");
+const assert = require("node:assert/strict");
 const gate = require("./gate.js");
 const record = require("./two-checks-record.js");
 
@@ -59,12 +60,33 @@ json.dump({"python": sys.version.split()[0],
            "fixtures": fixtures, "fixture_results": [run(c) for c in fixtures],
            "extra_results": [run(c) for c in extra]}, sys.stdout)
 `;
+// The parity sweep deliberately runs both proposals. Separately check the
+// one the reader sees, including equality at the first session start.
+const stops = record.stops();
+const start7 = Date.parse("2026-03-07T10:00:00-04:00");
+assert.equal(stops[0], Date.parse("2026-03-05T16:20:00-04:00"));
+assert.equal(stops.at(-1), Date.parse("2026-03-09T09:10:00-03:00"));
+assert.ok(stops.includes(start7 - 60000) && stops.includes(start7), "Missing 09:59 or 10:00");
 const sweep = record.sweepCases();
+const covered = new Set(sweep.map(c => Date.parse(c.notice.read_ts) + "/" + c.proposed));
+for (const ms of stops) {
+  const edit = record.proposedAt(ms);
+  const expected = ms < start7 ? "RC-0307" : "RC-0321";
+  assert.equal(edit, expected, "Wrong slider proposal at " + new Date(ms).toISOString());
+  for (const id of ["RC-0307", "RC-0321"]) {
+    assert.ok(covered.has(ms + "/" + id), "Missing parity case for " + ms + "/" + id);
+  }
+}
+console.log("Slider proposals verified at " + stops.length + " read times");
 const py = cp.spawnSync("python3", ["-I", "-B", "-c", PY, ZIP], { input: JSON.stringify(sweep), encoding: "utf8", maxBuffer: 64 << 20 });
 if (py.error || py.status !== 0) {
   const why = py.error ? py.error.message : (py.stderr || "").trim().split("\n").pop();
-  console.log("2. and 3. skipped: python3 could not run the gate (" + why + ")");
-  if (requirePython) failures++;
+  if (!requirePython && py.error && py.error.code === "ENOENT") {
+    console.log("Partial run only. Python 3 unavailable. Checks 2 and 3 skipped.");
+    process.exit(failures ? 1 : 0);
+  }
+  console.error("Python gate failed (" + why + ")");
+  failures++;
 } else {
   const out = JSON.parse(py.stdout);
   Object.keys(PUBLISHED).forEach(function (f) {

@@ -17,7 +17,9 @@ resources:
 
 ## Same record, two checks
 
-On the left is the reason Noor's calendar assistant gave for moving the café session on the 21st, and what the tool that checked it said, as recorded on Monday. On the right is S.S.'s date check, running in your browser on the same record. Drag the read time back from Monday toward Thursday and watch the second count, and the check, change as the slider crosses Saturday the 7th.
+On Monday, Noor's assistant proposed moving the session on the 21st. Its warrant passed the form check. What would S.S.'s date check have done with that same edit?
+
+Drag the slider back past 10:00 on Saturday the 7th. The Monday warrant stays put. The demo now tries moving the 7th, the next session at that earlier read time. “Nothing to stop” applies only to that edit. The date check never authorizes a move.
 
 ::: {.content-visible when-format="html"}
 ```{=html}

@@ -86,7 +86,7 @@
     verdict.className = "c2c-verdict " + (stop ? "c2c-stop" : "c2c-pass");
     code.textContent = r.code + " · " + r.reason;
     leftNote.textContent = atMonday ? "The slider is at the same moment as the record." : "The record stays at Monday 09:10. Drag to the end to compare at the same moment.";
-    live.textContent = "Read " + when + ". From the notice: " + cSend.v.textContent + ". From the read time: " + cRead.v.textContent + ". " + verdict.textContent + ".";
+    live.textContent = "Read " + when + ". Edit checked: " + LONG[prop] + ". From the notice: " + cSend.v.textContent + ". From the read time: " + cRead.v.textContent + ". " + verdict.textContent + ".";
   }
   slider.addEventListener("input", update);
   update();
