@@ -1,0 +1,249 @@
+[
+  {
+    "id": "vasconcelos2023",
+    "type": "article",
+    "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+    "author": [
+      {
+        "given": "Helena",
+        "family": "Vasconcelos"
+      },
+      {
+        "given": "Matthew",
+        "family": "Jörke"
+      },
+      {
+        "given": "Madeleine",
+        "family": "Grunde-McLaughlin"
+      },
+      {
+        "given": "Tobias",
+        "family": "Gerstenberg"
+      },
+      {
+        "given": "Michael",
+        "family": "Bernstein"
+      },
+      {
+        "given": "Ranjay",
+        "family": "Krishna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          26
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2212.06823",
+    "publisher": "arXiv",
+    "genre": "preprint",
+    "number": "arXiv:2212.06823",
+    "version": "2"
+  },
+  {
+    "id": "bucinca2021",
+    "type": "article-journal",
+    "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+    "author": [
+      {
+        "given": "Zana",
+        "family": "Buçinca"
+      },
+      {
+        "given": "Maja Barbara",
+        "family": "Malaya"
+      },
+      {
+        "given": "Krzysztof Z.",
+        "family": "Gajos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          13
+        ]
+      ]
+    },
+    "DOI": "10.1145/3449287",
+    "URL": "https://doi.org/10.1145/3449287",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "volume": "5",
+    "issue": "CSCW1",
+    "page": "1-21"
+  },
+  {
+    "id": "parasuraman1997",
+    "type": "article-journal",
+    "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+    "author": [
+      {
+        "given": "Raja",
+        "family": "Parasuraman"
+      },
+      {
+        "given": "Victor",
+        "family": "Riley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1518/001872097778543886",
+    "URL": "https://doi.org/10.1518/001872097778543886",
+    "publisher": "SAGE Publications",
+    "container-title": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "volume": "39",
+    "issue": "2",
+    "page": "230-253"
+  },
+  {
+    "id": "lee2004",
+    "type": "article-journal",
+    "title": "Trust in Automation: Designing for Appropriate Reliance",
+    "author": [
+      {
+        "given": "John D.",
+        "family": "Lee"
+      },
+      {
+        "given": "Katrina A.",
+        "family": "See"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "DOI": "10.1518/hfes.46.1.50.30392",
+    "URL": "https://doi.org/10.1518/hfes.46.1.50.30392",
+    "publisher": "SAGE Publications",
+    "container-title": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "volume": "46",
+    "issue": "1",
+    "page": "50-80"
+  },
+  {
+    "id": "schemmer2023",
+    "type": "paper-conference",
+    "title": "Appropriate Reliance on AI Advice: Conceptualization and the Effect of Explanations",
+    "author": [
+      {
+        "given": "Max",
+        "family": "Schemmer"
+      },
+      {
+        "given": "Niklas",
+        "family": "Kuehl"
+      },
+      {
+        "given": "Carina",
+        "family": "Benz"
+      },
+      {
+        "given": "Andrea",
+        "family": "Bartos"
+      },
+      {
+        "given": "Gerhard",
+        "family": "Satzger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          27
+        ]
+      ]
+    },
+    "DOI": "10.1145/3581641.3584066",
+    "URL": "https://doi.org/10.1145/3581641.3584066",
+    "publisher": "ACM",
+    "container-title": "Proceedings of the 28th International Conference on Intelligent User Interfaces",
+    "page": "410-422"
+  },
+  {
+    "id": "nist2023",
+    "type": "report",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "author": [
+      {
+        "given": "Elham",
+        "family": "Tabassi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          26
+        ]
+      ]
+    },
+    "DOI": "10.6028/nist.ai.100-1",
+    "URL": "https://doi.org/10.6028/nist.ai.100-1",
+    "publisher": "National Institute of Standards and Technology (U.S.)",
+    "number": "NIST AI 100-1"
+  },
+  {
+    "id": "pcaob-as2105",
+    "type": "standard",
+    "title": "AS 2105: Consideration of Materiality in Planning and Performing an Audit",
+    "author": [
+      {
+        "literal": "Public Company Accounting Oversight Board"
+      }
+    ],
+    "URL": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2105",
+    "publisher": "Public Company Accounting Oversight Board"
+  },
+  {
+    "id": "isae3000",
+    "type": "standard",
+    "title": "International Standard on Assurance Engagements 3000 (Revised): Assurance Engagements Other than Audits or Reviews of Historical Financial Information",
+    "author": [
+      {
+        "literal": "International Auditing and Assurance Standards Board"
+      }
+    ],
+    "URL": "https://www.iaasb.org/publications/international-standard-assurance-engagements-isae-3000-revised-assurance-engagements-other-audits-or",
+    "publisher": "International Auditing and Assurance Standards Board",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hse-alarp",
+    "type": "webpage",
+    "title": "Risk assessment: Steps needed to manage risk",
+    "author": [
+      {
+        "literal": "Health and Safety Executive"
+      }
+    ],
+    "URL": "https://www.hse.gov.uk/simple-health-safety/risk/steps-needed-to-manage-risk.htm",
+    "publisher": "Health and Safety Executive"
+  }
+]
