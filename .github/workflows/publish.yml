@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check the browser gate against the Python gate
-        run: node cases/cafe-gate/parity-test.js
+        run: node cases/cafe-gate/parity-test.js --require-python
       - name: Verify the exact committed build and source inventory
         run: python .github/scripts/verify-committed-site.py .
       - uses: actions/upload-pages-artifact@v3
