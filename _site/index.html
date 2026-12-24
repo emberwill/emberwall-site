@@ -364,25 +364,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="home-question">
 <p>What makes it reasonable to let work go ahead when other people will have to live with the consequences?</p>
 </div>
-<p>Before your AI agent does something that matters, have it fill this in. You say yes or no.</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>RGR: for jobs where being wrong would cost someone. Use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes. For a small guess, say "I assumed ___" and carry on.</span>
+<p>Paste this above your request, or into your AI agent’s instructions. The agent should show you its plan and wait for your yes. It can still act without waiting.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>RGR: use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes: say "I assumed ___" and carry on.</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>Before</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>Exactly:</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>I'm about to:</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>Not touching:</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>You didn't say, so I'm assuming:</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>I can't check:</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>If I'm wrong: (who it affects, how to undo it)</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>I'll know it worked by:</span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>I'll stop and ask if:</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>Yes to exactly this? STOP. Wait for the answer.</span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>After (only once you have the yes)</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>Done, not done, or different:</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>I ran that check and got (or couldn't check because):</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>Skip empty lines, except the two about checking.</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<p><span class="home-slab-note">Copy it into your agent’s instructions. It’s yours to change.</span></p>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>Who could lose out, even if this works:</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>Can it be undone:</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>I'll check the result against:</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>I'll stop and ask if:</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>Yes to exactly this? STOP. End this reply. Act only after the person says yes.</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>After (only once you have the yes)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>Done, not done, or different:</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>Check result, or why I couldn't check:</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>Keep the three lines about checking. Drop other blanks.</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><span class="home-slab-note">It’s yours to change.</span></p>
 <div class="home-links">
 <p><a href="./use/index.html" class="home-link"><span class="home-link-title">Use it</span> <span class="home-link-copy">Why bother, when to skip it, and what to add when more is at stake.</span></a></p>
 <p><a href="try/what-would-have-stopped-the-work/" class="home-link"><span class="home-link-title">Try it</span> <span class="home-link-copy">Two jobs, one log, two minutes. Which would you stop?</span></a></p>
@@ -395,14 +396,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </main> <!-- /main -->
 <script>
 /* Counts page views with GoatCounter: no cookies, and unique visitors are estimated
-   without storing anything on the reader's device.
-   Before switch day, replace GOATCOUNTER_CODE with the site code from the GoatCounter account. */
+   without storing anything on the reader's device. */
 (function () {
   if (!/(^|\.)relativelygoodregulation\.org$/.test(location.hostname)) return;
   var s = document.createElement("script");
   s.async = true;
   s.src = "https://gc.zgo.at/count.js";
-  s.setAttribute("data-goatcounter", "https://GOATCOUNTER_CODE.goatcounter.com/count");
+  s.setAttribute("data-goatcounter", "https://rgr.goatcounter.com/count");
   document.head.appendChild(s);
 })();
 </script>

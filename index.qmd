@@ -11,29 +11,30 @@ code-overflow: wrap
 What makes it reasonable to let work go ahead when other people will have to live with the consequences?
 :::
 
-Before your AI agent does something that matters, have it fill this in. You say yes or no.
+Paste this above your request, or into your AI agent's instructions. The agent should show you its plan and wait for your yes. It can still act without waiting.
 
 ```{.default}
-RGR: for jobs where being wrong would cost someone. Use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes. For a small guess, say "I assumed ___" and carry on.
+RGR: use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes: say "I assumed ___" and carry on.
 
 Before
-Exactly:
+I'm about to:
 Not touching:
 You didn't say, so I'm assuming:
 I can't check:
-If I'm wrong: (who it affects, how to undo it)
-I'll know it worked by:
+Who could lose out, even if this works:
+Can it be undone:
+I'll check the result against:
 I'll stop and ask if:
-Yes to exactly this? STOP. Wait for the answer.
+Yes to exactly this? STOP. End this reply. Act only after the person says yes.
 
 After (only once you have the yes)
 Done, not done, or different:
-I ran that check and got (or couldn't check because):
+Check result, or why I couldn't check:
 
-Skip empty lines, except the two about checking.
+Keep the three lines about checking. Drop other blanks.
 ```
 
-[Copy it into your agent's instructions. It's yours to change.]{.home-slab-note}
+[It's yours to change.]{.home-slab-note}
 
 ::: {.home-links}
 [[Use it]{.home-link-title} [Why bother, when to skip it, and what to add when more is at stake.]{.home-link-copy}](use/index.qmd){.home-link}

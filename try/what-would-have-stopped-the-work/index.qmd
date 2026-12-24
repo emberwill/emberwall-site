@@ -86,7 +86,7 @@ I deliberately left the return leg out of the checks. Neither allowed proposal e
 
 Try the same question on B. We can show the lab cleared the test and the team ran it. What would it take to show that the monitor actually catches the mistakes we care about?
 
-**[Download the starter kit (rgr-0.1-exercise-v0.2.zip)](rgr-0.1-exercise-v0.2.zip)**
+**[Download the exercise files (v0.2)](rgr-0.1-exercise-v0.2.zip)**
 
 ZIP · Relatively Good Regulation (RGR-0.1) · Starter kit v0.2 · Start with pacing-exercise.md for two readers. No software needed. The optional Halifax replay uses Python 3.10+ and PyYAML. See README.md. This is the version used in the exercise. The current kit is [on GitHub](https://github.com/emberwill/rgr-starter-kit).
 
