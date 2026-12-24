@@ -6,6 +6,8 @@ open-graph:
 toc: false
 ---
 
+Off Script has a new address. If you played before 28 December, your saved progress and OpenRouter sign-in were kept by your browser for the old address, so you'll start fresh here. Sorry for the reset.
+
 You meet strangers, one at a time, in ordinary places: a ferry crossing a harbour, a bus shelter, a laundromat. Someone asks you to watch their bags “for two minutes.” Someone needs a window shut for a sleeping child. Someone wants an answer you’re not sure you owe them. You type what you do and say in your own words, and the scene answers. There’s nothing to collect and no score.
 
 Some people will meet you as an equal, some won’t, and some can be invited to. It’s a low-stakes place to practice standing close to other people without stepping on their toes—or letting yours be stepped on—and finding a fair way forward when either happens.

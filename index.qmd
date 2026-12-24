@@ -20,7 +20,7 @@ What makes it reasonable to let work go ahead when other people will have to liv
 :::
 
 ::: {.home-links}
-[[Try it]{.home-link-title} [Two jobs, one log, two minutes. Which would you stop?]{.home-link-copy}](try/index.qmd){.home-link}
+[[Try it]{.home-link-title} [Two jobs, one log, two minutes. Which would you stop?]{.home-link-copy}](try/what-would-have-stopped-the-work/){.home-link}
 
 [[Use it]{.home-link-title} [A free starter kit for giving an AI a job with limits you can check. Take it and make it better.]{.home-link-copy}](https://github.com/emberwill/rgr-starter-kit){.home-link}
 
