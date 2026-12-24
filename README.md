@@ -6,10 +6,11 @@ Source for [relativelygoodregulation.org](https://relativelygoodregulation.org),
 
 | Path | Page |
 |---|---|
-| `index.qmd` | Home and latest note. Generates the notes feed at `/index.xml` |
+| `index.qmd` | Home: the short form agents fill in, and links to the rest |
+| `use/index.qmd` | Use it: why bother with the short form, when to skip it, and what to add |
 | `rgr.qmd` | Relatively Good Regulation: the core statement (working draft) |
 | `try/index.qmd` | Try it exercises |
-| `notes/index.qmd` | Working notes, newest first |
+| `notes/index.qmd` | Working notes, newest first. Generates the notes feed at `/notes/index.xml` |
 | `notes/delegation-assurance/index.qmd` | The working note "Assuring one delegation" (web page and PDF) |
 | `notes/which-saturday/index.qmd` | The working note "Two Ways to Book the Wrong Room" (web page and PDF) |
 | `cases/index.qmd` | Tests: the small experiments behind the note |
@@ -51,5 +52,5 @@ Pushes to `main` publish the committed `_site` build. The publish workflow check
 - The first posted version of a note has no version history. From the second version on, add a **Version history** table at the bottom with one row per published version.
 - A note keeps one web address. Each version deposited on Zenodo is the frozen copy of that version, and its DOI goes in the line under the title.
 - Each note is also built as a PDF from the same file. The `format:` block in the note's front matter controls it.
-- To add a note, make a new folder under `notes/` with an `index.qmd`. It appears in the Notes list and RSS feed automatically. The home page shows the latest note.
+- To add a note, make a new folder under `notes/` with an `index.qmd`. It appears in the Notes list and RSS feed automatically.
 - Link to other pages of the site from the project root, for example `/cases/index.qmd`, so the links also work in the PDF.

@@ -1,0 +1,35 @@
+---
+title: "Use it"
+toc: false
+---
+
+Paste [the short form](../index.qmd) into your agent's instructions. The agent fills it in. You say yes or no.
+
+## Why bother?
+
+If you use an AI agent for ordinary work, nobody can see that from the outside. If someone asks what it did, who said it could, and whether anyone checked, you'll want more than "trust me."
+
+Save the filled-in form and you have the start of an answer. It's your own record, so it isn't proof. But it gives someone else something to check.
+
+Rules for AI are being argued over now. People doing careful work should be able to show it.
+
+It can also change who decides. I gave an AI a made-up contact list and asked it to remove the duplicates. It removed four rows and didn't say which. With the form, it removed two exact copies, then stopped to ask about two people it wasn't sure of. The final list was the same both times. The second time, I'd made the call.
+
+That was one run of each, so it could be chance. Another AI asked for my yes and then carried on without waiting. I've changed the wording since, and the new version hasn't been tested yet. I can't tell you it prevents mistakes.
+
+## When should I skip it?
+
+When being wrong wouldn't cost anyone much. Checks have a price too: in [an earlier trial](../notes/when-the-safeguards-get-in-the-way/index.qmd), mine interrupted me in 31 of 36 runs.
+
+I don't know exactly where the line is. One AI told me that using even this short form felt like wearing a suit to take out the trash. If it feels like that, skip it.
+
+## What if more is at stake?
+
+Add more only as the job needs it.
+
+- **The job repeats, has a firm limit, or needs a record someone else can check.** There's a [free starter kit](https://github.com/emberwill/rgr-starter-kit). It's a lot bigger, and it needs Python. Take it and make it better.
+- **Other people would carry a serious risk.** You may need a person who had no part in the work to check it. No form replaces that.
+
+I don't know exactly where those lines are either. If you find one, [tell me](../help.qmd).
+
+The same questions go to the biggest AI companies. The more people a decision reaches, the more there is to answer for.

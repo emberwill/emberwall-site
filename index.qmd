@@ -1,35 +1,46 @@
 ---
 title: "Relatively Good Regulation"
 subtitle: "What we owe one another in a world with AI"
-listing:
-  id: latest-note
-  contents: "notes/*/index.qmd"
-  sort: "date desc"
-  # Limit the home listing while keeping the full notes feed at /index.xml.
-  max-items: 1
-  type: default
-  fields: [date, title, subtitle]
-  date-format: "D MMMM YYYY"
-  feed: true
 toc: false
 page-layout: article
+code-copy: true
+code-overflow: wrap
 ---
 
 ::: {.home-question}
 What makes it reasonable to let work go ahead when other people will have to live with the consequences?
 :::
 
+Before your AI agent does something that matters, have it fill this in. You say yes or no.
+
+```{.default}
+RGR: for jobs where being wrong would cost someone. Use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes. For a small guess, say "I assumed ___" and carry on.
+
+Before
+Exactly:
+Not touching:
+You didn't say, so I'm assuming:
+I can't check:
+If I'm wrong: (who it affects, how to undo it)
+I'll know it worked by:
+I'll stop and ask if:
+Yes to exactly this? STOP. Wait for the answer.
+
+After (only once you have the yes)
+Done, not done, or different:
+I ran that check and got (or couldn't check because):
+
+Skip empty lines, except the two about checking.
+```
+
+[Copy it into your agent's instructions. It's yours to change.]{.home-slab-note}
+
 ::: {.home-links}
+[[Use it]{.home-link-title} [Why bother, when to skip it, and what to add when more is at stake.]{.home-link-copy}](use/index.qmd){.home-link}
+
 [[Try it]{.home-link-title} [Two jobs, one log, two minutes. Which would you stop?]{.home-link-copy}](try/what-would-have-stopped-the-work/){.home-link}
 
-[[Use it]{.home-link-title} [A free starter kit for giving an AI a job with limits you can check. Take it and make it better.]{.home-link-copy}](https://github.com/emberwill/rgr-starter-kit){.home-link}
-
 [[Read it]{.home-link-title} [The idea in four paragraphs, then the working notes.]{.home-link-copy}](rgr.qmd){.home-link}
-:::
-
-## Latest note
-
-::: {#latest-note}
 :::
 
 [Tell me where it goes wrong.](help.qmd)
