@@ -139,6 +139,6 @@ I want someone to be able to hand over a job without having to read this page. T
 - **An independent verifier for the flight case.** I wrote the contract and made the final calls. I’d like a verifier to work through the evidence as a paper exercise and say which claims it supports and where the evidence runs out.
 - **A privacy or administrative-law reviewer for DISC-001.** I’d like someone with that background to read a fictional complaint record and assess what it establishes about who could direct the vendor after a complaint was upheld and whether a direction was delivered.
 
-If you can help with either case, or if I’ve misread a source or missed one, I’d like to hear from you at [will@emberwall.net](mailto:will@emberwall.net).
+If you can help with either case, or if I’ve misread a source or missed one, I’d like to hear from you at [will@relativelygoodregulation.org](mailto:will@relativelygoodregulation.org).
 
 I used AI tools for research and drafting assistance on this page.

@@ -1,0 +1,6 @@
+---
+title: "Try it"
+toc: false
+---
+
+- [What would have stopped the work?](what-would-have-stopped-the-work/index.qmd) Two jobs, one log, two minutes. Which would you stop?

@@ -92,4 +92,4 @@ ZIP · Relatively Good Regulation (RGR-0.1) · Starter kit v0.2 · Start with pa
 
 ### Where would you look?
 
-Suppose A had been left out of both the review file and the work log. What other record might give it away? [Send me a sentence](mailto:will@emberwall.net?subject=Day%20eight). Please leave out names and confidential details.
+Suppose A had been left out of both the review file and the work log. What other record might give it away? [Send me a sentence](mailto:will@relativelygoodregulation.org?subject=Day%20eight). Please leave out names and confidential details.

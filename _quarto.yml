@@ -6,18 +6,20 @@ project:
     - cases/VERIFY-001-packet.zip
 
 website:
-  title: "Emberwall"
-  description: "Working notes by Will Brooke on assurance, delegation and the instruments regulators already have."
+  title: "Relatively Good Regulation"
+  description: "What we owe one another in a world with AI"
   site-url: "https://relativelygoodregulation.org"
   page-navigation: false
   open-graph: true
   twitter-card: true
   navbar:
     left:
-      - text: "RGR"
+      - text: "Statement"
         href: rgr.qmd
+      - text: "Try it"
+        href: try/index.qmd
       - text: "Notes"
-        href: index.qmd
+        href: notes/index.qmd
       - text: "Tests"
         href: cases/index.qmd
       - text: "Reading"

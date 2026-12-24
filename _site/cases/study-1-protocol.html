@@ -9,7 +9,7 @@
 <meta name="dcterms.date" content="2026-11-28">
 <meta name="description" content="An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.">
 
-<title>Study 1 protocol and Study 2 specification – Emberwall</title>
+<title>Study 1 protocol and Study 2 specification – Relatively Good Regulation</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -43,9 +43,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4911863590404422b3a8bf6a5079dbcd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-f1149d4bb8c75b52e5af703d1cce9522.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-4911863590404422b3a8bf6a5079dbcd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,10 +76,10 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
 
-<meta property="og:title" content="Study 1 protocol and Study 2 specification – Emberwall">
+<meta property="og:title" content="Study 1 protocol and Study 2 specification – Relatively Good Regulation">
 <meta property="og:description" content="An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.">
-<meta property="og:site_name" content="Emberwall">
-<meta name="twitter:title" content="Study 1 protocol and Study 2 specification – Emberwall">
+<meta property="og:site_name" content="Relatively Good Regulation">
+<meta name="twitter:title" content="Study 1 protocol and Study 2 specification – Relatively Good Regulation">
 <meta name="twitter:description" content="An open protocol for a study of pre-commit review of calendar edits, and a specification for a deterministic temporal check. Version 1.0.">
 <meta name="twitter:card" content="summary">
 </head>
@@ -254,7 +254,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Emberwall</span>
+    <span class="navbar-title">Relatively Good Regulation</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -265,10 +265,14 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../rgr.html"> 
-<span class="menu-text">RGR</span></a>
+<span class="menu-text">Statement</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../try/index.html"> 
+<span class="menu-text">Try it</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notes/index.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
@@ -741,16 +745,16 @@ The development cases are public
 
 </main> <!-- /main -->
 <script>
-/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
-   No cookies. Sent to the Off Script server, which keeps counts only. */
+/* Counts page views with GoatCounter: no cookies, and unique visitors are estimated
+   without storing anything on the reader's device.
+   Before switch day, replace GOATCOUNTER_CODE with the site code from the GoatCounter account. */
 (function () {
-  try {
-    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
-    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
-    var url = "https://off-script-production.up.railway.app/api/hit";
-    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
-    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
-  } catch (e) {}
+  if (!/(^|\.)relativelygoodregulation\.org$/.test(location.hostname)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://GOATCOUNTER_CODE.goatcounter.com/count");
+  document.head.appendChild(s);
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
@@ -838,7 +842,7 @@ The development cases are public
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/emberwall\.net");
+        var filterRegex = new RegExp("https:\/\/relativelygoodregulation\.org");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

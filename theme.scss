@@ -25,8 +25,62 @@ h2 { font-size: 1.35rem; margin-top: 2.2rem; font-weight: 600; }
 table { font-size: 0.9rem; }
 .listing-description { opacity: 0.85; }
 .note-meta img { display: block; margin-top: 0.5rem; }
+
+.home-question {
+  font-size: 1.3rem;
+  max-width: 35em;
+}
+.home-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.4rem;
+}
+.home-links > p {
+  display: flex;
+  margin: 0;
+}
+.home-link {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.35rem;
+  text-decoration: none;
+}
+.home-link:hover, .home-link:focus-visible {
+  border-color: currentColor;
+  text-decoration: none;
+}
+.home-link-title {
+  display: block;
+  font-family: $font-family-sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+.home-link:hover .home-link-title, .home-link:focus-visible .home-link-title {
+  text-decoration: underline;
+}
+.home-link-copy {
+  color: var(--bs-body-color);
+  line-height: 1.45;
+  display: block;
+}
+#listing-latest-note .quarto-post {
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 0.6rem;
+  padding-bottom: 0;
+}
+#listing-latest-note .metadata { padding-bottom: 0; }
 /* Phones: wide tables scroll instead of widening the page; long inline codes wrap. */
 @media (max-width: 767.98px) {
+  .navbar-brand {
+    white-space: normal;
+    font-size: 1rem;
+    line-height: 1.15;
+  }
+  .home-links { grid-template-columns: 1fr; }
   main table { display: block; overflow-x: auto; }
   main :not(pre) > code { white-space: pre-wrap; overflow-wrap: anywhere; }
 }

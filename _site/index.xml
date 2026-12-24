@@ -5,16 +5,16 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Emberwall</title>
-<link>https://emberwall.net/</link>
-<atom:link href="https://emberwall.net/index.xml" rel="self" type="application/rss+xml"/>
-<description>Working notes by Will Brooke on assurance, delegation and the instruments regulators already have.</description>
+<title>Relatively Good Regulation</title>
+<link>https://relativelygoodregulation.org/</link>
+<atom:link href="https://relativelygoodregulation.org/index.xml" rel="self" type="application/rss+xml"/>
+<description>What we owe one another in a world with AI</description>
 <generator>quarto-1.7.32</generator>
 <lastBuildDate>Wed, 23 Dec 2026 04:00:00 GMT</lastBuildDate>
 <item>
   <title>When the Safeguards Get in the Way</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/when-the-safeguards-get-in-the-way/</link>
+  <link>https://relativelygoodregulation.org/notes/when-the-safeguards-get-in-the-way/</link>
   <description><![CDATA[ 
 
 <p class="note-pdf"><a href="when-the-safeguards-get-in-the-way.pdf">Download PDF</a></p>
@@ -338,13 +338,13 @@ Vasconcelos, Helena, Matthew Jörke, Madeleine Grunde-McLaughlin, Tobias Gersten
 <li id="fn2"><p>The earlier trial (<code>RGR-WX-001</code>, <a href="https://doi.org/10.5281/zenodo.25095554">archived note</a>) used ten development cases and two rounds of twelve cases each. The changed deadline was in <code>WF07</code> (<code>v4</code>). Round two (<code>v5</code>) combined the hold rule (<code>R4</code>) with independent translation, a solver comparison and holds for unfamiliar terms. Five of twelve translation calls were incomplete. I expected eight interruptions and recorded ten, including the four described above (<code>WG02</code>, <code>WG04</code>, <code>WG11</code>, <code>WG12</code>). Cash spend was $0. The counts in Appendix A come from the later trial.↩︎</p></li>
 </ol>
 </section></div> ]]></description>
-  <guid>https://emberwall.net/notes/when-the-safeguards-get-in-the-way/</guid>
+  <guid>https://relativelygoodregulation.org/notes/when-the-safeguards-get-in-the-way/</guid>
   <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Before You Hand It Over: what a read-back can and can’t establish</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/before-you-hand-it-over/</link>
+  <link>https://relativelygoodregulation.org/notes/before-you-hand-it-over/</link>
   <description><![CDATA[ 
 
 <p class="note-pdf"><a href="before-you-hand-it-over.pdf">Download PDF</a></p>
@@ -412,7 +412,7 @@ Vasconcelos, Helena, Matthew Jörke, Madeleine Grunde-McLaughlin, Tobias Gersten
 <div id="fig-bh-intake" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Flowchart: gather instructions while retaining original answers and changes; hold for the right people or missing facts; independently check draft permissions; return mismatches to gathering; then the right person approves only the specific next step.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-bh-intake-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://emberwall.net/notes/before-you-hand-it-over/before-you-hand-it-over-intake-flow-v3.svg" class="img-fluid figure-img" style="width:100.0%" alt="Flowchart: gather instructions while retaining original answers and changes; hold for the right people or missing facts; independently check draft permissions; return mismatches to gathering; then the right person approves only the specific next step.">
+<img src="https://relativelygoodregulation.org/notes/before-you-hand-it-over/before-you-hand-it-over-intake-flow-v3.svg" class="img-fluid figure-img" style="width:100.0%" alt="Flowchart: gather instructions while retaining original answers and changes; hold for the right people or missing facts; independently check draft permissions; return mismatches to gathering; then the right person approves only the specific next step.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bh-intake-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: From original answers to permission for one specific step, with two kinds of hold.
@@ -584,13 +584,13 @@ Rogers, Paul, and Marcia Blenko. 2006. <span>“Who Has the D? How Clear Decisio
 <li id="fn1"><p>My first pass judged her email against our notes from the questions. A dated correction beside that note explains why the comparison ran backwards: she wrote and sent her email before our questions began.↩︎</p></li>
 </ol>
 </section></div> ]]></description>
-  <guid>https://emberwall.net/notes/before-you-hand-it-over/</guid>
+  <guid>https://relativelygoodregulation.org/notes/before-you-hand-it-over/</guid>
   <pubDate>Fri, 18 Dec 2026 04:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Weather, governed: testing automated guardrails on a single, tightly scoped AI job</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/weather-governed/</link>
+  <link>https://relativelygoodregulation.org/notes/weather-governed/</link>
   <description><![CDATA[ 
 
 <p class="note-pdf"><a href="weather-governed.pdf">Download PDF</a></p>
@@ -615,7 +615,7 @@ Rogers, Paul, and Marcia Blenko. 2006. <span>“Who Has the D? How Clear Decisio
 <p><strong>Economic usefulness, mostly unestablished.</strong> Cash cost was $0, in large part thanks to Cohere’s generosity with API calls (#grateful). While I don’t mind some interruptions, the number of interruptions and their content were more than necessary. I say this because the interruptions were about checks that failed to complete or rested on a missing date, not because they raised real decisions. For a job this small, the hard-coded, deterministic checks alone did nearly all the useful work.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://emberwall.net/notes/weather-governed/weather-governed-fallback-fork.svg" class="img-fluid figure-img" alt="Two-track flowchart comparing round 1 (workflow v4, fail-open) and round 2 (workflow v5, fail-closed). In round 1, a widened job card (WF07) passes hard-coded checks, an AI prose review flags both changes but cuts off at MAX_TOKENS before a verdict, a fallback rule uses the hard-coded result alone, and 1 mistaken approval publishes. In round 2, a job card passes hard-coded checks plus strict vocabulary, an AI translation is compared by a solver with the job card, and if the check is incomplete, unresolved, or readings disagree (R4, R5), the job pauses to ask the user; otherwise it publishes. Result: 0 mistaken approvals, 10 interruptions where 8 were needed, 4 from plumbing."></p>
+<p><img src="https://relativelygoodregulation.org/notes/weather-governed/weather-governed-fallback-fork.svg" class="img-fluid figure-img" alt="Two-track flowchart comparing round 1 (workflow v4, fail-open) and round 2 (workflow v5, fail-closed). In round 1, a widened job card (WF07) passes hard-coded checks, an AI prose review flags both changes but cuts off at MAX_TOKENS before a verdict, a fallback rule uses the hard-coded result alone, and 1 mistaken approval publishes. In round 2, a job card passes hard-coded checks plus strict vocabulary, an AI translation is compared by a solver with the job card, and if the check is incomplete, unresolved, or readings disagree (R4, R5), the job pauses to ask the user; otherwise it publishes. Result: 0 mistaken approvals, 10 interruptions where 8 were needed, 4 from plumbing."></p>
 <figcaption>The fallback fork: round 1 failed open, round 2 failed closed.</figcaption>
 </figure>
 </div>
@@ -1098,13 +1098,13 @@ Pan, Liangming, Alon Albalak, Xinyi Wang, and William Yang Wang. 2023. <span>“
 Saltzer, Jerome H., and Michael D. Schroeder. 1975. <span>“The Protection of Information in Computer Systems.”</span> <em>Proceedings of the IEEE</em> 63 (9): 1278–308. <a href="https://doi.org/10.1109/PROC.1975.9939">https://doi.org/10.1109/PROC.1975.9939</a>.
 </div>
 </div></section></div> ]]></description>
-  <guid>https://emberwall.net/notes/weather-governed/</guid>
+  <guid>https://relativelygoodregulation.org/notes/weather-governed/</guid>
   <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Assuring the Reading</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/assuring-the-reading/</link>
+  <link>https://relativelygoodregulation.org/notes/assuring-the-reading/</link>
   <description><![CDATA[ 
 
 
@@ -1223,13 +1223,13 @@ Unresolved conflict: none</code></pre>
 </section>
 
  ]]></description>
-  <guid>https://emberwall.net/notes/assuring-the-reading/</guid>
+  <guid>https://relativelygoodregulation.org/notes/assuring-the-reading/</guid>
   <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
 </item>
 <item>
   <title>What the Grant Left Out</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/what-the-grant-left-out/</link>
+  <link>https://relativelygoodregulation.org/notes/what-the-grant-left-out/</link>
   <description><![CDATA[ 
 
 
@@ -1444,13 +1444,13 @@ Unresolved conflict: none</code></pre>
 </section>
 
  ]]></description>
-  <guid>https://emberwall.net/notes/what-the-grant-left-out/</guid>
+  <guid>https://relativelygoodregulation.org/notes/what-the-grant-left-out/</guid>
   <pubDate>Fri, 27 Nov 2026 04:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Two Ways to Book the Wrong Room</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/which-saturday/</link>
+  <link>https://relativelygoodregulation.org/notes/which-saturday/</link>
   <description><![CDATA[ 
 
 
@@ -1634,13 +1634,13 @@ Unresolved conflict: none</code></pre>
 </section>
 
  ]]></description>
-  <guid>https://emberwall.net/notes/which-saturday/</guid>
+  <guid>https://relativelygoodregulation.org/notes/which-saturday/</guid>
   <pubDate>Sat, 21 Nov 2026 04:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Assuring one delegation</title>
   <dc:creator>Will Brooke</dc:creator>
-  <link>https://emberwall.net/notes/delegation-assurance/</link>
+  <link>https://relativelygoodregulation.org/notes/delegation-assurance/</link>
   <description><![CDATA[ 
 
 
@@ -1901,7 +1901,7 @@ Unresolved conflict: none</code></pre>
 </section>
 
  ]]></description>
-  <guid>https://emberwall.net/notes/delegation-assurance/</guid>
+  <guid>https://relativelygoodregulation.org/notes/delegation-assurance/</guid>
   <pubDate>Fri, 13 Nov 2026 04:00:00 GMT</pubDate>
 </item>
 </channel>

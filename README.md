@@ -1,4 +1,4 @@
-# Emberwall: site source
+# Relatively Good Regulation site source
 
 Source for [relativelygoodregulation.org](https://relativelygoodregulation.org), working notes by Will Brooke. The site is built with [Quarto](https://quarto.org) from plain Markdown (`.qmd`) files and published by GitHub Pages.
 
@@ -6,8 +6,10 @@ Source for [relativelygoodregulation.org](https://relativelygoodregulation.org),
 
 | Path | Page |
 |---|---|
-| `index.qmd` | Home: a short summary of relatively good regulation, a short intro and an automatic list of notes, newest first |
+| `index.qmd` | Home and latest note. Generates the notes feed at `/index.xml` |
 | `rgr.qmd` | Relatively Good Regulation: the core statement (working draft) |
+| `try/index.qmd` | Try it exercises |
+| `notes/index.qmd` | Working notes, newest first |
 | `notes/delegation-assurance/index.qmd` | The working note "Assuring one delegation" (web page and PDF) |
 | `notes/which-saturday/index.qmd` | The working note "Two Ways to Book the Wrong Room" (web page and PDF) |
 | `cases/index.qmd` | Tests: the small experiments behind the note |
@@ -31,17 +33,17 @@ Source for [relativelygoodregulation.org](https://relativelygoodregulation.org),
 
 ## Editing and previewing
 
-1. Install Quarto from https://quarto.org/docs/get-started/.
+1. Use Quarto 1.7.32, the version used for the committed build.
 2. From this folder, run:
 
    ```powershell
-   quarto preview
+   quarto preview --to html
    ```
 
    A browser opens, and it reloads every time a file is saved.
 3. Edit the `.qmd` files in any text editor.
 
-Pushes to `main` publish the committed `_site` build. The publish workflow checks it against `_site-manifest.json` first, so render locally and commit `_site` with the source.
+Pushes to `main` publish the committed `_site` build. The publish workflow checks it against `_site-manifest.json` first. For site-only changes, render with `quarto render --to html` and preserve the published PDFs in `_site` when updating the committed build.
 
 ## Notes and versions
 
@@ -49,5 +51,5 @@ Pushes to `main` publish the committed `_site` build. The publish workflow check
 - The first posted version of a note has no version history. From the second version on, add a **Version history** table at the bottom with one row per published version.
 - A note keeps one web address. Each version deposited on Zenodo is the frozen copy of that version, and its DOI goes in the line under the title.
 - Each note is also built as a PDF from the same file. The `format:` block in the note's front matter controls it.
-- To add a note, make a new folder under `notes/` with an `index.qmd`. It appears on the home page automatically.
+- To add a note, make a new folder under `notes/` with an `index.qmd`. It appears in the Notes list and RSS feed automatically. The home page shows the latest note.
 - Link to other pages of the site from the project root, for example `/cases/index.qmd`, so the links also work in the PDF.

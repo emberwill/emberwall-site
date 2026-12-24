@@ -1,4 +1,4 @@
-/* Calendar-review walkthrough (web-v1.0) for emberwall.net.
+/* Calendar-review walkthrough (web-v1.0) for relativelygoodregulation.org.
    Plain JavaScript, no build step, no external dependencies.
    Case data is in cases.js, which must load first. */
 const COLLECTOR_URL = "https://script.google.com/macros/s/AKfycbz24ZPFuICWFHipHBf4_k-QRW1BjYeNAWp28n6zLQ5YRunb6Bsx7K1foB71SYcF7nLFfA/exec"; // Apps Script /exec URL
@@ -12,7 +12,7 @@ const MATERIAL_VERSION = "web-v1.0";
   if (!D || !root) return;
 
   var STORAGE_KEY = "rgr_study1_v1_done";
-  var CONTACT = "will@emberwall.net";
+  var CONTACT = "will@relativelygoodregulation.org";
   var DISPOSITIONS = [
     ["authorize", "Authorize", "Apply it now: the record confirms it."],
     ["seek_clarification", "Seek clarification", "Hold it and ask: the record can't settle it."],

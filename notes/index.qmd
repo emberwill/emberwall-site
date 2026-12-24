@@ -1,0 +1,15 @@
+---
+title: "Notes"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [date, title, subtitle, description]
+  date-format: "D MMMM YYYY"
+toc: false
+page-layout: article
+---
+
+These working notes explore the [statement](/rgr.qmd) through jobs small enough to follow from start to finish, right down to which flight an assistant was authorized to book.
+
+Each note is dated and versioned. The [Tests](/cases/index.qmd) page summarizes the small experiments behind the notes. Follow new notes in your [RSS reader](../index.xml).

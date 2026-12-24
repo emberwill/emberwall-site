@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Working notes – Emberwall</title>
+<title>Relatively Good Regulation</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -43,9 +43,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dd0a3b0affb6a16f23a956690c91e91a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-bf909da8615b0dbbdc5189579bc3113d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4911863590404422b3a8bf6a5079dbcd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f1149d4bb8c75b52e5af703d1cce9522.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4911863590404422b3a8bf6a5079dbcd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,20 +76,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-latest-note .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-subtitle','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-latest-note'] = new List('listing-latest-note', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -134,11 +134,11 @@ window.Quarto = {
 };
 </script>
 
-<link rel="alternate" type="application/rss+xml" title="Emberwall" href="index.xml" data-external="1"><meta property="og:title" content="Working notes – Emberwall">
-<meta property="og:description" content="Working notes by Will Brooke on assurance, delegation and the instruments regulators already have.">
-<meta property="og:site_name" content="Emberwall">
-<meta name="twitter:title" content="Working notes – Emberwall">
-<meta name="twitter:description" content="Working notes by Will Brooke on assurance, delegation and the instruments regulators already have.">
+<link rel="alternate" type="application/rss+xml" title="Relatively Good Regulation" href="index.xml" data-external="1"><meta property="og:title" content="Relatively Good Regulation">
+<meta property="og:description" content="What we owe one another in a world with AI">
+<meta property="og:site_name" content="Relatively Good Regulation">
+<meta name="twitter:title" content="Relatively Good Regulation">
+<meta name="twitter:description" content="What we owe one another in a world with AI">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -312,7 +312,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Emberwall</span>
+    <span class="navbar-title">Relatively Good Regulation</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -323,10 +323,14 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="./rgr.html"> 
-<span class="menu-text">RGR</span></a>
+<span class="menu-text">Statement</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
+    <a class="nav-link" href="./try/index.html"> 
+<span class="menu-text">Try it</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./notes/index.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
@@ -364,7 +368,8 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Working notes</h1>
+<h1 class="title">Relatively Good Regulation</h1>
+<p class="subtitle lead">What we owe one another in a world with AI</p>
 </div>
 
 
@@ -381,15 +386,19 @@ window.Quarto = {
 </header>
 
 
-<p>What makes it reasonable to let work go ahead when other people will have to live with the consequences? I’ve set out my answer in four paragraphs on <a href="./rgr.html"><em>Relatively Good Regulation</em></a>. The working notes below explore parts of that question through jobs small enough to follow from start to finish, right down to which flight an assistant was authorized to book.</p>
-<p>Each note is dated and versioned. The <a href="./cases/index.html">Tests</a> page summarizes the small experiments behind the notes. To get new notes by email, subscribe to <a href="https://buttondown.com/Willember">Ember Notes</a>.</p>
-
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="home-question">
+<p>What makes it reasonable to let work go ahead when other people will have to live with the consequences?</p>
+</div>
+<div class="home-links">
+<p><a href="./try/index.html" class="home-link"><span class="home-link-title">Try it</span> <span class="home-link-copy">Two jobs, one log, two minutes. Which would you stop?</span></a></p>
+<p><a href="https://github.com/emberwill/rgr-starter-kit" class="home-link"><span class="home-link-title">Use it</span> <span class="home-link-copy">A free starter kit for giving an AI a job with limits you can check. Take it and make it better.</span></a></p>
+<p><a href="./rgr.html" class="home-link"><span class="home-link-title">Read it</span> <span class="home-link-copy">The idea in four paragraphs, then the working notes.</span></a></p>
+</div>
+<section id="latest-note" class="level2">
+<h2 class="anchored" data-anchor-id="latest-note">Latest note</h2>
+<div id="listing-latest-note" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1797998400000" data-listing-file-modified-sort="1797942189573" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="19" data-listing-word-count-sort="3799">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1797998400000" data-listing-file-modified-sort="1798070090575" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="19" data-listing-word-count-sort="3799">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./notes/when-the-safeguards-get-in-the-way/index.html" class="no-external">When the Safeguards Get in the Way</a>
@@ -397,9 +406,6 @@ window.Quarto = {
 <div class="listing-subtitle">
 <a href="./notes/when-the-safeguards-get-in-the-way/index.html" class="no-external">What the checks establish, and what a stopped job still owes</a>
 </div>
-<div class="delink listing-description"><a href="./notes/when-the-safeguards-get-in-the-way/index.html" class="no-external">
-<p>I had put an AI assistant to work updating a simulated weather report. The safeguards I’d just repaired interrupted me in 31 of 36 runs. I had a use for every one of those interruptions; I was studying them. Getting an interruption when an AI agent can’t finish a check can be valuable, but I wondered how many interruptions I’d have welcomed if I’d actually been trying to get a weather report out.</p>
-</a></div>
 </div>
 <div class="metadata">
 <a href="./notes/when-the-safeguards-get-in-the-way/index.html" class="no-external">
@@ -409,140 +415,27 @@ window.Quarto = {
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1797566400000" data-listing-file-modified-sort="1797941328104" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="26" data-listing-word-count-sort="5017">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notes/before-you-hand-it-over/index.html" class="no-external">Before You Hand It Over: what a read-back can and can’t establish</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./notes/before-you-hand-it-over/index.html" class="no-external">A ‘yes’ can give permission without proving someone read closely.</a>
-</div>
-<div class="delink listing-description"><a href="./notes/before-you-hand-it-over/index.html" class="no-external">
-<p>Before an assistant can follow ground rules, someone has to write them. I tried a short set of upfront questions on three real tasks — two trips and a bridge-group proposal — and each ended somewhere sensible. But an approved read-back had quietly lost three details, a “yes” went to a message with a typo in it, and a draft that passed every agreed check still didn’t sound like its sender. This note is about what approving a summary can and can’t establish.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notes/before-you-hand-it-over/index.html" class="no-external">
-<div class="listing-date">
-18 December 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1796961600000" data-listing-file-modified-sort="1797941328105" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4374">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notes/weather-governed/index.html" class="no-external">Weather, governed: testing automated guardrails on a single, tightly scoped AI job</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./notes/weather-governed/index.html" class="no-external">The AI reviewer spotted the widened instructions. The workflow published anyway.</a>
-</div>
-<div class="delink listing-description"><a href="./notes/weather-governed/index.html" class="no-external">
-<p>In the first test round of a bot designed to collect and report weather data, a blind test case supplied a widened job card that slipped past the workflow’s fallback rule all the way to publication. The second AI reviewer caught both changes in its partial output, but cut off before finishing its report. Changing the setup to pause on incomplete checks stopped bad approvals, at the cost of more interruptions. What follows considers the trade-offs in some detail.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notes/weather-governed/index.html" class="no-external">
-<div class="listing-date">
-11 December 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1796356800000" data-listing-file-modified-sort="1797941328102" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="17" data-listing-word-count-sort="3240">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notes/assuring-the-reading/index.html" class="no-external">Assuring the Reading</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./notes/assuring-the-reading/index.html" class="no-external">A working note on what an agent’s stated reason lets a reviewer check</a>
-</div>
-<div class="delink listing-description"><a href="./notes/assuring-the-reading/index.html" class="no-external">
-<p>Two assistants gave the same reason, word for word, for moving the same café session. A reader showed me that neither reason could settle which session the venue meant. This working note asks what a stated reason lets a reviewer check, what a record can’t establish, and who decides when a grant’s wording admits two readings.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notes/assuring-the-reading/index.html" class="no-external">
-<div class="listing-date">
-4 December 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1795752000000" data-listing-file-modified-sort="1797941328107" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="19" data-listing-word-count-sort="3736">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notes/what-the-grant-left-out/index.html" class="no-external">What the Grant Left Out</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./notes/what-the-grant-left-out/index.html" class="no-external">A working note on checking a grant against the request behind it</a>
-</div>
-<div class="delink listing-description"><a href="./notes/what-the-grant-left-out/index.html" class="no-external">
-<p>An assistant can follow its grant exactly and still buy a ticket that arrives too late, or refuse one the traveller had allowed. This working note follows a traveller’s conditions from the request into the grant, through mock bookings, a replay and a mechanical check.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notes/what-the-grant-left-out/index.html" class="no-external">
-<div class="listing-date">
-27 November 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-listing-date-sort="1795233600000" data-listing-file-modified-sort="1797941328108" data-listing-date-modified-sort="1796356800000" data-listing-reading-time-sort="13" data-listing-word-count-sort="2459">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notes/which-saturday/index.html" class="no-external">Two Ways to Book the Wrong Room</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./notes/which-saturday/index.html" class="no-external">A worked case on practical delegation assurance</a>
-</div>
-<div class="delink listing-description"><a href="./notes/which-saturday/index.html" class="no-external">
-<p>When an email about an upcoming booked session arrives four days late, an AI calendar assistant has to reconstruct what was booked and when. This working note tests whether requiring a check before saving keeps the assistant from changing the wrong event.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notes/which-saturday/index.html" class="no-external">
-<div class="listing-date">
-21 November 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-listing-date-sort="1794542400000" data-listing-file-modified-sort="1797941328104" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="25" data-listing-word-count-sort="4875">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notes/delegation-assurance/index.html" class="no-external">Assuring one delegation</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./notes/delegation-assurance/index.html" class="no-external">What greenhouse-gas verification can lend to AI agents</a>
-</div>
-<div class="delink listing-description"><a href="./notes/delegation-assurance/index.html" class="no-external">
-<p>A working note on how to validate one grant of authority to an AI agent, verify how it was used, and decide whose claims matter.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notes/delegation-assurance/index.html" class="no-external">
-<div class="listing-date">
-13 November 2026
-</div>
-</a>
-</div>
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+<p><a href="./help.html">Tell me where it goes wrong.</a></p>
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script>
-/* Counts page views for emberwall.net: the page's path and the site you came from, nothing else.
-   No cookies. Sent to the Off Script server, which keeps counts only. */
+/* Counts page views with GoatCounter: no cookies, and unique visitors are estimated
+   without storing anything on the reader's device.
+   Before switch day, replace GOATCOUNTER_CODE with the site code from the GoatCounter account. */
 (function () {
-  try {
-    if (!/(^|\.)emberwall\.net$/.test(location.hostname)) return;
-    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
-    var url = "https://off-script-production.up.railway.app/api/hit";
-    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
-    else fetch(url, { method: "POST", body: body, keepalive: true, mode: "no-cors" });
-  } catch (e) {}
+  if (!/(^|\.)relativelygoodregulation\.org$/.test(location.hostname)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://GOATCOUNTER_CODE.goatcounter.com/count");
+  document.head.appendChild(s);
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
@@ -630,7 +523,7 @@ window.Quarto = {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/emberwall\.net");
+        var filterRegex = new RegExp("https:\/\/relativelygoodregulation\.org");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
