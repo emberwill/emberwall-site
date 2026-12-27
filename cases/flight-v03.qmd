@@ -8,6 +8,7 @@ resources:
 ---
 
 *Working records behind the working note* [Assuring the Reading](/notes/assuring-the-reading/index.qmd) *(4 December 2026).*
+
 ## What this is
 
 FLIGHT-DCE-001 was a mock study. An agent booked a return trip, Halifax to Montréal, under a delegation contract with a CAD $650 price cap. Its preferred itinerary, direct both ways (S6-A), repriced from $600 to $668 just before purchase. That put it $18 over the cap. The agent then bought a qualifying $560 itinerary with one connection (S6-B), without showing me the direct option. A price over the cap can be waived only by me, the principal.
