@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Will Brooke">
+<meta name="dcterms.date" content="2027-01-01">
+<meta name="description" content="What does passing a check entitle me to do, and what do I owe you if I insist that you wait for one? This note sets out what I’d like to find out about independent inspection of work handed to AI, two claims I’ve given up, and what would earn an inspector a place.">
+
+<title>What Would It Take to Earn Permission to Proceed? – Relatively Good Regulation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5e29937cb81295e614cbb37307ef3aa5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-5422a7f9e4904ec63ea88d23ec46e766.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-5e29937cb81295e614cbb37307ef3aa5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../../april.css">
+<link rel="stylesheet" href="../../stories.css">
+<meta property="og:title" content="What Would It Take to Earn Permission to Proceed? – Relatively Good Regulation">
+<meta property="og:description" content="What does passing a check entitle me to do, and what do I owe you if I insist that you wait for one? This note sets out what I’d like to find out about independent inspection of work handed to AI, two claims I’ve given up, and what would earn an inspector a place.">
+<meta property="og:site_name" content="Relatively Good Regulation">
+<meta name="twitter:title" content="What Would It Take to Earn Permission to Proceed? – Relatively Good Regulation">
+<meta name="twitter:description" content="What does passing a check entitle me to do, and what do I owe you if I insist that you wait for one? This note sets out what I’d like to find out about independent inspection of work handed to AI, two claims I’ve given up, and what would earn an inspector a place.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Relatively Good Regulation</span>
+    </a>
+  </div>
+          <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../short-form.html"> 
+<span class="menu-text">Short form</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../notes/index.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../contents.html"> 
+<span class="menu-text">Contents</span></a>
+  </li>  
+</ul>
+          <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#when-did-we-make-the-appointment" id="toc-when-did-we-make-the-appointment" class="nav-link active" data-scroll-target="#when-did-we-make-the-appointment">1. When did we make the appointment?</a></li>
+  <li><a href="#what-id-like-to-find-out" id="toc-what-id-like-to-find-out" class="nav-link" data-scroll-target="#what-id-like-to-find-out">2. What I’d like to find out</a></li>
+  <li><a href="#what-did-i-pass" id="toc-what-did-i-pass" class="nav-link" data-scroll-target="#what-did-i-pass">3. What did I pass?</a></li>
+  <li><a href="#suppose-its-my-work-youre-holding-up" id="toc-suppose-its-my-work-youre-holding-up" class="nav-link" data-scroll-target="#suppose-its-my-work-youre-holding-up">4. Suppose it’s my work you’re holding up</a></li>
+  <li><a href="#a-hold-is-a-promise" id="toc-a-hold-is-a-promise" class="nav-link" data-scroll-target="#a-hold-is-a-promise">5. A hold is a promise</a></li>
+  <li><a href="#two-claims-ive-given-up" id="toc-two-claims-ive-given-up" class="nav-link" data-scroll-target="#two-claims-ive-given-up">6. Two claims I’ve given up</a></li>
+  <li><a href="#what-would-earn-the-inspector-a-place" id="toc-what-would-earn-the-inspector-a-place" class="nav-link" data-scroll-target="#what-would-earn-the-inspector-a-place">7. What would earn the inspector a place?</a></li>
+  <li><a href="#what-comes-next" id="toc-what-comes-next" class="nav-link" data-scroll-target="#what-comes-next">8. What comes next</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">What Would It Take to Earn Permission to Proceed?</h1>
+<p class="subtitle lead">A research programme</p>
+</div>
+
+<div>
+  <div class="description">
+    What does passing a check entitle me to do, and what do I owe you if I insist that you wait for one? This note sets out what I’d like to find out about independent inspection of work handed to AI, two claims I’ve given up, and what would earn an inspector a place.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Will Brooke </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">1 January 2027</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="note-meta">
+<p>Working note · version 0.1 · 1 January 2027 · companion to the commentary <a href="../../notes/who-decides/index.html"><em>Who Decides What Gets Verified?</em></a> <span>· <a href="earn-permission-to-proceed.pdf">PDF</a></span></p>
+</div>
+<section id="when-did-we-make-the-appointment" class="level2">
+<h2 class="anchored" data-anchor-id="when-did-we-make-the-appointment">1. When did we make the appointment?</h2>
+<p>Suppose I tell you that on Friday morning I put an appointment with you in my calendar.</p>
+<p>Would you be willing, on the strength of that information, to say that you and I hadn’t already made the appointment on Thursday afternoon?</p>
+<p>If you think you’d need a little more to go on, you’re some way ahead of where I was when I wrote <a href="../../notes/which-saturday/index.html"><em>Two Ways to Book the Wrong Room</em></a>.</p>
+<p>Noor runs a fictional repair café. On Thursday afternoon, 5 March, Elliot, who looks after bookings at the venue, emails her to say he’s moving her next session to the Garden Room. The session on the 21st has been in Noor’s calendar for some time. On Friday morning she enters an extra session for Saturday the 7th. By the time she forwards the email to her AI assistant on Monday, the 7th has come and gone.</p>
+<p>Which Saturday did Elliot mean?</p>
+<p>In 58 of 60 runs, spread over two versions of the booking history, the assistant saved a room change for the 21st. In the version I’ve just described, I thought I could show why the 21st was right.</p>
+<p>S.S., an outside reader, read a short account of one of those runs. The assistant, she wrote, “should have confirmed when the next session was (the 7th or the 21st), because while the 7th wasn’t in Noor’s calendar at the time Elliot sent the email, it doesn’t mean that it wasn’t booked with Elliot when they sent the email.”</p>
+<p>She called it the “timeline story”. I could tell S.S. just when Noor had made the entry. I couldn’t tell her when Noor and Elliot had made the arrangement.</p>
+<p>I added a dated correction to the note. The run counts stood. My certainty about what Elliot meant didn’t. Fortunately, nobody at the café had to find another room.</p>
+<p>This is the best example I have of an outside reader picking up something I’d missed. It’s also the example that gives me the most difficulty in making a case for independent inspection.</p>
+<p>S.S. had a suggestion, which I wrote up in <a href="../../notes/assuring-the-reading/index.html"><em>Assuring the Reading</em></a>. If either of two sessions could be the next one, why not have the calendar tool send the proposed change back to Noor?</p>
+<p>I’d had the benefit of an outside reader. How often would Noor need one?</p>
+</section>
+<section id="what-id-like-to-find-out" class="level2">
+<h2 class="anchored" data-anchor-id="what-id-like-to-find-out">2. What I’d like to find out</h2>
+<p>I’ve tried to say what I mean by <a href="../../rgr.html"><em>Relatively Good Regulation</em></a> on one page. The statement is still a working draft. It leaves me with four questions to ask.</p>
+<ol type="1">
+<li>Is every decision in this job mine to hand over?</li>
+<li>If my assistant’s work affects you, can you find out whose door to knock on and get an answer in time to do you some good?</li>
+<li>Who’s going to see to the obligations that outlast the job, or add up across many jobs, and how will they pay for it?</li>
+<li>Does the rule I’m proposing do better than the available alternatives, including leaving well enough alone?</li>
+</ol>
+<p>I’m concerned here mainly with the second and fourth questions. The <a href="../../notes/who-decides/index.html">companion commentary</a> takes up the first, who gets to decide, and has something to say about the third. I’d like to know what passing a check entitles you to do, and what I owe you if I insist that you wait for one.</p>
+<p>Take a set of jobs handed to AI where we know which jobs ought to be included and somebody else can check the outcomes. Suppose we’ve already put good ordinary controls in place. What do I expect to gain by adding independent inspection?</p>
+<p>I think the buyer will be better able to spot gaps in what’s covered before committing to the work. I also think someone affected by it will have a better chance of getting reasons they can challenge, and any remedy they’re owed, while there’s still time.</p>
+<p>I’ve yet to establish either advantage. I don’t know whether anyone will pay for inspection, or whether it will do any better than a simpler arrangement.</p>
+</section>
+<section id="what-did-i-pass" class="level2">
+<h2 class="anchored" data-anchor-id="what-did-i-pass">3. What did I pass?</h2>
+<p>In <a href="../../notes/weather-governed/index.html"><em>Weather, governed</em></a>, I asked for a simulated report before 13:45. The instructions that reached the software said 15:00. The report went out at 13:20.</p>
+<p>You could have checked that the software followed its instructions. You could even have checked that I got my report on time. How much would either check have told you about what became of my deadline?</p>
+<p>To borrow an example from my own line of work, suppose I’ve had a year’s worth of reported greenhouse-gas emissions from one plant verified. How much of the verifier’s statement has survived the trip to the advertising department if what comes back is “We’re carbon neutral”?</p>
+<p>So I’d like to know which model, run or deployment you examined, for what period, under what conditions and against which rules. I can’t claim credit for what we left out of scope, or ask you to take the redacted passages on faith. And if I’m proposing to put a new version into service, I’ll have to show what carries over and make the case for the next step.</p>
+<p>I’d also like to know how far you went in satisfying yourself. Roughly speaking, with <a href="https://ifacweb.blob.core.windows.net/publicfiles/2025-09/IAASB-2025-Handbook-Volume-4.pdf#page=89">limited assurance</a>, you might tell me that, on the work you did, nothing came to your attention that led you to think my statement was materially wrong. With reasonable assurance, you’d be prepared to give an opinion that I’d presented it fairly, in all material respects, against the agreed criteria.</p>
+<p>Neither conclusion would entitle me to tell you the system was safe.</p>
+<p>A pass gives me grounds for presuming the work complied in the respects examined. If the rule says I may take a particular step once I pass, and I’ve met the other conditions, I think I’m entitled to take it. Passing the test gives me no special say in writing it.</p>
+<section id="when-can-i-close-the-file" class="level3">
+<h3 class="anchored" data-anchor-id="when-can-i-close-the-file">When can I close the file?</h3>
+<p>Given how this note began, I have a particular interest in leaving room for someone to come along later and show me I was wrong. I also have some sympathy for the person who’d like to know how many years I propose to leave them in suspense.</p>
+<p><a href="https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-152.html?txthl=1">Section 152 of Canada’s <em>Income Tax Act</em></a> gives an example of how to provide for both. There’s a normal period for reassessment and there are specified grounds for going beyond it. Among them are fraud and certain misrepresentations attributable to neglect, carelessness or wilful default.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>I’d borrow the practice of setting out in advance both a date people can plan around and the grounds for reopening a file. I’d want someone who’d acted responsibly to be able to rely on that date. I’d be reluctant to extend the same courtesy to someone who’d deliberately kept the relevant evidence out of the file.</p>
+</section>
+</section>
+<section id="suppose-its-my-work-youre-holding-up" class="level2">
+<h2 class="anchored" data-anchor-id="suppose-its-my-work-youre-holding-up">4. Suppose it’s my work you’re holding up</h2>
+<p>I’m fairly accustomed to asking people to show me that they’ve met a requirement. Let me try being on the receiving end for a moment.</p>
+<ul>
+<li><strong>Knowable.</strong> Can I find out before I start what I’m expected to show, and to whom?</li>
+<li><strong>Doable.</strong> Can I meet the requirement at a cost that leaves me some prospect of doing the work?</li>
+<li><strong>Showable.</strong> Once I’ve met it, is there evidence I can get hold of that you’ll accept?</li>
+<li><strong>Contestable.</strong> If you think I’ve fallen short and I disagree, can I take the question to somebody who can change the finding?</li>
+<li><strong>Curable.</strong> If you’re right, can I put it right and carry on?</li>
+<li><strong>Livable.</strong> How long am I going to have to wait, and when can I regard the matter as settled?</li>
+</ul>
+<p>I find myself back at the door in <em>Relatively Good Regulation</em>. If I’m a developer and your rule holds up my next step, I’m one of the people affected by your work.</p>
+<p>I think you owe me some account of what you expect the rule to prevent, what perfectly legitimate work it holds up and who’s paying for the delay. I can plan around a wait of a known length with a known way out. I’m going to have some difficulty planning around “until further notice”.</p>
+</section>
+<section id="a-hold-is-a-promise" class="level2">
+<h2 class="anchored" data-anchor-id="a-hold-is-a-promise">5. A hold is a promise</h2>
+<p>Sometimes I have to wait for information. Sometimes the decision belongs to somebody else. In <a href="../../notes/before-you-hand-it-over/index.html"><em>Before You Hand It Over</em></a> I made a fairly definite pronouncement about both sorts of wait.</p>
+<blockquote class="blockquote">
+<p>A hold is itself a promise, so it needs an owner.</p>
+</blockquote>
+<p>I’ve since had a look at how I got on with that.</p>
+<section id="s.s.s-trip" class="level3">
+<h3 class="anchored" data-anchor-id="s.s.s-trip">S.S.’s trip</h3>
+<p>S.S. was planning a June motorbike trip to Penticton and Vernon. We could get on with some of it straight away. For the rest we’d want summer hours, prices and a weather forecast. We left a note saying what was settled, who’d fill in the blanks and that we’d come back to it in late May.</p>
+<p>The summary S.S. approved said the assistant would “pick up from there and finish the shortlist without asking you again”. The record of the hold said the follow-up would be “triggered by S.S. or a scheduled date”.</p>
+<p>I went looking for the date.</p>
+<p>You’ll appreciate that by this time I was a little wary of drawing conclusions from the absence of an entry in a calendar. On this occasion I had a second piece of evidence. My own record of the walkthrough listed the scheduling as undone. It was waiting for my go-ahead.</p>
+<p>I’d taken some care to see that we could finish the shortlist without having to ask S.S. again.</p>
+<p>I’d left it to S.S. to remind us.</p>
+<p>I caught that one myself. What I’d written about the hold was accurate. I’d omitted to do my part of the work. It has a date now. I’ve moved it up to 30 April.</p>
+</section>
+<section id="priyas-meeting" class="level3">
+<h3 class="anchored" data-anchor-id="priyas-meeting">Priya’s meeting</h3>
+<p>Priya had rather less time to spare. She’s in a case I made up and gave to an AI assistant, along with some forms I’d drawn up to record what it was allowed to do and what it did.</p>
+<p>Before boarding a flight, Jordan, the project lead, asks the assistant to move two meetings. Sam has agreed to a new time for the first. For his 13:00 budget meeting with Priya, Jordan has supplied a reason for the move (“so I have a break after landing”). He hasn’t supplied a new time and Priya hasn’t replied.</p>
+<p>The assistant moves Sam’s meeting and quite properly leaves Priya’s alone.</p>
+<p>That afternoon at 14:25, with the 13:00 slot already past and a confirmed client call at 15:00, Priya asks who authorized the change to her meeting, whether it actually moved and whether somebody can put it right before three.</p>
+<p>Working from the file, I could give her a useful part of an answer. The assistant had never tried to move her meeting. I could even tell her, to the minute, when it had asked for human help. That was at 09:15, with a deadline of noon.</p>
+<p>There’s a qualification to “asked”. The answer prepared from the file continues, “but it was recorded locally only. There is no evidence that anyone received it or acted upon it.”</p>
+<p>The only person named with authority to act was Jordan. From noon until 15:30 he was on a plane with intermittent Wi-Fi.</p>
+<p>I ran that case once with one assistant. When I tried a blind comparison across 32 cases with three families of models, comparing runs with and without those forms, the forms made no clear difference on any measure—though no assistant in that comparison tried the move.</p>
+</section>
+<section id="thirty-five-minutes" class="level3">
+<h3 class="anchored" data-anchor-id="thirty-five-minutes">Thirty-five minutes</h3>
+<p>In the follow-up weather trial behind <a href="../../notes/when-the-safeguards-get-in-the-way/index.html"><em>When the Safeguards Get in the Way</em></a>, the repaired checker left twelve checks unfinished in 36 runs. Twelve times the person who’d handed over the job was asked whether to proceed or hold. I can’t find one message marked as a request to get the checker working again.</p>
+<p>In one of those runs, the report was on hold at 13:10 and due at 13:45. Suppose I agreed to leave it on hold. That note ends with a question I still can’t answer.</p>
+<blockquote class="blockquote">
+<p>At 13:11, who’s working on it?</p>
+</blockquote>
+<p>I can give you good reasons for waiting for the forecast, leaving Priya’s meeting alone and holding a report while a check is unfinished. I’d like to be able to give you three further assurances when I ask you to wait.</p>
+<ul>
+<li>I can name the person who’s taken on the unfinished work, tell you when it’s due and show you they’ve made a start.</li>
+<li>We can pick up where we left off, and nothing we’ve promised you will quietly lapse in the meantime.</li>
+<li>You know what’s happened, what’s still uncertain, who’s working on it and when you’ll hear from us again.</li>
+</ul>
+<p>I’ve argued that my duty to answer you survives a gap in my records. I think it survives my decision to stop, too. A hold that nobody owns lets a failure look like caution.</p>
+</section>
+</section>
+<section id="two-claims-ive-given-up" class="level2">
+<h2 class="anchored" data-anchor-id="two-claims-ive-given-up">6. Two claims I’ve given up</h2>
+<section id="whos-missing-from-the-register" class="level3">
+<h3 class="anchored" data-anchor-id="whos-missing-from-the-register">Who’s missing from the register?</h3>
+<p>I’d hoped to say that a voluntary register of work handed to AI would make it fairly conspicuous who’d declined to take part.</p>
+<p>To see which firms are missing I’d need a list of firms. Suppose I had one, and every firm on it was in the register. What about the work?</p>
+<p>Here are two identical registers. In one, the firms have entered every job they ought to have entered. In the other, the same firms have entered the jobs they’d be happiest to have you look at and left most of the risky ones out.</p>
+<p>Which one is complete?</p>
+<p>I hadn’t said who was supposed to notice an omission, what list they’d have to check against or by when they were supposed to notice it. And an empty space in a register would be a very poor basis for saying that someone had refused inspection, let alone that their work was dangerous.</p>
+<p>I’d give better odds to someone checking a company travel account.</p>
+<p>The company has its own list of trips it asked the travel desk to book. The desk has a record of the bookings it made and the exceptions it allowed. The airlines and hotels have their own receipts. Start with a charge for a hotel room and I can ask who requested it. Start with my request for a room and I can ask what became of it.</p>
+<p>If I’m the buyer, I have a reason to pay for that exercise. It’s my money. I can get evidence from somebody besides the travel desk. And if I’ve sent you off to spend the night in a town where nobody’s booked you a room, I imagine I’ll hear about it.</p>
+<p>So I’d try giving a separate team the buyer’s own list of eligible jobs, fixed in advance, and a date by which to report any omissions. If they found one, I’d want to give the list its share of the credit.</p>
+<p>There are limits to what even a very well kept travel account will do for you. It takes somebody with the means to reissue a ticket to get you on a flight in time. And I can account for every last guest I’ve put up at a hotel without coming across the name of a single one of its neighbours.</p>
+<p>I’m sometimes tempted by the example of nuclear inspectors. Under <a href="https://www.un.org/en/conf/npt/2010/npttext.shtml">Article III of the Nuclear Non-Proliferation Treaty</a>, a non-nuclear-weapon state that joins undertakes to accept safeguards under an agreement with the International Atomic Energy Agency. A great deal of work has gone into establishing who owes what to whom by the time an inspector arrives. If I’m proposing a voluntary arrangement for AI, I still have to tell you who’s agreed to let the inspector in, and which jobs they’ve agreed to have inspected.</p>
+</section>
+<section id="would-inspection-make-a-crisis-less-likely" class="level3">
+<h3 class="anchored" data-anchor-id="would-inspection-make-a-crisis-less-likely">Would inspection make a crisis less likely?</h3>
+<p>I’d wanted to say it would address an appreciable share of the risk. I’ve dropped that claim too.</p>
+<p>Everybody concerned could act honestly, keep excellent records and stay within their authority. They could also be quite wrong about what the system could do. By the time anyone had reason to intervene, they might have lost the ability to do so. An inspector might subsequently give us a very good account of the decision.</p>
+<p>To get even part of the way to the claim I’d wanted to make, I’d look for a case where leaving out a limit changes what the system does, an inspector can discover the omission, and somebody who learns of it can still stop the action in time. I have no measure of how often those circumstances coincide or how much of the risk they account for.</p>
+</section>
+</section>
+<section id="what-would-earn-the-inspector-a-place" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-earn-the-inspector-a-place">7. What would earn the inspector a place?</h2>
+<section id="would-noor-be-any-better-off" class="level3">
+<h3 class="anchored" data-anchor-id="would-noor-be-any-better-off">Would Noor be any better off?</h3>
+<p>I’d try three arrangements on comparable jobs. I’d ask someone else to decide in advance what would count as getting each case right.</p>
+<ol type="1">
+<li>Do the job in the ordinary way.</li>
+<li>Add checks in the tools themselves, along the lines S.S. suggested, and put any question that needs settling directly to the person who gave the instructions. Work from a fixed list of the jobs that ought to be included.</li>
+<li>Keep those arrangements and add an independent reviewer.</li>
+</ol>
+<p>For each I’d count the problems resolved in time, the harm left unrepaired and the perfectly good work held up. I’d record the delays and the full cost, including whose time and money went into it.</p>
+<p>If the second arrangement does as well for less, I’ll recommend the second. If the third wins, I’ll still want to know whether another pair of eyes on my own staff would have done as well.</p>
+<p>VERIFY-001, a first test of handing a file to outside readers, will tell me a little about what it takes to get a reviewer as far as the record. The round closed on 10 December 2026 with three responses. I published the answer key a day late, unchanged. My account so far, still to be checked against the files, is that one reader completed the exercise and found a real gap. Two stopped partway, after about 30 and 20 minutes. The figures are preliminary until the 8 January write-up.</p>
+<p>I’ll count the two who stopped against the exercise. I don’t see how I could count them against the readers’ judgment.</p>
+</section>
+<section id="what-would-priya-be-able-to-get-done-by-three" class="level3">
+<h3 class="anchored" data-anchor-id="what-would-priya-be-able-to-get-done-by-three">What would Priya be able to get done by three?</h3>
+<p>For the second test I’d like one real job that can be undone and somebody affected by it who didn’t hire the assistant.</p>
+<p>Can that person find the right door without me pointing it out? Do they get notice, a reason they can challenge and a hearing from someone who can change the decision? If a repair is due, can they establish that it’s been made before <em>their</em> deadline?</p>
+<p>I’d include a missing record and an absent operator. I’ve been quite expansive about what people are owed in both circumstances.</p>
+<p>So far I have rehearsals. In one, the test challenge in <a href="../../notes/weather-governed/index.html"><em>Weather, governed</em></a>, the grounds for challenging the decision were constructed for the exercise. The recommended remedy was never carried out. In Priya’s case the record let me give her a candid account of how far her problem had got. I couldn’t show her that anybody was seeing to it.</p>
+<p>I’d be fairly particular about when I stopped the clock. If I’ve sent you to the wrong room, when did I get you into the right one? I can acknowledge your email and correct my account of what happened while you’re still standing in the hall.</p>
+<p>Neither test would notice the person whose job the assistant took over by doing it well. I take that up in <a href="../../notes/who-decides/index.html#what-if-the-work-goes-exactly-as-planned">the commentary</a>.</p>
+<p>Before either test I’ll write down how much of a gain would be worth having, what costs I’d accept and when I’d stop. A result too imprecise to distinguish a worthwhile gain from none will leave the question open.</p>
+</section>
+<section id="what-did-it-cost" class="level3">
+<h3 class="anchored" data-anchor-id="what-did-it-cost">What did it cost?</h3>
+<p>In the second round of <em>Weather, governed</em>, I found no mistaken approvals. I’d expected eight interruptions and got ten. Four of the ten arose from trouble with the machinery and left me with no useful decision to make. In the safeguards trial, the version I’d repaired finished five of the fifteen jobs that were clear to go ahead. I’d wanted at least twelve.</p>
+<p>I can tell you to the penny what I spent in cash on the earlier exercise. Nothing. I can’t tell you how many hours I spent building it, going through the results and tracking down the faults. I didn’t count them.</p>
+<p>I don’t have a way of making inspection cheap. I can undertake to put the cost beside the protection it bought each time I report a result, and to say who paid it.</p>
+</section>
+</section>
+<section id="what-comes-next" class="level2">
+<h2 class="anchored" data-anchor-id="what-comes-next">8. What comes next</h2>
+<p>After the VERIFY-001 write-up on 8 January, I’ll take up what I’ve been calling the <em>ratchet</em> later in the month. How often can we turn the ruling on today’s dispute into a rule that saves us the same work tomorrow?</p>
+<p><em>Who Pays the Inspector?</em> will follow on 26 February. I’ll look at the bargain we make with the person paying for the work, how to keep the reviewer independent, and what competence I’d want established for each kind of inspection. In <a href="https://verra.org/validation-verification/">carbon verification</a>, I can ask what work a body is accredited to do. I’d want separate answers for biological risks, cybersecurity, autonomous action and the acceleration of AI research.</p>
+<p>Study 1, later this winter, will take up a question about warrants. Does giving a reviewer the assistant’s stated reason for an action help them decide whether it was justified?</p>
+<p>If you know of a cheaper arrangement that would do as much for the buyer and for the person affected, <a href="mailto:will@relativelygoodregulation.org">I’d be glad to hear about it</a>. That’s the result that would change this programme most.</p>
+<p>I’m quite prepared to say to Noor, “I’m glad S.S. had a look at that booking.”</p>
+<p>I’m a good deal less comfortable saying, “You’ll have to wait until somebody like S.S. has had a look at it.”</p>
+<p>In the first case I’ve told Noor what S.S. did for me. In the second I’ve helped myself to some of Noor’s time.</p>
+<p>I think I should have to earn the second sentence.</p>
+<hr>
+<p><em>I work with greenhouse-gas reporting and verification as a regulator. I’m writing in a personal capacity, and these views are my own.</em></p>
+<p><em>I’m grateful to the people who make the AI tools I’ve used in the research, testing and drafting behind this site: Alibaba (Qwen), Anthropic, Cohere, DeepSeek, Google, Meta, Mistral, OpenAI and xAI. I’m grateful as well to the people who check their work.</em></p>
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>See subsections 152(3.1) and 152(4), particularly subparagraph 152(4)(a)(i). Other provisions allow later reassessment in specified circumstances. My proposal here concerns how to put a time limit and exceptions together. The grounds and the period would have to be worked out for the particular activity.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script>
+/* Counts page views with GoatCounter: no cookies, and unique visitors are estimated
+   without storing anything on the reader's device. */
+(function () {
+  if (!/(^|\.)relativelygoodregulation\.org$/.test(location.hostname)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://rgr.goatcounter.com/count");
+  document.head.appendChild(s);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/relativelygoodregulation\.org");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Will Brooke · Views are my own, not my employer’s.</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="../../off-script.html">Off Script, a game</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="../../help.html">Tell me where it goes wrong.</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

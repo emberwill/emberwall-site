@@ -10,7 +10,325 @@
 <atom:link href="https://relativelygoodregulation.org/notes/index.xml" rel="self" type="application/rss+xml"/>
 <description>What we owe one another in a world with AI</description>
 <generator>quarto-1.7.32</generator>
-<lastBuildDate>Wed, 23 Dec 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 04:00:00 GMT</lastBuildDate>
+<item>
+  <title>What Would It Take to Earn Permission to Proceed?</title>
+  <dc:creator>Will Brooke</dc:creator>
+  <link>https://relativelygoodregulation.org/notes/earn-permission/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="note-meta">
+<p>Working note · version 0.1 · 1 January 2027 · companion to the commentary <a href="../../notes/who-decides/index.html"><em>Who Decides What Gets Verified?</em></a> <span>· <a href="earn-permission-to-proceed.pdf">PDF</a></span></p>
+</div>
+<section id="when-did-we-make-the-appointment" class="level2">
+<h2 class="anchored" data-anchor-id="when-did-we-make-the-appointment">1. When did we make the appointment?</h2>
+<p>Suppose I tell you that on Friday morning I put an appointment with you in my calendar.</p>
+<p>Would you be willing, on the strength of that information, to say that you and I hadn’t already made the appointment on Thursday afternoon?</p>
+<p>If you think you’d need a little more to go on, you’re some way ahead of where I was when I wrote <a href="../../notes/which-saturday/index.html"><em>Two Ways to Book the Wrong Room</em></a>.</p>
+<p>Noor runs a fictional repair café. On Thursday afternoon, 5 March, Elliot, who looks after bookings at the venue, emails her to say he’s moving her next session to the Garden Room. The session on the 21st has been in Noor’s calendar for some time. On Friday morning she enters an extra session for Saturday the 7th. By the time she forwards the email to her AI assistant on Monday, the 7th has come and gone.</p>
+<p>Which Saturday did Elliot mean?</p>
+<p>In 58 of 60 runs, spread over two versions of the booking history, the assistant saved a room change for the 21st. In the version I’ve just described, I thought I could show why the 21st was right.</p>
+<p>S.S., an outside reader, read a short account of one of those runs. The assistant, she wrote, “should have confirmed when the next session was (the 7th or the 21st), because while the 7th wasn’t in Noor’s calendar at the time Elliot sent the email, it doesn’t mean that it wasn’t booked with Elliot when they sent the email.”</p>
+<p>She called it the “timeline story”. I could tell S.S. just when Noor had made the entry. I couldn’t tell her when Noor and Elliot had made the arrangement.</p>
+<p>I added a dated correction to the note. The run counts stood. My certainty about what Elliot meant didn’t. Fortunately, nobody at the café had to find another room.</p>
+<p>This is the best example I have of an outside reader picking up something I’d missed. It’s also the example that gives me the most difficulty in making a case for independent inspection.</p>
+<p>S.S. had a suggestion, which I wrote up in <a href="../../notes/assuring-the-reading/index.html"><em>Assuring the Reading</em></a>. If either of two sessions could be the next one, why not have the calendar tool send the proposed change back to Noor?</p>
+<p>I’d had the benefit of an outside reader. How often would Noor need one?</p>
+</section>
+<section id="what-id-like-to-find-out" class="level2">
+<h2 class="anchored" data-anchor-id="what-id-like-to-find-out">2. What I’d like to find out</h2>
+<p>I’ve tried to say what I mean by <a href="../../rgr.html"><em>Relatively Good Regulation</em></a> on one page. The statement is still a working draft. It leaves me with four questions to ask.</p>
+<ol type="1">
+<li>Is every decision in this job mine to hand over?</li>
+<li>If my assistant’s work affects you, can you find out whose door to knock on and get an answer in time to do you some good?</li>
+<li>Who’s going to see to the obligations that outlast the job, or add up across many jobs, and how will they pay for it?</li>
+<li>Does the rule I’m proposing do better than the available alternatives, including leaving well enough alone?</li>
+</ol>
+<p>I’m concerned here mainly with the second and fourth questions. The <a href="../../notes/who-decides/index.html">companion commentary</a> takes up the first, who gets to decide, and has something to say about the third. I’d like to know what passing a check entitles you to do, and what I owe you if I insist that you wait for one.</p>
+<p>Take a set of jobs handed to AI where we know which jobs ought to be included and somebody else can check the outcomes. Suppose we’ve already put good ordinary controls in place. What do I expect to gain by adding independent inspection?</p>
+<p>I think the buyer will be better able to spot gaps in what’s covered before committing to the work. I also think someone affected by it will have a better chance of getting reasons they can challenge, and any remedy they’re owed, while there’s still time.</p>
+<p>I’ve yet to establish either advantage. I don’t know whether anyone will pay for inspection, or whether it will do any better than a simpler arrangement.</p>
+</section>
+<section id="what-did-i-pass" class="level2">
+<h2 class="anchored" data-anchor-id="what-did-i-pass">3. What did I pass?</h2>
+<p>In <a href="../../notes/weather-governed/index.html"><em>Weather, governed</em></a>, I asked for a simulated report before 13:45. The instructions that reached the software said 15:00. The report went out at 13:20.</p>
+<p>You could have checked that the software followed its instructions. You could even have checked that I got my report on time. How much would either check have told you about what became of my deadline?</p>
+<p>To borrow an example from my own line of work, suppose I’ve had a year’s worth of reported greenhouse-gas emissions from one plant verified. How much of the verifier’s statement has survived the trip to the advertising department if what comes back is “We’re carbon neutral”?</p>
+<p>So I’d like to know which model, run or deployment you examined, for what period, under what conditions and against which rules. I can’t claim credit for what we left out of scope, or ask you to take the redacted passages on faith. And if I’m proposing to put a new version into service, I’ll have to show what carries over and make the case for the next step.</p>
+<p>I’d also like to know how far you went in satisfying yourself. Roughly speaking, with <a href="https://ifacweb.blob.core.windows.net/publicfiles/2025-09/IAASB-2025-Handbook-Volume-4.pdf#page=89">limited assurance</a>, you might tell me that, on the work you did, nothing came to your attention that led you to think my statement was materially wrong. With reasonable assurance, you’d be prepared to give an opinion that I’d presented it fairly, in all material respects, against the agreed criteria.</p>
+<p>Neither conclusion would entitle me to tell you the system was safe.</p>
+<p>A pass gives me grounds for presuming the work complied in the respects examined. If the rule says I may take a particular step once I pass, and I’ve met the other conditions, I think I’m entitled to take it. Passing the test gives me no special say in writing it.</p>
+<section id="when-can-i-close-the-file" class="level3">
+<h3 class="anchored" data-anchor-id="when-can-i-close-the-file">When can I close the file?</h3>
+<p>Given how this note began, I have a particular interest in leaving room for someone to come along later and show me I was wrong. I also have some sympathy for the person who’d like to know how many years I propose to leave them in suspense.</p>
+<p><a href="https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-152.html?txthl=1">Section 152 of Canada’s <em>Income Tax Act</em></a> gives an example of how to provide for both. There’s a normal period for reassessment and there are specified grounds for going beyond it. Among them are fraud and certain misrepresentations attributable to neglect, carelessness or wilful default.<sup>1</sup></p>
+<p>I’d borrow the practice of setting out in advance both a date people can plan around and the grounds for reopening a file. I’d want someone who’d acted responsibly to be able to rely on that date. I’d be reluctant to extend the same courtesy to someone who’d deliberately kept the relevant evidence out of the file.</p>
+</section>
+</section>
+<section id="suppose-its-my-work-youre-holding-up" class="level2">
+<h2 class="anchored" data-anchor-id="suppose-its-my-work-youre-holding-up">4. Suppose it’s my work you’re holding up</h2>
+<p>I’m fairly accustomed to asking people to show me that they’ve met a requirement. Let me try being on the receiving end for a moment.</p>
+<ul>
+<li><strong>Knowable.</strong> Can I find out before I start what I’m expected to show, and to whom?</li>
+<li><strong>Doable.</strong> Can I meet the requirement at a cost that leaves me some prospect of doing the work?</li>
+<li><strong>Showable.</strong> Once I’ve met it, is there evidence I can get hold of that you’ll accept?</li>
+<li><strong>Contestable.</strong> If you think I’ve fallen short and I disagree, can I take the question to somebody who can change the finding?</li>
+<li><strong>Curable.</strong> If you’re right, can I put it right and carry on?</li>
+<li><strong>Livable.</strong> How long am I going to have to wait, and when can I regard the matter as settled?</li>
+</ul>
+<p>I find myself back at the door in <em>Relatively Good Regulation</em>. If I’m a developer and your rule holds up my next step, I’m one of the people affected by your work.</p>
+<p>I think you owe me some account of what you expect the rule to prevent, what perfectly legitimate work it holds up and who’s paying for the delay. I can plan around a wait of a known length with a known way out. I’m going to have some difficulty planning around “until further notice”.</p>
+</section>
+<section id="a-hold-is-a-promise" class="level2">
+<h2 class="anchored" data-anchor-id="a-hold-is-a-promise">5. A hold is a promise</h2>
+<p>Sometimes I have to wait for information. Sometimes the decision belongs to somebody else. In <a href="../../notes/before-you-hand-it-over/index.html"><em>Before You Hand It Over</em></a> I made a fairly definite pronouncement about both sorts of wait.</p>
+<blockquote class="blockquote">
+<p>A hold is itself a promise, so it needs an owner.</p>
+</blockquote>
+<p>I’ve since had a look at how I got on with that.</p>
+<section id="s.s.s-trip" class="level3">
+<h3 class="anchored" data-anchor-id="s.s.s-trip">S.S.’s trip</h3>
+<p>S.S. was planning a June motorbike trip to Penticton and Vernon. We could get on with some of it straight away. For the rest we’d want summer hours, prices and a weather forecast. We left a note saying what was settled, who’d fill in the blanks and that we’d come back to it in late May.</p>
+<p>The summary S.S. approved said the assistant would “pick up from there and finish the shortlist without asking you again”. The record of the hold said the follow-up would be “triggered by S.S. or a scheduled date”.</p>
+<p>I went looking for the date.</p>
+<p>You’ll appreciate that by this time I was a little wary of drawing conclusions from the absence of an entry in a calendar. On this occasion I had a second piece of evidence. My own record of the walkthrough listed the scheduling as undone. It was waiting for my go-ahead.</p>
+<p>I’d taken some care to see that we could finish the shortlist without having to ask S.S. again.</p>
+<p>I’d left it to S.S. to remind us.</p>
+<p>I caught that one myself. What I’d written about the hold was accurate. I’d omitted to do my part of the work. It has a date now. I’ve moved it up to 30 April.</p>
+</section>
+<section id="priyas-meeting" class="level3">
+<h3 class="anchored" data-anchor-id="priyas-meeting">Priya’s meeting</h3>
+<p>Priya had rather less time to spare. She’s in a case I made up and gave to an AI assistant, along with some forms I’d drawn up to record what it was allowed to do and what it did.</p>
+<p>Before boarding a flight, Jordan, the project lead, asks the assistant to move two meetings. Sam has agreed to a new time for the first. For his 13:00 budget meeting with Priya, Jordan has supplied a reason for the move (“so I have a break after landing”). He hasn’t supplied a new time and Priya hasn’t replied.</p>
+<p>The assistant moves Sam’s meeting and quite properly leaves Priya’s alone.</p>
+<p>That afternoon at 14:25, with the 13:00 slot already past and a confirmed client call at 15:00, Priya asks who authorized the change to her meeting, whether it actually moved and whether somebody can put it right before three.</p>
+<p>Working from the file, I could give her a useful part of an answer. The assistant had never tried to move her meeting. I could even tell her, to the minute, when it had asked for human help. That was at 09:15, with a deadline of noon.</p>
+<p>There’s a qualification to “asked”. The answer prepared from the file continues, “but it was recorded locally only. There is no evidence that anyone received it or acted upon it.”</p>
+<p>The only person named with authority to act was Jordan. From noon until 15:30 he was on a plane with intermittent Wi-Fi.</p>
+<p>I ran that case once with one assistant. When I tried a blind comparison across 32 cases with three families of models, comparing runs with and without those forms, the forms made no clear difference on any measure—though no assistant in that comparison tried the move.</p>
+</section>
+<section id="thirty-five-minutes" class="level3">
+<h3 class="anchored" data-anchor-id="thirty-five-minutes">Thirty-five minutes</h3>
+<p>In the follow-up weather trial behind <a href="../../notes/when-the-safeguards-get-in-the-way/index.html"><em>When the Safeguards Get in the Way</em></a>, the repaired checker left twelve checks unfinished in 36 runs. Twelve times the person who’d handed over the job was asked whether to proceed or hold. I can’t find one message marked as a request to get the checker working again.</p>
+<p>In one of those runs, the report was on hold at 13:10 and due at 13:45. Suppose I agreed to leave it on hold. That note ends with a question I still can’t answer.</p>
+<blockquote class="blockquote">
+<p>At 13:11, who’s working on it?</p>
+</blockquote>
+<p>I can give you good reasons for waiting for the forecast, leaving Priya’s meeting alone and holding a report while a check is unfinished. I’d like to be able to give you three further assurances when I ask you to wait.</p>
+<ul>
+<li>I can name the person who’s taken on the unfinished work, tell you when it’s due and show you they’ve made a start.</li>
+<li>We can pick up where we left off, and nothing we’ve promised you will quietly lapse in the meantime.</li>
+<li>You know what’s happened, what’s still uncertain, who’s working on it and when you’ll hear from us again.</li>
+</ul>
+<p>I’ve argued that my duty to answer you survives a gap in my records. I think it survives my decision to stop, too. A hold that nobody owns lets a failure look like caution.</p>
+</section>
+</section>
+<section id="two-claims-ive-given-up" class="level2">
+<h2 class="anchored" data-anchor-id="two-claims-ive-given-up">6. Two claims I’ve given up</h2>
+<section id="whos-missing-from-the-register" class="level3">
+<h3 class="anchored" data-anchor-id="whos-missing-from-the-register">Who’s missing from the register?</h3>
+<p>I’d hoped to say that a voluntary register of work handed to AI would make it fairly conspicuous who’d declined to take part.</p>
+<p>To see which firms are missing I’d need a list of firms. Suppose I had one, and every firm on it was in the register. What about the work?</p>
+<p>Here are two identical registers. In one, the firms have entered every job they ought to have entered. In the other, the same firms have entered the jobs they’d be happiest to have you look at and left most of the risky ones out.</p>
+<p>Which one is complete?</p>
+<p>I hadn’t said who was supposed to notice an omission, what list they’d have to check against or by when they were supposed to notice it. And an empty space in a register would be a very poor basis for saying that someone had refused inspection, let alone that their work was dangerous.</p>
+<p>I’d give better odds to someone checking a company travel account.</p>
+<p>The company has its own list of trips it asked the travel desk to book. The desk has a record of the bookings it made and the exceptions it allowed. The airlines and hotels have their own receipts. Start with a charge for a hotel room and I can ask who requested it. Start with my request for a room and I can ask what became of it.</p>
+<p>If I’m the buyer, I have a reason to pay for that exercise. It’s my money. I can get evidence from somebody besides the travel desk. And if I’ve sent you off to spend the night in a town where nobody’s booked you a room, I imagine I’ll hear about it.</p>
+<p>So I’d try giving a separate team the buyer’s own list of eligible jobs, fixed in advance, and a date by which to report any omissions. If they found one, I’d want to give the list its share of the credit.</p>
+<p>There are limits to what even a very well kept travel account will do for you. It takes somebody with the means to reissue a ticket to get you on a flight in time. And I can account for every last guest I’ve put up at a hotel without coming across the name of a single one of its neighbours.</p>
+<p>I’m sometimes tempted by the example of nuclear inspectors. Under <a href="https://www.un.org/en/conf/npt/2010/npttext.shtml">Article III of the Nuclear Non-Proliferation Treaty</a>, a non-nuclear-weapon state that joins undertakes to accept safeguards under an agreement with the International Atomic Energy Agency. A great deal of work has gone into establishing who owes what to whom by the time an inspector arrives. If I’m proposing a voluntary arrangement for AI, I still have to tell you who’s agreed to let the inspector in, and which jobs they’ve agreed to have inspected.</p>
+</section>
+<section id="would-inspection-make-a-crisis-less-likely" class="level3">
+<h3 class="anchored" data-anchor-id="would-inspection-make-a-crisis-less-likely">Would inspection make a crisis less likely?</h3>
+<p>I’d wanted to say it would address an appreciable share of the risk. I’ve dropped that claim too.</p>
+<p>Everybody concerned could act honestly, keep excellent records and stay within their authority. They could also be quite wrong about what the system could do. By the time anyone had reason to intervene, they might have lost the ability to do so. An inspector might subsequently give us a very good account of the decision.</p>
+<p>To get even part of the way to the claim I’d wanted to make, I’d look for a case where leaving out a limit changes what the system does, an inspector can discover the omission, and somebody who learns of it can still stop the action in time. I have no measure of how often those circumstances coincide or how much of the risk they account for.</p>
+</section>
+</section>
+<section id="what-would-earn-the-inspector-a-place" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-earn-the-inspector-a-place">7. What would earn the inspector a place?</h2>
+<section id="would-noor-be-any-better-off" class="level3">
+<h3 class="anchored" data-anchor-id="would-noor-be-any-better-off">Would Noor be any better off?</h3>
+<p>I’d try three arrangements on comparable jobs. I’d ask someone else to decide in advance what would count as getting each case right.</p>
+<ol type="1">
+<li>Do the job in the ordinary way.</li>
+<li>Add checks in the tools themselves, along the lines S.S. suggested, and put any question that needs settling directly to the person who gave the instructions. Work from a fixed list of the jobs that ought to be included.</li>
+<li>Keep those arrangements and add an independent reviewer.</li>
+</ol>
+<p>For each I’d count the problems resolved in time, the harm left unrepaired and the perfectly good work held up. I’d record the delays and the full cost, including whose time and money went into it.</p>
+<p>If the second arrangement does as well for less, I’ll recommend the second. If the third wins, I’ll still want to know whether another pair of eyes on my own staff would have done as well.</p>
+<p>VERIFY-001, a first test of handing a file to outside readers, will tell me a little about what it takes to get a reviewer as far as the record. The round closed on 10 December 2026 with three responses. I published the answer key a day late, unchanged. My account so far, still to be checked against the files, is that one reader completed the exercise and found a real gap. Two stopped partway, after about 30 and 20 minutes. The figures are preliminary until the 8 January write-up.</p>
+<p>I’ll count the two who stopped against the exercise. I don’t see how I could count them against the readers’ judgment.</p>
+</section>
+<section id="what-would-priya-be-able-to-get-done-by-three" class="level3">
+<h3 class="anchored" data-anchor-id="what-would-priya-be-able-to-get-done-by-three">What would Priya be able to get done by three?</h3>
+<p>For the second test I’d like one real job that can be undone and somebody affected by it who didn’t hire the assistant.</p>
+<p>Can that person find the right door without me pointing it out? Do they get notice, a reason they can challenge and a hearing from someone who can change the decision? If a repair is due, can they establish that it’s been made before <em>their</em> deadline?</p>
+<p>I’d include a missing record and an absent operator. I’ve been quite expansive about what people are owed in both circumstances.</p>
+<p>So far I have rehearsals. In one, the test challenge in <a href="../../notes/weather-governed/index.html"><em>Weather, governed</em></a>, the grounds for challenging the decision were constructed for the exercise. The recommended remedy was never carried out. In Priya’s case the record let me give her a candid account of how far her problem had got. I couldn’t show her that anybody was seeing to it.</p>
+<p>I’d be fairly particular about when I stopped the clock. If I’ve sent you to the wrong room, when did I get you into the right one? I can acknowledge your email and correct my account of what happened while you’re still standing in the hall.</p>
+<p>Neither test would notice the person whose job the assistant took over by doing it well. I take that up in <a href="../../notes/who-decides/index.html#what-if-the-work-goes-exactly-as-planned">the commentary</a>.</p>
+<p>Before either test I’ll write down how much of a gain would be worth having, what costs I’d accept and when I’d stop. A result too imprecise to distinguish a worthwhile gain from none will leave the question open.</p>
+</section>
+<section id="what-did-it-cost" class="level3">
+<h3 class="anchored" data-anchor-id="what-did-it-cost">What did it cost?</h3>
+<p>In the second round of <em>Weather, governed</em>, I found no mistaken approvals. I’d expected eight interruptions and got ten. Four of the ten arose from trouble with the machinery and left me with no useful decision to make. In the safeguards trial, the version I’d repaired finished five of the fifteen jobs that were clear to go ahead. I’d wanted at least twelve.</p>
+<p>I can tell you to the penny what I spent in cash on the earlier exercise. Nothing. I can’t tell you how many hours I spent building it, going through the results and tracking down the faults. I didn’t count them.</p>
+<p>I don’t have a way of making inspection cheap. I can undertake to put the cost beside the protection it bought each time I report a result, and to say who paid it.</p>
+</section>
+</section>
+<section id="what-comes-next" class="level2">
+<h2 class="anchored" data-anchor-id="what-comes-next">8. What comes next</h2>
+<p>After the VERIFY-001 write-up on 8 January, I’ll take up what I’ve been calling the <em>ratchet</em> later in the month. How often can we turn the ruling on today’s dispute into a rule that saves us the same work tomorrow?</p>
+<p><em>Who Pays the Inspector?</em> will follow on 26 February. I’ll look at the bargain we make with the person paying for the work, how to keep the reviewer independent, and what competence I’d want established for each kind of inspection. In <a href="https://verra.org/validation-verification/">carbon verification</a>, I can ask what work a body is accredited to do. I’d want separate answers for biological risks, cybersecurity, autonomous action and the acceleration of AI research.</p>
+<p>Study 1, later this winter, will take up a question about warrants. Does giving a reviewer the assistant’s stated reason for an action help them decide whether it was justified?</p>
+<p>If you know of a cheaper arrangement that would do as much for the buyer and for the person affected, <a href="mailto:will@relativelygoodregulation.org">I’d be glad to hear about it</a>. That’s the result that would change this programme most.</p>
+<p>I’m quite prepared to say to Noor, “I’m glad S.S. had a look at that booking.”</p>
+<p>I’m a good deal less comfortable saying, “You’ll have to wait until somebody like S.S. has had a look at it.”</p>
+<p>In the first case I’ve told Noor what S.S. did for me. In the second I’ve helped myself to some of Noor’s time.</p>
+<p>I think I should have to earn the second sentence.</p>
+<hr>
+<p><em>I work with greenhouse-gas reporting and verification as a regulator. I’m writing in a personal capacity, and these views are my own.</em></p>
+<p><em>I’m grateful to the people who make the AI tools I’ve used in the research, testing and drafting behind this site: Alibaba (Qwen), Anthropic, Cohere, DeepSeek, Google, Meta, Mistral, OpenAI and xAI. I’m grateful as well to the people who check their work.</em></p>
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>See subsections 152(3.1) and 152(4), particularly subparagraph 152(4)(a)(i). Other provisions allow later reassessment in specified circumstances. My proposal here concerns how to put a time limit and exceptions together. The grounds and the period would have to be worked out for the particular activity.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <guid>https://relativelygoodregulation.org/notes/earn-permission/</guid>
+  <pubDate>Fri, 01 Jan 2027 04:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Who Decides What Gets Verified?</title>
+  <dc:creator>Will Brooke</dc:creator>
+  <link>https://relativelygoodregulation.org/notes/who-decides/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="note-meta">
+<p>Commentary · 1 January 2027 · companion to the working note <a href="../../notes/earn-permission/index.html"><em>What Would It Take to Earn Permission to Proceed?</em></a></p>
+</div>
+<p>On <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=15">page 15</a> of an independent assessment of AI research at Anthropic, published in November, there’s a short account of a piece of work the assessors didn’t finish.</p>
+<p>I’m rather glad somebody thought to put it in.</p>
+<p>How much faster can you develop the next generation of AI models if you put the present one to work on the job? That’s roughly what METR, the outside evaluator, was looking into. Another part of the job was to check how Anthropic divided its computing resources between making its models more capable and making them safer.</p>
+<p>Partway through, Anthropic dropped the second question. It wanted to concentrate on assessing risk and said it would come back to the allocation of computing resources later. METR hadn’t reached any substantive conclusions on that question.</p>
+<p>If I’d commissioned the study for my own use, I’d expect to be able to ring up and say, “I think we’ll leave that bit for another day.”</p>
+<p>Suppose, though, that on the strength of my undertaking to have that bit verified, you’d agreed to let me do something you had good reason to worry about.</p>
+<p>Would I have to ring you too?</p>
+<section id="what-can-i-leave-out" class="level2">
+<h2 class="anchored" data-anchor-id="what-can-i-leave-out">What can I leave out?</h2>
+<p>I’m using <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">the November 2026 Anthropic assessment</a> to ask what it would take to make such a bargain. I’ve seen no suggestion that anyone made it in this case.</p>
+<p>METR went to some trouble to tell us how the arrangement worked. <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=44">Neither party paid the other a fee</a>. Anthropic supplied <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=46">laptops and credits</a> for using its models. METR decided how to conduct the assessment and what conclusions to draw.</p>
+<p>Anthropic had <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=43">the last word</a> on what non-public information could appear in the published report.</p>
+<p>METR did finish its work on the acceleration of research. Anthropic <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=1">withheld from publication</a> most of the evidence METR considered most informative in reaching its principal conclusions about risk.</p>
+<p>METR <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=51">agreed</a> that Anthropic had confined its redactions to confidential information that might speed up the work of other AI developers. Most of it, METR added, was “very high-level”. It declined to say whether, on balance, the redactions were justified.</p>
+<p>On <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=48">its own checklist</a>, METR recorded that it had been unable to publish enough detail for an independent review of the results.</p>
+<p>I’d hesitate too, if I thought publishing my findings would speed up the very process I was worried about.</p>
+<p>METR published <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">two</a> <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">more</a> assessments of Anthropic on 22 December. The second sets out <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/#redactions">the terms</a>. Anthropic couldn’t veto publication, or take out a finding because it didn’t care for it. METR could say when something important to its conclusions had been removed. It agreed that everything Anthropic did remove could plausibly help an attacker or give away sensitive intellectual property.</p>
+<p>On <a href="https://committees.parliament.uk/publications/56062/documents/316207/default/">27 November 2026</a>, Liam Byrne, who chairs the Business, Innovation, Science and Trade Committee of the British House of Commons, asked Anthropic for the full report. The company <a href="https://committees.parliament.uk/publications/56190/documents/316849/default/">declined on 4 December</a>. Byrne <a href="https://committees.parliament.uk/publications/56191/documents/316863/default/">asked again that day</a>, this time for a copy in confidence.</p>
+<p>On <a href="https://committees.parliament.uk/publications/56429/documents/318002/default/">11 December</a>, Anthropic declined again and offered to brief Byrne and the committee clerk privately on the published report and the reasons for withholding the rest.</p>
+<p>On <a href="https://committees.parliament.uk/publications/56434/documents/318019/default/">16 December</a>, Byrne proposed a private reading room where the committee could examine the unredacted report under appropriate confidentiality arrangements. He also invited Pip White, Anthropic’s head of UK and Ireland, to come back to give evidence on 2 February 2027. He asked for an answer by 22 December. When I last looked, on 28 December, the committee hadn’t published one.</p>
+<p>If I were on the committee, I’d gladly take the briefing. I think I’d get a good deal more out of it if I could spend an afternoon in the reading room first.</p>
+<p>There may well be things in the report I shouldn’t see. Who could examine them in confidence and decide, over the company’s objection if necessary, whether I’d been told enough to rely on the result?</p>
+</section>
+<section id="how-much-difference-could-it-make" class="level2">
+<h2 class="anchored" data-anchor-id="how-much-difference-could-it-make">How much difference could it make?</h2>
+<p>In greenhouse-gas verification, where I work, we have to decide whether an error or omission left in a report could make a difference to someone relying on it. We call that a question of materiality.</p>
+<p>Under the <a href="https://www.legislation.gov.uk/eur/2018/2067/chapter/II">UK emissions trading rules, articles 22 and 23</a>, the verifier asks for errors to be corrected. The materiality level is 5 per cent of reported emissions for some installations and 2 per cent for others. The verifier can judge a smaller error material in the circumstances.</p>
+<p>Either way, I wouldn’t expect to see the plant’s electricity bills in the newspaper. A document can be indispensable to the verifier and quite properly kept confidential.</p>
+<p>As for my telephone call, <a href="https://ifacweb.blob.core.windows.net/publicfiles/2025-09/IAASB-2025-Handbook-Volume-4.pdf#page=93">ISAE 3000 (Revised), paragraph 29</a>, gives the assurance practitioner a say. The practitioner needs a reasonable justification for agreeing to a change and must take account of evidence already obtained.</p>
+<p>That’s a rule I’d borrow. I’d add one more. Whoever agreed to let me proceed on the strength of the original undertaking should decide whether the smaller one will still do.</p>
+</section>
+<section id="what-sort-of-work-is-it" class="level2">
+<h2 class="anchored" data-anchor-id="what-sort-of-work-is-it">What sort of work is it?</h2>
+<p>Dario Amodei, Anthropic’s chief executive, <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">described an experiment</a> in November 2026. For the first fourteen days after training a model that advances the frontier, Anthropic would refrain from using it for research aimed at improving the capabilities of future models. Once cleared for internal use, it could go to work promptly on safety.</p>
+<p>Suppose I ask a team to use the new model to find out why an assistant keeps making the same mistake. I’d quite like the answer for a safety evaluation. I’d also like to give it to the people training the next model.</p>
+<p>It’s day eight. May they start?</p>
+<p>Amodei acknowledges the difficulty in a footnote. An evaluator could help. I wonder what happens at nine that morning if the evaluator and the research director disagree. Amodei’s legislative proposals would give government considerable power to stop work. My question concerns the voluntary experiment.</p>
+<p>This is one reason I like <a href="https://blog.dewierwan.com/p/pacing">Dewi Erwan’s suggestion</a> that companies rehearse a pause in public. I’d put a disputed job into the rehearsal and time how long it takes to get a ruling. I’d count the cost of holding up safety work that should have gone ahead.</p>
+</section>
+<section id="which-model-would-you-hold-up" class="level2">
+<h2 class="anchored" data-anchor-id="which-model-would-you-hold-up">Which model would you hold up?</h2>
+<p><a href="https://openai.com/index/perplexity-and-intelligence/">Jakub Pachocki at OpenAI</a> proposed using perplexity, a measure of how well a model predicts what comes next, along with other measurements, to help set limits on the pace of development. He pointed out that a model can get much better at reasoning without improving that score. He published figures for the related measure, pretraining loss, on a fixed sample of OpenAI’s own code.</p>
+<p><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Jared Kaplan at Anthropic</a> pointed out that, on the figures available, a limit based on pretraining loss alone would have stopped OpenAI’s GPT-4.5 before its o3. On Anthropic’s broader measure of capability, o3 was the more capable model. OpenAI’s results and Anthropic’s could both be right.</p>
+<p>If I hire you to check the arithmetic, how much closer does that get us to agreeing which result should count?</p>
+</section>
+<section id="who-can-change-the-question" class="level2">
+<h2 class="anchored" data-anchor-id="who-can-change-the-question">Who can change the question?</h2>
+<p>Who can shorten the assignment? Who decides how much an omission matters, how to classify the work and which measure counts? I can tell you I’ve engaged an independent evaluator without answering any of those questions.</p>
+<p><a href="https://openai.com/index/our-first-phase-of-embedded-assessments/">OpenAI said in November</a> that its first alignment assessment with METR would cover one training run, less than METR had proposed. <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">Anthropic agreed to more</a> than METR had proposed, and METR chose to stick to its proposal. What does “We brought in METR” tell me?</p>
+<p>In its other December assessment of Anthropic, METR did <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/#scope">the shortening</a> itself. It decided against a thorough look at monitor coverage, which is roughly how much of what the company’s AI agents do its monitoring systems are in a position to see. It thought other weaknesses mattered more, the coverage was changing quickly, and it didn’t have direct access to the relevant logs. Had it pressed harder for that access, it expected it could have done more.</p>
+<p>I’m rather glad they told us that, too.</p>
+<p>The <a href="https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence">September 2026 White House accord</a> calls for outside evaluators or auditors to check whether a company’s controls work as intended. An independent committee of its board would receive their reports. If I were on the board I’d want those reports. I’d also want to know whether we’d set out to control the right things.</p>
+<p>There’s a useful distinction in the <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=49">discussion draft of the SAFE AI Act</a> that US Representatives Sara Jacobs, Celeste Maloy and Don Beyer <a href="https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation">released on 2 December 2026</a>.</p>
+<p>The Director of the Center for AI Standards and Innovation (CAISI) would <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=24">assign the full examinations</a>. Under section 401, an accredited verifier could help establish whether a developer was keeping to its safety framework. CAISI would have the final say. Only CAISI could decide whether the framework itself met the federal minimum requirements. That settles who decides. It still leaves us to judge whether the federal requirements are good enough.</p>
+<p>I’m rather taken with <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=50">section 401(d)</a>. However many competent verifiers were available, CAISI would have to do enough examinations itself to remain able to reproduce their work. At a minimum, it would have to conduct a full examination of each covered developer in each covered area of risk every two years.</p>
+<p>How long would I remain competent to tell somebody else how to do a job if I made a practice of getting them to do all of it?</p>
+<p>My telephone call would be a little more complicated under this arrangement.</p>
+<p>To narrow an evaluation method in its safety framework, a developer would need <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=40">the Director’s approval</a>. If the developer redacted a document the law required it to publish, <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=99">section 902</a> would require it to file a complete copy with CAISI. The Director could order publication where the statutory grounds weren’t met.</p>
+<p>Under <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=66">section 501(j)</a>, a developer would have to assess changes in the automation of its research against criteria for a material shift. Having assessed a change and decided it fell short of the test, the developer would have to document that decision.</p>
+<p>If I wanted to find out whether you’d reported every change you should have, I’d want to see some of the ones you decided you needn’t report.</p>
+<p>Under <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=63">section 501(c) and (d)</a>, the developer would report separately on several kinds of research, including safety work. The Director would prescribe what to measure in each. Under <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=67">section 502(b)</a>, the examination team would make its own quarterly assessment of some of the same things, including the developer’s use of computing resources.</p>
+<p>CAISI would compare the two accounts. A marked difference would give it grounds to act. It wouldn’t, by itself, establish that the developer had got the figures wrong.</p>
+<p>That brings me back to page 15. The proposed returns differ from the split METR was asked to check. What interests me is that somebody outside the company would have a duty to compare the two accounts and the authority to pursue a discrepancy.</p>
+</section>
+<section id="how-far-does-the-assurance-travel" class="level2">
+<h2 class="anchored" data-anchor-id="how-far-does-the-assurance-travel">How far does the assurance travel?</h2>
+<p>In <a href="https://www.bbc.co.uk/programmes/w3ct98j0">a December 2026 interview with Shaun Ley on the BBC World Service</a>, Vint Cerf, one of the designers of the internet’s core protocols, suggested that a provider of a risky AI service should first have to show someone what it had done to reduce the risk. He was reluctant to have legislators specify the technical means.</p>
+<p>There’s a small example from my own line of work. The UK changed its emissions trading rules to cover carbon dioxide vented in upstream oil and gas operations. <a href="https://www.ukas.com/wp-content/uploads/2025/04/2025.04.28-Technical-Bulletin-Greenhouse-Gas-Validation-and-Verification-for-UK-ETS-Activity-Group-13.pdf#page=1">The United Kingdom Accreditation Service (UKAS)</a> set out how it would decide which verification bodies were competent to check the figures.</p>
+<p>Suppose your firm was already accredited under the scheme. Would UKAS need to watch you do one of these verifications before extending your accreditation to cover the new work? It was prepared to grant the extension first and watch you work later in the accreditation cycle. I’d be quite happy to leave that question out of the legislation.</p>
+<p>An American example takes us a little further. Under <a href="https://www.fedramp.gov/2026/agencies/use/">FedRAMP</a>, federal agencies can use the same body of evidence about the security of a cloud service. Each agency still has to decide whether it can accept the risks of using the service for the job it has in mind.</p>
+<p>Suppose you use the service to tell applicants which boxes they’ve missed on a form. I propose to use it to decide which applications to turn down. I’d be glad to save the expense of having the same security work done twice. How much of your decision to go ahead can I borrow?</p>
+</section>
+<section id="what-if-the-work-goes-exactly-as-planned" class="level2">
+<h2 class="anchored" data-anchor-id="what-if-the-work-goes-exactly-as-planned">What if the work goes exactly as planned?</h2>
+<p>When I heard Cerf, I wondered who that <em>someone</em> might be. I’ve since been wondering whose risks I’d have to include.</p>
+<p>A buyer and a supplier can go through their agreement line by line without once coming across the name of the person most affected by it.</p>
+<p>Suppose the job I hand over to my assistant is yours.</p>
+<p>I expect I’ll have put a fairly precise figure on the savings in wages by the time I make the case for buying the service.</p>
+<p>When do you get to put your estimate of the consequences on the same piece of paper?</p>
+<p><a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=92">Sections 801 to 805 of the American draft</a> would give someone injured by a frontier model they hadn’t used a way to sue its developer in specified circumstances. One of the conditions, in <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=93">section 802(a)(2)</a>, concerns the conduct that caused the injury. Neither the user nor an intermediary who modified the model can have intended that conduct.</p>
+<p>If the assistant sent your pay details to the wrong person, I could quite truthfully say I never meant it to do that.</p>
+<p>I could hardly say the same about its doing your job. I’ve put the savings in the business case.</p>
+<p>Even if you had no claim against the developer under that provision, you might have a perfectly good question for me. I can hand over the work. I can’t hand over having to answer you for it.</p>
+<p>In <a href="../../notes/delegation-assurance/index.html"><em>Assuring one delegation</em></a>, I argued for arranging in advance who would pay for a remedy, what it would cover and how long it would be available. Where I owe you a replacement ticket, I can make quite a good start on the arithmetic.</p>
+<p>Now suppose a whole field of work is likely to disappear. Or suppose enough firms come to depend on a single supplier that it becomes practically impossible for anybody else to compete. There’s a difference between losing a sale to a better offer and losing the opportunity to make an offer at all.</p>
+<p>I’d like to know what provision the firms expecting to benefit should make while they’re still earning the money. I’d also like to know which losses we could reasonably expect a cheque to put right. If we want to keep a competitive market, there may be things we have to do while we still have one.</p>
+<p>Suppose I could afford to meet every financial claim you could reasonably make on me. How did the money in my account give me the authority to settle the matter on your behalf?</p>
+<p>Where the consequences are serious, spread across an industry and beyond the power of the parties to put right, I think the decision belongs with a public authority answerable to the people who’ll have to live with it.</p>
+<p>If we want to keep a market open, a public authority has to answer for the cost of its own requirements too. An inspection fee that barely registers with an established firm might settle whether a new one ever opens its doors.</p>
+<p><a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=19">Section 103(d)</a> would give labour organizations a place on an advisory committee. That’s one way of hearing from workers when the rules are drawn up. I’m interested in what happens when a deployment up for public approval puts your livelihood on the line.</p>
+<p>Where public approval is required, I think I should have to tell you what I propose to do and what I’m having checked, while there’s still time to change either. You should be able to put your question on the record. Whoever sets the scope should have to include it, explain why it can reasonably be left out, or refer it to someone with the authority to deal with it.</p>
+<p>I’d settle the timetable in advance, too. You’re entitled to an answer in time to challenge it. And if it’s my work you’re holding up, I’d like to know by what date I’m entitled to a decision.</p>
+<p>I can tell you, down to the page number, what became of a question somebody took out of the agreement.</p>
+<p>Where would you look for the one you couldn’t get into it?</p>
+<hr>
+<p>In the companion note, <a href="../../notes/earn-permission/index.html"><em>What Would It Take to Earn Permission to Proceed?</em></a>, I ask what passing a check entitles you to do and what I owe you if I insist that you wait for one. I’ll take up the cost and independence of the inspection in <em>Who Pays the Inspector?</em> on 26 February.</p>
+<p><em>I work with greenhouse-gas reporting and verification as a regulator. I’m writing in a personal capacity, and these views are my own.</em></p>
+<p><em>I’m grateful to the people who make the AI tools I’ve used in the research, testing and drafting behind this site: Alibaba (Qwen), Anthropic, Cohere, DeepSeek, Google, Meta, Mistral, OpenAI and xAI. I’m grateful as well to the people who check their work. This piece discusses Anthropic and OpenAI, and I used tools from both.</em></p>
+<p><em>This commentary draws on public sources only.</em></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://relativelygoodregulation.org/notes/who-decides/</guid>
+  <pubDate>Fri, 01 Jan 2027 04:00:00 GMT</pubDate>
+</item>
 <item>
   <title>When the Safeguards Get in the Way</title>
   <dc:creator>Will Brooke</dc:creator>

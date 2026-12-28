@@ -8,6 +8,9 @@ These notes borrow words from greenhouse-gas verification, audit and law, and us
 
 ## The job and who stands behind it
 
+Relatively Good Regulation (RGR)
+: Rules, and habits, that let people take on consequential work without asking everyone else to carry the risks on faith. See [the statement](/rgr.qmd). "An RGR" is that idea written down for one job. For most jobs the [short form](/use/index.qmd) is enough. The [starter kit](https://github.com/emberwill/rgr-starter-kit) keeps fuller records when more is at stake.
+
 Grant
 : The terms one delegator gives one agent for one bounded job: the trip, the fare cap and the expiry for a booking, say. The grant's record also captures changes along the way, such as waivers and revocation. See [*Assuring one delegation*](/notes/delegation-assurance/index.qmd#the-grant-and-the-rules-it-relies-on) and the [contract template](/contract.qmd).
 
@@ -20,6 +23,9 @@ Job-type protocol
 Answerability and standing
 : Who can be called to account for a delegation, and who is entitled to call them. Handing work to an agent leaves the delegator answerable. Before the job, the question is whether they can actually make good on that: who can hold them to it, and whether anyone can intervene or provide a remedy. From Stephen Darwall and Kennedy Kong; see the [Reading](/reading.qmd#checking-it-and-answering-for-it) page.
 
+Affected person
+: Anyone who has to live with the result without having handed over the job. They can be owed notice, reasons and a remedy even if the agreement never names them. That includes someone whose job an assistant takes over by doing it well. See [*Who Decides What Gets Verified?*](/notes/who-decides/index.qmd#what-if-the-work-goes-exactly-as-planned).
+
 ## Before the job
 
 Validation
@@ -29,7 +35,7 @@ Contained, bounded and consequential
 : Three tiers of grant, set by consequence, reversibility and how much authority is delegated (after Johnny Kao). A contained grant relies on deterministic checks and assurance over shared controls. A bounded grant needs exception review or limited assurance. A consequential grant needs an independent human validator and formal opinions before and after.
 
 Funded recourse
-: Settling before the job who will pay for a remedy, what it covers and how long it lasts. Borrowed from the buffer pools some offset programs keep against reversals. It pays for a remedy without changing who answers for the harm.
+: Settling before the job who will pay for a remedy, what it covers and how long it lasts. Borrowed from the buffer pools some offset programs keep against reversals. It pays for a remedy without changing who answers for the harm. Some losses can't be put right with money, so a fund doesn't settle whether the work should go ahead.
 
 Conservativeness
 : When evidence is uncertain, the uncertainty counts against the party that would benefit: grants are narrowed or held before the job, and claims are left unresolved afterward. Borrowed from greenhouse-gas accounting.
@@ -45,10 +51,19 @@ Warrant
 Near miss
 : An option just outside the grant's hard limits that might still be worth the principal waiving them for, such as a direct flight $18 over the cap. Under the [flight contract's version 0.3](/cases/flight-v03.qmd), the agent must present a near miss when its price premium falls within the value of its advantages.
 
+Hold
+: A decision to stop and wait, because information is missing or the decision belongs to someone else. Here a hold is a promise: someone named owns the unfinished work, and the people waiting know when they'll hear. A hold nobody owns lets a failure look like caution. See [*What Would It Take to Earn Permission to Proceed?*](/notes/earn-permission/index.qmd#a-hold-is-a-promise).
+
 ## After the job
 
 Verification
 : What an independent reviewer can establish afterward, from the records, against the criteria. **In software, "verification" often means a formal proof that code meets its specification.** Here it means what it means in greenhouse-gas and financial assurance: a reviewer who didn't do the work examines the evidence and reaches a conclusion. See [VERIFY-001](/cases/verify-001.qmd).
+
+Scope
+: What a check covered: which model, run or job, for what period, under what conditions and against which rules. Who can narrow it, and whether the people relying on it are told, matters as much as the result. See [*Who Decides What Gets Verified?*](/notes/who-decides/index.qmd#what-can-i-leave-out).
+
+Pass
+: Grounds for presuming that the work complied in the respects examined. It isn't a finding that a system is safe, and it gives whoever passed no special say in writing the test. See [*What Would It Take to Earn Permission to Proceed?*](/notes/earn-permission/index.qmd#what-did-i-pass).
 
 Authorization and fulfillment
 : Two claims a verifier checks together. Authorization: every action fell within the authority in force when it was taken. Fulfillment: every eligible request reached a confirmed outcome or was escalated in time to someone who could act. A gate that refuses everything passes the first and fails the second.

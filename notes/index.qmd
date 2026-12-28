@@ -13,4 +13,4 @@ page-layout: article
 
 These working notes explore the [statement](/rgr.qmd) through jobs small enough to follow from start to finish, right down to which flight an assistant was authorized to book.
 
-Each note is dated and versioned. The [Tests](/cases/index.qmd) page summarizes the small experiments behind the notes. Follow new notes in your [RSS reader](index.xml).
+Each working note is dated and versioned. Commentary is dated, draws on public sources, expresses my own views and has no DOI. The [Tests](/cases/index.qmd) page summarizes the small experiments behind the notes. Follow new notes in your [RSS reader](index.xml).

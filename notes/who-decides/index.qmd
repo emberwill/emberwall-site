@@ -1,0 +1,184 @@
+---
+title: "Who Decides What Gets Verified?"
+subtitle: "Commentary"
+description: "On page 15 of an independent assessment of AI research at Anthropic, there's a short account of a piece of work the assessors didn't finish. Who can shorten an assignment like that, decide how much an omission matters, or choose which measure counts?"
+author: "Will Brooke"
+date: 2027-01-01
+format-links: false
+---
+
+::: {.note-meta}
+Commentary · 1 January 2027 · companion to the working note [*What Would It Take to Earn Permission to Proceed?*](/notes/earn-permission/index.qmd)
+:::
+
+On [page 15](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=15) of an independent assessment of AI research at Anthropic, published in November, there’s a short account of a piece of work the assessors didn’t finish.
+
+I’m rather glad somebody thought to put it in.
+
+How much faster can you develop the next generation of AI models if you put the present one to work on the job? That’s roughly what METR, the outside evaluator, was looking into. Another part of the job was to check how Anthropic divided its computing resources between making its models more capable and making them safer.
+
+Partway through, Anthropic dropped the second question. It wanted to concentrate on assessing risk and said it would come back to the allocation of computing resources later. METR hadn’t reached any substantive conclusions on that question.
+
+If I’d commissioned the study for my own use, I’d expect to be able to ring up and say, “I think we’ll leave that bit for another day.”
+
+Suppose, though, that on the strength of my undertaking to have that bit verified, you’d agreed to let me do something you had good reason to worry about.
+
+Would I have to ring you too?
+
+## What can I leave out?
+
+I’m using [the November 2026 Anthropic assessment](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) to ask what it would take to make such a bargain. I’ve seen no suggestion that anyone made it in this case.
+
+METR went to some trouble to tell us how the arrangement worked. [Neither party paid the other a fee](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=44). Anthropic supplied [laptops and credits](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=46) for using its models. METR decided how to conduct the assessment and what conclusions to draw.
+
+Anthropic had [the last word](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=43) on what non-public information could appear in the published report.
+
+METR did finish its work on the acceleration of research. Anthropic [withheld from publication](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=1) most of the evidence METR considered most informative in reaching its principal conclusions about risk.
+
+METR [agreed](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=51) that Anthropic had confined its redactions to confidential information that might speed up the work of other AI developers. Most of it, METR added, was “very high-level”. It declined to say whether, on balance, the redactions were justified.
+
+On [its own checklist](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=48), METR recorded that it had been unable to publish enough detail for an independent review of the results.
+
+I’d hesitate too, if I thought publishing my findings would speed up the very process I was worried about.
+
+METR published [two](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) [more](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) assessments of Anthropic on 22 December. The second sets out [the terms](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#redactions). Anthropic couldn’t veto publication, or take out a finding because it didn’t care for it. METR could say when something important to its conclusions had been removed. It agreed that everything Anthropic did remove could plausibly help an attacker or give away sensitive intellectual property.
+
+On [27 November 2026](https://committees.parliament.uk/publications/56062/documents/316207/default/), Liam Byrne, who chairs the Business, Innovation, Science and Trade Committee of the British House of Commons, asked Anthropic for the full report. The company [declined on 4 December](https://committees.parliament.uk/publications/56190/documents/316849/default/). Byrne [asked again that day](https://committees.parliament.uk/publications/56191/documents/316863/default/), this time for a copy in confidence.
+
+On [11 December](https://committees.parliament.uk/publications/56429/documents/318002/default/), Anthropic declined again and offered to brief Byrne and the committee clerk privately on the published report and the reasons for withholding the rest.
+
+On [16 December](https://committees.parliament.uk/publications/56434/documents/318019/default/), Byrne proposed a private reading room where the committee could examine the unredacted report under appropriate confidentiality arrangements. He also invited Pip White, Anthropic’s head of UK and Ireland, to come back to give evidence on 2 February 2027. He asked for an answer by 22 December. When I last looked, on 28 December, the committee hadn’t published one.
+
+If I were on the committee, I’d gladly take the briefing. I think I’d get a good deal more out of it if I could spend an afternoon in the reading room first.
+
+There may well be things in the report I shouldn’t see. Who could examine them in confidence and decide, over the company’s objection if necessary, whether I’d been told enough to rely on the result?
+
+## How much difference could it make?
+
+In greenhouse-gas verification, where I work, we have to decide whether an error or omission left in a report could make a difference to someone relying on it. We call that a question of materiality.
+
+Under the [UK emissions trading rules, articles 22 and 23](https://www.legislation.gov.uk/eur/2018/2067/chapter/II), the verifier asks for errors to be corrected. The materiality level is 5 per cent of reported emissions for some installations and 2 per cent for others. The verifier can judge a smaller error material in the circumstances.
+
+Either way, I wouldn’t expect to see the plant’s electricity bills in the newspaper. A document can be indispensable to the verifier and quite properly kept confidential.
+
+As for my telephone call, [ISAE 3000 (Revised), paragraph 29](https://ifacweb.blob.core.windows.net/publicfiles/2025-09/IAASB-2025-Handbook-Volume-4.pdf#page=93), gives the assurance practitioner a say. The practitioner needs a reasonable justification for agreeing to a change and must take account of evidence already obtained.
+
+That’s a rule I’d borrow. I’d add one more. Whoever agreed to let me proceed on the strength of the original undertaking should decide whether the smaller one will still do.
+
+## What sort of work is it?
+
+Dario Amodei, Anthropic’s chief executive, [described an experiment](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) in November 2026. For the first fourteen days after training a model that advances the frontier, Anthropic would refrain from using it for research aimed at improving the capabilities of future models. Once cleared for internal use, it could go to work promptly on safety.
+
+Suppose I ask a team to use the new model to find out why an assistant keeps making the same mistake. I’d quite like the answer for a safety evaluation. I’d also like to give it to the people training the next model.
+
+It’s day eight. May they start?
+
+Amodei acknowledges the difficulty in a footnote. An evaluator could help. I wonder what happens at nine that morning if the evaluator and the research director disagree. Amodei’s legislative proposals would give government considerable power to stop work. My question concerns the voluntary experiment.
+
+This is one reason I like [Dewi Erwan’s suggestion](https://blog.dewierwan.com/p/pacing) that companies rehearse a pause in public. I’d put a disputed job into the rehearsal and time how long it takes to get a ruling. I’d count the cost of holding up safety work that should have gone ahead.
+
+## Which model would you hold up?
+
+[Jakub Pachocki at OpenAI](https://openai.com/index/perplexity-and-intelligence/) proposed using perplexity, a measure of how well a model predicts what comes next, along with other measurements, to help set limits on the pace of development. He pointed out that a model can get much better at reasoning without improving that score. He published figures for the related measure, pretraining loss, on a fixed sample of OpenAI’s own code.
+
+[Jared Kaplan at Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) pointed out that, on the figures available, a limit based on pretraining loss alone would have stopped OpenAI’s GPT-4.5 before its o3. On Anthropic’s broader measure of capability, o3 was the more capable model. OpenAI’s results and Anthropic’s could both be right.
+
+If I hire you to check the arithmetic, how much closer does that get us to agreeing which result should count?
+
+## Who can change the question?
+
+Who can shorten the assignment? Who decides how much an omission matters, how to classify the work and which measure counts? I can tell you I’ve engaged an independent evaluator without answering any of those questions.
+
+[OpenAI said in November](https://openai.com/index/our-first-phase-of-embedded-assessments/) that its first alignment assessment with METR would cover one training run, less than METR had proposed. [Anthropic agreed to more](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) than METR had proposed, and METR chose to stick to its proposal. What does “We brought in METR” tell me?
+
+In its other December assessment of Anthropic, METR did [the shortening](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#scope) itself. It decided against a thorough look at monitor coverage, which is roughly how much of what the company’s AI agents do its monitoring systems are in a position to see. It thought other weaknesses mattered more, the coverage was changing quickly, and it didn’t have direct access to the relevant logs. Had it pressed harder for that access, it expected it could have done more.
+
+I’m rather glad they told us that, too.
+
+The [September 2026 White House accord](https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence) calls for outside evaluators or auditors to check whether a company’s controls work as intended. An independent committee of its board would receive their reports. If I were on the board I’d want those reports. I’d also want to know whether we’d set out to control the right things.
+
+There’s a useful distinction in the [discussion draft of the SAFE AI Act](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=49) that US Representatives Sara Jacobs, Celeste Maloy and Don Beyer [released on 2 December 2026](https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation).
+
+The Director of the Center for AI Standards and Innovation (CAISI) would [assign the full examinations](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=24). Under section 401, an accredited verifier could help establish whether a developer was keeping to its safety framework. CAISI would have the final say. Only CAISI could decide whether the framework itself met the federal minimum requirements. That settles who decides. It still leaves us to judge whether the federal requirements are good enough.
+
+I’m rather taken with [section 401(d)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=50). However many competent verifiers were available, CAISI would have to do enough examinations itself to remain able to reproduce their work. At a minimum, it would have to conduct a full examination of each covered developer in each covered area of risk every two years.
+
+How long would I remain competent to tell somebody else how to do a job if I made a practice of getting them to do all of it?
+
+My telephone call would be a little more complicated under this arrangement.
+
+To narrow an evaluation method in its safety framework, a developer would need [the Director’s approval](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=40). If the developer redacted a document the law required it to publish, [section 902](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=99) would require it to file a complete copy with CAISI. The Director could order publication where the statutory grounds weren’t met.
+
+Under [section 501(j)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=66), a developer would have to assess changes in the automation of its research against criteria for a material shift. Having assessed a change and decided it fell short of the test, the developer would have to document that decision.
+
+If I wanted to find out whether you’d reported every change you should have, I’d want to see some of the ones you decided you needn’t report.
+
+Under [section 501(c) and (d)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=63), the developer would report separately on several kinds of research, including safety work. The Director would prescribe what to measure in each. Under [section 502(b)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=67), the examination team would make its own quarterly assessment of some of the same things, including the developer’s use of computing resources.
+
+CAISI would compare the two accounts. A marked difference would give it grounds to act. It wouldn’t, by itself, establish that the developer had got the figures wrong.
+
+That brings me back to page 15. The proposed returns differ from the split METR was asked to check. What interests me is that somebody outside the company would have a duty to compare the two accounts and the authority to pursue a discrepancy.
+
+## How far does the assurance travel?
+
+In [a December 2026 interview with Shaun Ley on the BBC World Service](https://www.bbc.co.uk/programmes/w3ct98j0), Vint Cerf, one of the designers of the internet’s core protocols, suggested that a provider of a risky AI service should first have to show someone what it had done to reduce the risk. He was reluctant to have legislators specify the technical means.
+
+There’s a small example from my own line of work. The UK changed its emissions trading rules to cover carbon dioxide vented in upstream oil and gas operations. [The United Kingdom Accreditation Service (UKAS)](https://www.ukas.com/wp-content/uploads/2025/04/2025.04.28-Technical-Bulletin-Greenhouse-Gas-Validation-and-Verification-for-UK-ETS-Activity-Group-13.pdf#page=1) set out how it would decide which verification bodies were competent to check the figures.
+
+Suppose your firm was already accredited under the scheme. Would UKAS need to watch you do one of these verifications before extending your accreditation to cover the new work? It was prepared to grant the extension first and watch you work later in the accreditation cycle. I’d be quite happy to leave that question out of the legislation.
+
+An American example takes us a little further. Under [FedRAMP](https://www.fedramp.gov/2026/agencies/use/), federal agencies can use the same body of evidence about the security of a cloud service. Each agency still has to decide whether it can accept the risks of using the service for the job it has in mind.
+
+Suppose you use the service to tell applicants which boxes they’ve missed on a form. I propose to use it to decide which applications to turn down. I’d be glad to save the expense of having the same security work done twice. How much of your decision to go ahead can I borrow?
+
+## What if the work goes exactly as planned?
+
+When I heard Cerf, I wondered who that *someone* might be. I’ve since been wondering whose risks I’d have to include.
+
+A buyer and a supplier can go through their agreement line by line without once coming across the name of the person most affected by it.
+
+Suppose the job I hand over to my assistant is yours.
+
+I expect I’ll have put a fairly precise figure on the savings in wages by the time I make the case for buying the service.
+
+When do you get to put your estimate of the consequences on the same piece of paper?
+
+[Sections 801 to 805 of the American draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=92) would give someone injured by a frontier model they hadn’t used a way to sue its developer in specified circumstances. One of the conditions, in [section 802(a)(2)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=93), concerns the conduct that caused the injury. Neither the user nor an intermediary who modified the model can have intended that conduct.
+
+If the assistant sent your pay details to the wrong person, I could quite truthfully say I never meant it to do that.
+
+I could hardly say the same about its doing your job. I’ve put the savings in the business case.
+
+Even if you had no claim against the developer under that provision, you might have a perfectly good question for me. I can hand over the work. I can’t hand over having to answer you for it.
+
+In [*Assuring one delegation*](/notes/delegation-assurance/index.qmd), I argued for arranging in advance who would pay for a remedy, what it would cover and how long it would be available. Where I owe you a replacement ticket, I can make quite a good start on the arithmetic.
+
+Now suppose a whole field of work is likely to disappear. Or suppose enough firms come to depend on a single supplier that it becomes practically impossible for anybody else to compete. There’s a difference between losing a sale to a better offer and losing the opportunity to make an offer at all.
+
+I’d like to know what provision the firms expecting to benefit should make while they’re still earning the money. I’d also like to know which losses we could reasonably expect a cheque to put right. If we want to keep a competitive market, there may be things we have to do while we still have one.
+
+Suppose I could afford to meet every financial claim you could reasonably make on me. How did the money in my account give me the authority to settle the matter on your behalf?
+
+Where the consequences are serious, spread across an industry and beyond the power of the parties to put right, I think the decision belongs with a public authority answerable to the people who’ll have to live with it.
+
+If we want to keep a market open, a public authority has to answer for the cost of its own requirements too. An inspection fee that barely registers with an established firm might settle whether a new one ever opens its doors.
+
+[Section 103(d)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=19) would give labour organizations a place on an advisory committee. That’s one way of hearing from workers when the rules are drawn up. I’m interested in what happens when a deployment up for public approval puts your livelihood on the line.
+
+Where public approval is required, I think I should have to tell you what I propose to do and what I’m having checked, while there’s still time to change either. You should be able to put your question on the record. Whoever sets the scope should have to include it, explain why it can reasonably be left out, or refer it to someone with the authority to deal with it.
+
+I’d settle the timetable in advance, too. You’re entitled to an answer in time to challenge it. And if it’s my work you’re holding up, I’d like to know by what date I’m entitled to a decision.
+
+I can tell you, down to the page number, what became of a question somebody took out of the agreement.
+
+Where would you look for the one you couldn’t get into it?
+
+---
+
+In the companion note, [*What Would It Take to Earn Permission to Proceed?*](/notes/earn-permission/index.qmd), I ask what passing a check entitles you to do and what I owe you if I insist that you wait for one. I’ll take up the cost and independence of the inspection in *Who Pays the Inspector?* on 26 February.
+
+*I work with greenhouse-gas reporting and verification as a regulator. I’m writing in a personal capacity, and these views are my own.*
+
+*I’m grateful to the people who make the AI tools I’ve used in the research, testing and drafting behind this site: Alibaba (Qwen), Anthropic, Cohere, DeepSeek, Google, Meta, Mistral, OpenAI and xAI. I’m grateful as well to the people who check their work. This piece discusses Anthropic and OpenAI, and I used tools from both.*
+
+*This commentary draws on public sources only.*

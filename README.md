@@ -15,6 +15,8 @@ Source for [relativelygoodregulation.org](https://relativelygoodregulation.org),
 | `rgr.qmd` | Relatively Good Regulation: the core statement (working draft) |
 | `try/index.qmd` | Try it exercises |
 | `notes/index.qmd` | Working notes, newest first. Generates the notes feed at `/notes/index.xml` |
+| `notes/earn-permission/index.qmd` | The working note "What Would It Take to Earn Permission to Proceed?" (web page and PDF) |
+| `notes/who-decides/index.qmd` | The commentary "Who Decides What Gets Verified?" (web page, no DOI) |
 | `notes/delegation-assurance/index.qmd` | The working note "Assuring one delegation" (web page and PDF) |
 | `notes/which-saturday/index.qmd` | The working note "Two Ways to Book the Wrong Room" (web page and PDF) |
 | `cases/index.qmd` | Tests: the small experiments behind the note |
