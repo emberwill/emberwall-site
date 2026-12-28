@@ -219,7 +219,7 @@ body.quarto-light {color-scheme:light}
   .navbar .quarto-navbar-tools {grid-column:2}
   .navbar #quarto-search {grid-column:3}
   .navbar .navbar-container:before {content:"";grid-column:1/-1;grid-row:2;border-top:1px solid var(--fine);align-self:start}
-  main li > a:only-child,main p > a:only-child,footer a {display:inline-block;min-height:44px;padding-block:8px}
+  main li > a:only-child,main :is(.standalone-link,.note-pdf,.doi) > a,main p > a.btn,main p > a[href="#related-work"]:only-child,footer a {display:inline-block;min-height:44px;padding-block:8px}
 }
 
 body:not(.rgr) {font-size:1.125rem; }

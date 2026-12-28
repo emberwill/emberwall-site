@@ -215,7 +215,7 @@ For each I’d count the problems resolved in time, the harm left unrepaired and
 
 If the second arrangement does as well for less, I’ll recommend the second. If the third wins, I’ll still want to know whether another pair of eyes on my own staff would have done as well.
 
-VERIFY-001, a first test of handing a file to outside readers, will tell me a little about what it takes to get a reviewer as far as the record. The round closed on 10 December 2026 with three responses. I published the answer key a day late, unchanged. My account so far, still to be checked against the files, is that one reader completed the exercise and found a real gap. Two stopped partway, after about 30 and 20 minutes. The figures are preliminary until the 8 January write-up.
+VERIFY-001, a first test of handing a file to outside readers, will tell me a little about what it takes to get a reviewer as far as the record. The round closed on 10 December 2026 with three responses. I published the answer key a day late, unchanged. My account so far, still to be checked against the files, is that one reader completed the exercise and found a real gap. Two stopped partway, after about 30 and 20 minutes. The figures are preliminary until I’ve written it up.
 
 I’ll count the two who stopped against the exercise. I don’t see how I could count them against the readers’ judgment.
 
@@ -245,11 +245,11 @@ I don’t have a way of making inspection cheap. I can undertake to put the cost
 
 ## 8. What comes next
 
-After the VERIFY-001 write-up on 8 January, I’ll take up what I’ve been calling the *ratchet* later in the month. How often can we turn the ruling on today’s dispute into a rule that saves us the same work tomorrow?
+After the VERIFY-001 write-up, I’ll take up what I’ve been calling the *ratchet*. How often can we turn the ruling on today’s dispute into a rule that saves us the same work tomorrow?
 
-*Who Pays the Inspector?* will follow on 26 February. I’ll look at the bargain we make with the person paying for the work, how to keep the reviewer independent, and what competence I’d want established for each kind of inspection. In [carbon verification](https://verra.org/validation-verification/), I can ask what work a body is accredited to do. I’d want separate answers for biological risks, cybersecurity, autonomous action and the acceleration of AI research.
+In *Who Pays the Inspector?* I’ll look at the bargain we make with the person paying for the work, how to keep the reviewer independent, and what competence I’d want established for each kind of inspection. In [carbon verification](https://verra.org/validation-verification/), I can ask what work a body is accredited to do. I’d want separate answers for biological risks, cybersecurity, autonomous action and the acceleration of AI research.
 
-Study 1, later this winter, will take up a question about warrants. Does giving a reviewer the assistant’s stated reason for an action help them decide whether it was justified?
+Study 1 will take up a question about warrants. Does giving a reviewer the assistant’s stated reason for an action help them decide whether it was justified?
 
 If you know of a cheaper arrangement that would do as much for the buyer and for the person affected, [I’d be glad to hear about it](mailto:will@relativelygoodregulation.org). That’s the result that would change this programme most.
 

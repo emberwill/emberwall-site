@@ -10,7 +10,7 @@ These are small experiments with AI agents working under explicit limits. Each a
 
 *Can someone who didn't build the system work out what the evidence supports, in about 20 minutes?*
 
-The round closed on 10 December 2026 with three responses, and the answer key is now published. A write-up is planned for 8 January 2027. [Details, the packet and the key](verify-001.qmd).
+The round closed on 10 December 2026 with three responses, and the answer key is now published. A write-up will follow. [Details, the packet and the key](verify-001.qmd).
 
 ## Repair café · REPAIR-001
 

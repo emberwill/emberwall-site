@@ -9,7 +9,7 @@ These notes borrow words from greenhouse-gas verification, audit and law, and us
 ## The job and who stands behind it
 
 Relatively Good Regulation (RGR)
-: Rules, and habits, that let people take on consequential work without asking everyone else to carry the risks on faith. See [the statement](/rgr.qmd). "An RGR" is that idea written down for one job. For most jobs the [short form](/use/index.qmd) is enough. The [starter kit](https://github.com/emberwill/rgr-starter-kit) keeps fuller records when more is at stake.
+: Rules, and habits, that let people take on consequential work without asking everyone else to carry the risks on faith. See [the statement](/rgr.qmd). "An RGR" is that idea written down for one job. For most jobs the [short form](/short-form.qmd) is enough. The [starter kit](https://github.com/emberwill/rgr-starter-kit) keeps fuller records when more is at stake.
 
 Grant
 : The terms one delegator gives one agent for one bounded job: the trip, the fare cap and the expiry for a booking, say. The grant's record also captures changes along the way, such as waivers and revocation. See [*Assuring one delegation*](/notes/delegation-assurance/index.qmd#the-grant-and-the-rules-it-relies-on) and the [contract template](/contract.qmd).
