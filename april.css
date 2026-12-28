@@ -77,7 +77,13 @@ body.rgr main > * {min-width:0}
 /* Contents and article pages */
 .rgr.directory {--limit:46rem}
 .rgr .catalogue {padding-bottom:.5rem}
-.rgr.directory h1,.rgr.form-page h1 {font-size:clamp(2.5rem,5.75vw,3.5rem);margin:2.2rem 0 1.9rem}
+.rgr.directory h1,.rgr.form-page h1 {margin:2.2rem 0 1.9rem}
+.rgr.directory h1,.rgr.form-page h1,.watch main > h1,.jobs #app h1 {
+  font:400 clamp(2.5rem,5.75vw,3.5rem)/1.12 Fraunces,Georgia,serif;
+  color:var(--ink);
+  letter-spacing:-.02em;
+}
+.film-credit {margin-top:1.5rem;color:var(--dim)}
 .rgr .catalogue section {display:grid;grid-template-columns:31% 1fr;border-top:1px solid var(--fine);padding:1rem 0}
 .rgr .catalogue h2 {padding-top:.875rem}
 .rgr .catalogue ul {list-style:none;padding:0}
@@ -226,6 +232,18 @@ body.rgr .catalogue a {text-decoration:none}
 
 footer.footer .nav-footer {color:var(--dim);border-top:1px solid var(--fine);font:400 .875rem/1.5 Inter,sans-serif}
 footer.footer .nav-footer a {color:var(--ink)}
+body.rgr footer.footer .nav-footer {
+  width:min(89.68vw,var(--limit));
+  margin-inline:auto;
+  padding-inline:0;
+  gap:.5rem 1rem;
+}
+body.rgr .nav-footer > div {flex:0 1 auto;min-height:0}
+@media(max-width:767.98px) {
+  footer.footer .nav-footer {flex-direction:column;align-items:center;gap:0;padding-block:.75rem}
+  footer.footer .nav-footer > div {flex:0 0 auto;margin:0;min-height:0;text-align:center;order:initial}
+  body.rgr footer.footer .nav-footer {gap:0}
+}
 body .navbar-brand {min-height:44px;display:flex;flex-direction:column;justify-content:center}
 body .navbar .nav-link {color:var(--ink)}
 body .navbar .nav-link:is(:hover,:focus-visible,.active) {color:var(--accent)}

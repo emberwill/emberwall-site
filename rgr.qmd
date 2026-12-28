@@ -1,5 +1,5 @@
 ---
-pagetitle: "The statement | Relatively Good Regulation"
+pagetitle: "The statement"
 description: "Three questions about permission, advance warning and who has undertaken to get us ready."
 pageclass: statement
 statement: true
