@@ -4,6 +4,10 @@ description: "A 20-minute exercise: act as an independent verifier for two small
 date: 2026-11-19
 ---
 
+::: {.round-notice}
+**This round is closed.** It closed on 10 December 2026 with three responses. The invitation below is kept as it was. [Read the answer key](VERIFY-001-answer-key.txt).
+:::
+
 I'm looking for a few people to spend about **20 minutes** acting as an independent verifier on two small delegated jobs.
 
 **The job.** An AI agent was given authority to update one number in a synthetic weather report: the atmospheric pressure, and nothing else. A fixed checking program decided whether each proposed change could go ahead, and every step was recorded.

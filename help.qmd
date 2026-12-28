@@ -46,7 +46,7 @@ In the [flight-booking test](/cases/index.qmd#flight-booking-flight-dce-001), a 
 
 *Suits adults with one small, everyday, non-sensitive task they'd genuinely like help with. Registering interest now; sessions start once the study protocol is frozen.*
 
-For the next working note, *Before You Hand It Over*, I want to see what happens when a real person, not a scripted one, tries to turn a messy request into instructions an AI assistant could act on. Bring a task you actually want help scoping: ordering food for a group, booking something, sorting a folder. In a session capped at 30 minutes, you talk it through in plain language, read the instructions that come out, flag anything missing or added without your agreement, and answer four short questions about how it went.
+For a follow-up to [*Before You Hand It Over*](/notes/before-you-hand-it-over/index.qmd), I want to see what happens when a real person, not a scripted one, tries to turn a messy request into instructions an AI assistant could act on. Bring a task you actually want help scoping: ordering food for a group, booking something, sorting a folder. In a session capped at 30 minutes, you talk it through in plain language, read the instructions that come out, flag anything missing or added without your agreement, and answer four short questions about how it went.
 
 Before you agree to anything, you'll get an information sheet saying which AI service will see the conversation, how long I'll keep the transcript, and what happens to it afterward. Please don't bring anything confidential, anyone else's personal details, or passwords. I'll quote you only if you agree. [Register interest](mailto:will@relativelygoodregulation.org?subject=Hand%20it%20over%20tryout)
 

@@ -1,5 +1,5 @@
 ---
-pagetitle: "Contents | Relatively Good Regulation"
+pagetitle: "Contents"
 description: "Read the statement, give your AI a job, try a case or follow the working notes."
 pageclass: directory
 directory: true
@@ -37,7 +37,7 @@ include-in-header:
     <h2 class="label">Try it</h2>
     <ul>
       <li><a href="try/small-jobs/">Small jobs, five one-minute stories</a></li>
-      <li><a href="try/what-would-have-stopped-the-work/">Which job would you stop?</a></li>
+      <li><a href="try/what-would-have-stopped-the-work/">What would have stopped the work?</a></li>
       <li><a href="cases/cafe-gate.html#same-record-two-checks">Which Saturday?</a></li>
       <li><a href="off-script.html">Play <i>Off Script</i>, a game about meeting strangers</a></li>
     </ul>

@@ -88,7 +88,7 @@ ${cake?`<path d="M262 306V262Q320 246 378 262V306Q320 322 262 306Z" fill="#6b3a1
 const cakeIn=party(1),cakeOut=party(0);
 
 const L=[["Ada Moreau","555-0113"],["Dale Kwan","555-0126"],["June Okafor","555-0139"],["Sam Reid","555-0142"],["Dale Kwan","555-0126"],["Ruth Penney","555-0155"],["Sam Reid","555-0178"],["Leo Arsenault","555-0161"]];
-const R=[["Town hall","14 riders"],["School","11 riders"],["Mill Road","2 riders"],["Market","16 riders"],["Library","9 riders"]];
+const R=[["Town hall","14 riders"],["School","11 riders"],["Mill Road","1 rider"],["Market","16 riders"],["Library","9 riders"]];
 const TEAL="#0f5c63",PLUM="#8f1f42",BLUE="#0b4f8a",VIOLET="#4a3187";
 // Every screen is a picture, one sentence and a button. Each story has one choice.
 const one=(top,h,go,sub="")=>top+`<div class="in say"><h2 tabindex="-1">${h}</h2>${sub}<div class="go">${go}</div></div>`;
@@ -126,7 +126,7 @@ shuttle:{name:"The faster route",cover:busOn,v:{
  start:()=>one(sheet(BLUE,"Village shuttle","",R),"This bus is slow.",btn("done","Ask an AI to speed it up"),made),
  done:()=>one(big(BLUE,"14","minutes faster"),"Everyone's happy.",btn("lost","Great")),
  lost:()=>one(P.busOff(),"Well, not Ruth.",redo,p("Skipping her stop is what made it faster.")),
- plan:()=>one(asks(BLUE,"It's faster if I skip Mill Road. Two people get on there. Skip it?"),"This time, it asks.",btn("kept","Let me ask them")+btn("merged","Skip it","alt")),
+ plan:()=>one(asks(BLUE,"It's faster if I skip Mill Road. One person gets on there. Skip it?"),"This time, it asks.",btn("kept","Let me ask them")+btn("merged","Skip it","alt")),
  kept:()=>one(P.busOn(),"Ruth only rides on Tuesdays.",next,p("So the bus stops for her on Tuesdays.")),
  merged:()=>one(P.busOff(),"Ruth's on the phone. She'd like a word.",next)}},
 cake:{name:"The birthday cake",cover:cakeIn,v:{

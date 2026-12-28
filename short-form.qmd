@@ -1,5 +1,5 @@
 ---
-pagetitle: "The short form | Relatively Good Regulation"
+pagetitle: "The short form"
 description: "A short form for an AI agent to fill in before it acts. Copy it into your instructions."
 pageclass: form-page
 body-classes: "rgr form-page"

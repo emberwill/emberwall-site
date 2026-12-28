@@ -5,7 +5,7 @@ author: "Will Brooke"
 date: 2026-11-21
 date-modified: 2026-12-04
 version: "0.3"
-description: "When an email about an upcoming booked session arrives four days late, an AI calendar assistant has to reconstruct what was booked and when. This working note tests whether requiring a check before saving keeps the assistant from changing the wrong event."
+description: "When an email about an upcoming booked session reaches an AI calendar assistant four days after it was sent, the assistant has to reconstruct what was booked and when. This working note tests whether requiring a check before saving keeps the assistant from changing the wrong event."
 format-links: false
 format:
   html: default

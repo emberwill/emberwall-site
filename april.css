@@ -95,6 +95,21 @@ body.rgr main > * {min-width:0}
 }
 .rgr .statement-head p {font:400 .9rem/1.5 var(--sans);color:var(--dim)}
 .rgr.statement main {padding-bottom:2.2rem}
+.rgr .statement-links {
+  margin-top:2rem;
+  padding-top:1rem;
+  border-top:1px solid var(--fine);
+  color:var(--dim);
+  font:400 1rem/1.5 var(--sans);
+}
+.round-notice {
+  margin-bottom:1.5rem;
+  padding:.85rem 1rem;
+  border-left:3px solid var(--accent);
+  background:var(--form-bg);
+  font:400 1rem/1.55 Inter,system-ui,sans-serif;
+}
+.round-notice p {margin:0}
 .rgr.statement main h2 {font-size:clamp(1.625rem,3.55vw,2.25rem);line-height:1.2;margin-bottom:1.6rem;scroll-margin-top:2rem}
 .rgr.statement main h2:not(:first-of-type) {border-top:1px solid var(--fine);margin-top:2.5rem;padding-top:2.5rem}
 .rgr.statement main>p,.rgr .turn,.rgr.form-page main>p {margin:1.05rem 0}
