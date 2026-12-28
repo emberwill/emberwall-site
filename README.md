@@ -6,7 +6,11 @@ Source for [relativelygoodregulation.org](https://relativelygoodregulation.org),
 
 | Path | Page |
 |---|---|
-| `index.qmd` | Home: the short form agents fill in, and links to the rest |
+| `index.qmd` | Cover |
+| `contents.qmd` | Contents |
+| `short-form.qmd` | The short form |
+| `try/small-jobs/index.qmd` | Small jobs |
+| `watch/index.qmd` | Watch |
 | `use/index.qmd` | Use it: why bother with the short form, when to skip it, and what to add |
 | `rgr.qmd` | Relatively Good Regulation: the core statement (working draft) |
 | `try/index.qmd` | Try it exercises |
@@ -26,6 +30,8 @@ Source for [relativelygoodregulation.org](https://relativelygoodregulation.org),
 | `about.qmd` | About and contact |
 | `404.qmd` | Page-not-found page |
 | `_quarto.yml` | Site settings and navigation |
+| `_latest.md` | Latest cover note. Update the single entry on Friday. |
+| `april.css`, `stories.css` | April pages, navigation and Small jobs |
 | `theme.scss` | Fonts and layout shared by both modes |
 | `theme-light.scss`, `theme-dark.scss` | Colours for light and dark mode |
 | `pdf-links.lua` | Turns links between pages into full web addresses in the PDF |

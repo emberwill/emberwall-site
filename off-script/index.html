@@ -5,22 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Off Script</title>
 <meta name="offscript-api" content="https://off-script-production.up.railway.app">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../april.css">
 <style>
 :root{
-  --paper:#f5f1e8; --ink:#24211d; --muted:#7a736a; --rule:#dcd3c4; --accent:#8a5530;
-  --you:#35586b; --panel:#fbf8f1; --danger:#9b2c2c; --shade:rgba(30,25,20,.28);
-  --serif:"Literata", Georgia, "Times New Roman", serif;
-  --mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --paper:#fbf9f4; --ink:#112d34; --muted:#425d60; --rule:#adbab6; --accent:#ac3918;
+  --you:#ac3918; --panel:#eff2ed; --danger:#9b2c2c; --shade:rgba(30,25,20,.28);
+  --serif:Lora, Georgia, serif;
+  --mono:Inter, system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){ --paper:#16161a; --ink:#e6e0d4; --muted:#9a9388; --rule:#34322e; --accent:#d4a373;
-         --you:#9fc0d4; --panel:#1d1d22; --danger:#e48a8a; --shade:rgba(0,0,0,.55); }
+  :root:not([data-theme="light"]){ --paper:#11242a; --ink:#f4efe4; --muted:#a9bab9; --rule:#3b5157; --accent:#f2936a;
+         --you:#f2936a; --panel:#1a323a; --danger:#e48a8a; --shade:rgba(0,0,0,.55); }
 }
-:root[data-theme="dark"]{ --paper:#16161a; --ink:#e6e0d4; --muted:#9a9388; --rule:#34322e; --accent:#d4a373;
-         --you:#9fc0d4; --panel:#1d1d22; --danger:#e48a8a; --shade:rgba(0,0,0,.55); }
+:root[data-theme="dark"]{ --paper:#11242a; --ink:#f4efe4; --muted:#a9bab9; --rule:#3b5157; --accent:#f2936a;
+         --you:#f2936a; --panel:#1a323a; --danger:#e48a8a; --shade:rgba(0,0,0,.55); }
 html{color-scheme:light}
 :root[data-theme="dark"]{color-scheme:dark}
 .theme-toggle{display:flex;align-items:center;gap:7px;background:none;border:0;padding:4px 6px;cursor:pointer;color:var(--muted)}
@@ -119,9 +117,50 @@ main{flex:1;width:100%;max-width:700px;margin:0 auto;padding:28px 22px 160px}
 .lg{margin:.2em 0 1em}
 .lg p{margin:.3em 0}
 .lg .q{font-style:italic;color:var(--accent)}
+h1,h2,h3 {font-family:Fraunces, Georgia, serif}
+@media(max-width:520px){
+  header {flex-wrap:wrap;gap:4px;padding:8px 12px}
+  header nav {width:100%;justify-content:space-between;gap:4px}
+  header button {min-height:44px}
+  main {min-width:0;overflow-wrap:anywhere}
+}
+.site-links {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:0 1.2rem;
+  padding:6px 5%;
+  background:var(--paper);
+  border-bottom:1px solid var(--rule);
+  font:700 1rem/1.4 Inter,sans-serif;
+}
+.site-links a {display:flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none}
+.site-links a:first-child {font:700 1.45rem/1.1 Fraunces,serif;letter-spacing:-.033em;margin-right:auto}
+.site-links a:hover {color:var(--accent)}
+.site-links form {display:flex;align-items:center;gap:.5rem}
+.site-links input {background:var(--panel);width:9rem;min-width:0;padding:5px;border:1px solid var(--rule)}
+.site-links button {background:none;border:none;min-height:44px;color:var(--accent);cursor:pointer}
+@media(max-width:1100px){
+  .site-links {justify-content:space-between;gap:0;font-size:clamp(12px,3.7vw,16px)}
+  .site-links a:first-child,.site-links form {flex-basis:100%}
+  .site-links input {flex:1}
+  .site-links a:first-child {font-size:clamp(1.1rem,6vw,1.6rem)}
+}
 </style>
 </head>
 <body>
+<nav class="site-links" aria-label="Site">
+  <a href="../index.html">Relatively Good Regulation</a>
+  <a href="../short-form.html">Short form</a>
+  <a href="../notes/">Notes</a>
+  <a href="../about.html">About</a>
+  <a href="../contents.html">Contents</a>
+  <form role="search" action="../contents.html">
+    <input name="q" type="search" aria-label="Search the site" required>
+    <input type="hidden" name="show-results" value="1">
+    <button type="submit">Search</button>
+  </form>
+</nav>
 <header>
   <h1>Off Script<span id="vol"></span></h1>
   <nav>

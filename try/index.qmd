@@ -3,5 +3,6 @@ title: "Try it"
 toc: false
 ---
 
+- [Small jobs, five one-minute stories](small-jobs/index.qmd)
 - [What would have stopped the work?](what-would-have-stopped-the-work/index.qmd) Two jobs, one log, two minutes. Which would you stop?
 - [Which Saturday?](/cases/cafe-gate.qmd#same-record-two-checks) An email says “your next session.” Drag the slider and see when the check stops the edit.

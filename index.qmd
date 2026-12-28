@@ -1,47 +1,63 @@
 ---
-title: "Relatively Good Regulation"
-subtitle: "What we owe one another in a world with AI"
+pagetitle: "Relatively Good Regulation"
+description: "What we owe one another in a world with AI. A statement by Will Brooke, a short form for your AI and a two-minute case."
+pageclass: cover
+cover: true
+body-classes: "rgr cover"
 toc: false
-page-layout: article
-code-copy: true
-code-overflow: wrap
+page-layout: full
+anchor-sections: false
+section-divs: false
+include-in-header:
+  text: |
+    <link rel="alternate" type="application/rss+xml" title="Working notes" href="notes/index.xml">
+    <link rel="canonical" href="https://relativelygoodregulation.org/">
+image: assets/chair-1448.jpg
 ---
 
-::: {.home-question}
-What makes it reasonable to let work go ahead when other people will have to live with the consequences?
-:::
+```{=html}
+<section class="lead" aria-labelledby="question">
+  <div class="opening">
+    <p class="label">By Will Brooke</p>
+    <h1 id="question">Who could lose out, <em>even if this works?</em></h1>
+  </div>
+  <picture>
+    <source type="image/webp" srcset="assets/chair-800.webp 800w, assets/chair-1448.webp 1448w" sizes="(max-width: 864px) 90vw, min(46vw, 562px)">
+    <img class="chair" src="assets/chair-800.jpg" srcset="assets/chair-800.jpg 800w, assets/chair-1448.jpg 1448w" sizes="(max-width: 864px) 90vw, min(46vw, 562px)" width="1448" height="1086"
+       fetchpriority="high" alt="An airliner climbs beyond the terminal windows. A headset lies beside an empty orange chair.">
+  </picture>
+  <div class="scene">
+    <p>Suppose an airline puts an AI to work <br class="story-break">taking bookings. It gets yours exactly right.</p>
+    <p>Last summer your sister took bookings there. <br class="story-break">It helped pay her rent at university.</p>
+    <p>She told you to apply in April.</p>
+    <p>It’s April. There’s no posting.</p>
+    <a class="action" href="rgr.html">Read the statement</a>
+  </div>
+</section>
 
-Paste this above your request, or into your AI agent's instructions. The agent should show you its plan and wait for your yes. It can still act without waiting.
+<div class="paths">
+  <section aria-labelledby="short">
+    <p class="label">For your next job</p>
+    <!-- Legacy line links to the form now lead to its new address. -->
+    <span id="cb1"></span>
+    <span id="cb1-1"></span><span id="cb1-2"></span><span id="cb1-3"></span><span id="cb1-4"></span><span id="cb1-5"></span><span id="cb1-6"></span><span id="cb1-7"></span><span id="cb1-8"></span><span id="cb1-9"></span><span id="cb1-10"></span><span id="cb1-11"></span><span id="cb1-12"></span><span id="cb1-13"></span><span id="cb1-14"></span><span id="cb1-15"></span><span id="cb1-16"></span><span id="cb1-17"></span><span id="cb1-18"></span>
+    <h2 id="short">The short form</h2>
+    <p>The question at the top of this page comes from a form you can give your AI. It asks the agent to wait for your yes. An agent can still ignore it.</p>
+    <div class="actions">
+      <a href="short-form.html">Get the short form</a>
+      <a class="quiet" href="use/#when-should-i-skip-it">When to skip it</a>
+    </div>
+  </section>
+  <section aria-labelledby="try">
+    <p class="label">A two-minute case</p>
+    <h2 id="try">Which job would you stop?</h2>
+    <p>You’ve got two jobs and one log. See what you can tell from the record and what you’d still need to ask.</p>
+    <div class="actions">
+      <a href="try/what-would-have-stopped-the-work/">Try the case</a>
+    </div>
+  </section>
+</div>
 
-```{.default}
-RGR: use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes: say "I assumed ___" and carry on.
-
-Before
-I'm about to:
-Not touching:
-You didn't say, so I'm assuming:
-I can't check:
-Who could lose out, even if this works:
-Can it be undone:
-I'll check the result against:
-I'll stop and ask if:
-Yes to exactly this? STOP. End this reply. Act only after the person says yes.
-
-After (only once you have the yes)
-Done, not done, or different:
-Check result, or why I couldn't check:
-
-Keep the three lines about checking. Drop other blanks.
 ```
 
-[It's yours to change.]{.home-slab-note}
-
-::: {.home-links}
-[[Use it]{.home-link-title} [Why bother, when to skip it, and what to add when more is at stake.]{.home-link-copy}](use/index.qmd){.home-link}
-
-[[Try it]{.home-link-title} [Two jobs, one log, two minutes. Which would you stop?]{.home-link-copy}](try/what-would-have-stopped-the-work/){.home-link}
-
-[[Read it]{.home-link-title} [The idea in four paragraphs, then the working notes.]{.home-link-copy}](rgr.qmd){.home-link}
-:::
-
-[Tell me where it goes wrong.](help.qmd)
+{{< include _latest.md >}}

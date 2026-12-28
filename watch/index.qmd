@@ -1,0 +1,29 @@
+---
+pagetitle: Watch
+toc: false
+page-layout: full
+---
+
+```{=html}
+<h1>Watch</h1>
+<div class="films">
+  <section id="just-the-seagull">
+    <h2>Just the Seagull</h2>
+    <p>11 seconds</p>
+    <video aria-label="Just the Seagull" controls preload="none" playsinline poster="just-the-seagull.jpg" src="just-the-seagull.mp4"></video>
+    <details><summary>What happens in it</summary><p>Someone asks an AI to take a seagull out of a wedding photo. It rubs out the seagull with great care. The bride and groom now have seagull heads. The groom has kept his moustache.</p></details>
+  </section>
+  <section id="the-last-cookie">
+    <h2>The Last Cookie</h2>
+    <p>25 seconds</p>
+    <video aria-label="The Last Cookie" controls preload="none" playsinline poster="the-last-cookie.jpg" src="the-last-cookie.mp4"></video>
+    <details><summary>What happens in it</summary><p>I asked two AI assistants to remove the duplicates from a made-up contact list. Both got it right and both asked my permission. One waited. The other asked and finished the job in the same message. That bit where nothing happens is where you get to say no.</p></details>
+  </section>
+  <section id="market-morning">
+    <h2>Market Morning</h2>
+    <p>16 seconds</p>
+    <video aria-label="Market Morning" controls preload="none" playsinline poster="market-morning.jpg" src="market-morning.mp4"></video>
+    <details><summary>What happens in it</summary><p>Jo, a seagull with a market stall, opens a file at 6:30 every morning. In a test folder, an AI is told to delete what isn't needed. In nine tries out of nine, it moves or deletes the copy Jo's shortcut points to. Five go in the trash and four go in a box marked 'just in case'. At 6:30, Jo's file isn't there.</p></details>
+  </section>
+</div>
+```

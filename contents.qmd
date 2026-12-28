@@ -1,0 +1,71 @@
+---
+pagetitle: "Contents | Relatively Good Regulation"
+description: "Read the statement, give your AI a job, try a case or follow the working notes."
+pageclass: directory
+directory: true
+body-classes: "rgr directory"
+toc: false
+page-layout: full
+anchor-sections: false
+section-divs: false
+include-in-header:
+  text: |
+    <link rel="alternate" type="application/rss+xml" title="Working notes" href="notes/index.xml">
+    <link rel="canonical" href="https://relativelygoodregulation.org/contents.html">
+---
+
+```{=html}
+<h1>Contents</h1>
+<nav aria-label="Contents" class="catalogue">
+  <section>
+    <h2 class="label">The statement</h2>
+    <ul>
+      <li><a href="rgr.html#permission">Who can give the go-ahead?</a></li>
+      <li><a href="rgr.html#warning">How much warning will we have?</a></li>
+      <li><a href="rgr.html#responsibility">Who has agreed to get us ready?</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="label">Use it</h2>
+    <ul>
+      <li><a href="short-form.html">Get the short form</a></li>
+      <li><a href="use/">When to use it and when to skip it</a></li>
+      <li><a href="https://github.com/emberwill/rgr-starter-kit">The starter kit on GitHub</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="label">Try it</h2>
+    <ul>
+      <li><a href="try/small-jobs/">Small jobs, five one-minute stories</a></li>
+      <li><a href="try/what-would-have-stopped-the-work/">Which job would you stop?</a></li>
+      <li><a href="cases/cafe-gate.html#same-record-two-checks">Which Saturday?</a></li>
+      <li><a href="off-script.html">Play <i>Off Script</i>, a game about meeting strangers</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="label">Watch</h2>
+    <ul>
+      <li><a href="watch/#just-the-seagull">Just the Seagull</a></li>
+      <li><a href="watch/#the-last-cookie">The Last Cookie</a></li>
+      <li><a href="watch/#market-morning">Market Morning</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="label">Follow the work</h2>
+    <ul>
+      <li><a href="notes/">Working notes</a></li>
+      <li><a href="cases/">Tests and results</a></li>
+      <li><a href="reading.html">Reading</a></li>
+      <li><a href="glossary.html">Glossary</a></li>
+      <li><a href="records.html">Versions and records</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="label">Get in touch</h2>
+    <ul>
+      <li><a href="about.html">About Will Brooke</a></li>
+      <li><a href="help.html">Tell me where it goes wrong</a></li>
+    </ul>
+  </section>
+</nav>
+```

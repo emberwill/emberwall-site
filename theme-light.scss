@@ -1,11 +1,22 @@
 /*-- scss:defaults --*/
-$primary: #a8431c;           // ember
+$primary: #ac3918;
 $link-color: $primary;
-$navbar-bg: #fbf8f4;
-$navbar-fg: #3a2f28;
-$body-bg: #fbf8f4;
-$body-color: #2a2420;
-$footer-bg: #fbf8f4;
+$body-bg: #fbf9f4;
+$body-color: #172f34;
+$navbar-bg: $body-bg;
+$navbar-fg: #112d34;
+$footer-bg: $body-bg;
+$border-color: #adbab6;
+$headings-color: #112d34;
+$code-bg: #eff2ed;
 
 /*-- scss:rules --*/
-.navbar { border-bottom: 1px solid rgba(0,0,0,0.08); }
+body, body.rgr {
+  --paper: #fbf9f4;
+  --ink: #112d34;
+  --text: #172f34;
+  --accent: #ac3918;
+  --dim: #425d60;
+  --fine: #adbab6;
+  --form-bg: #eff2ed;
+}

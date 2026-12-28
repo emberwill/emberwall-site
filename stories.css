@@ -1,0 +1,53 @@
+#app {
+--bg:var(--bs-body-bg);--ink:var(--bs-body-color);--soft:var(--dim);--paper:var(--form-bg);--line:var(--fine);--sun:#ffc233;--btn:var(--ink);--btnink:var(--bg);
+
+
+
+*{box-sizing:border-box;min-width:0}
+&{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Lora,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0;border:0;padding:0;text-wrap:balance}
+h1,h2{font-size:clamp(32px,7vw,46px)}
+p{margin:0;max-width:38em}
+button{font:700 17px/1.25 Inter,sans-serif;min-height:52px;padding:12px 20px;border-radius:12px;border:2px solid var(--btn);background:var(--btn);color:var(--btnink);cursor:pointer;text-align:center}
+button.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+button.link{border:0;background:none;color:var(--soft);min-height:44px;padding:8px 0;font-size:16px;text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}h1:focus,h2:focus{outline:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+.top{background:var(--band,#0f5c63);color:#fff}
+.in{max-width:680px;margin:0 auto;padding:22px max(18px,4vw)}
+.shelf{max-width:1040px;margin:0 auto;padding:8px max(18px,4vw) 48px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.hi{max-width:1040px;margin:0 auto;padding:32px max(18px,4vw) 18px;display:grid;gap:10px}
+.shelf a{display:block;color:inherit;text-decoration:none;border-radius:8px;overflow:hidden;background:var(--paper);border:2px solid var(--line)}
+.shelf a:hover{border-color:var(--btn)}
+.shelf svg{display:block;width:100%;height:auto}
+.shelf div{padding:13px 16px 16px}.shelf h3{font-size:25px;margin-bottom:3px}
+.sheet{background:#fff;color:#12292c;border-radius:4px;box-shadow:0 10px 0 -4px #0004;padding:14px 16px 8px;max-width:460px;margin:0 auto;transform:rotate(-.6deg)}
+.sheet h3{font-size:19px;margin:0 0 6px;display:flex;justify-content:space-between;gap:12px}
+.sheet h3 span{font:400 15px/1.4 Inter,sans-serif;color:#4a6265;white-space:nowrap}
+.sheet ul{list-style:none;margin:0;padding:0}
+.sheet li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #d6e2e1;padding:5px 0;font-size:16px;line-height:1.45}
+.sheet li span{font-variant-numeric:tabular-nums;color:#4a6265;white-space:nowrap}
+.sheet li.mark{background:#ffe9ad;margin-inline:-8px;padding-inline:8px;font-weight:700}.sheet li.mark span{color:#12292c}
+.sheet li.gone{color:#b3282d;font-weight:700}.sheet li.gone span{color:#b3282d}
+.shut{max-width:460px;margin:0 auto;background:#ffc233;color:#12292c;border-radius:4px;padding:36px 20px 32px;text-align:center;box-shadow:0 10px 0 -4px #0004}
+.shut b{display:block;font:700 clamp(50px,15vw,68px)/1 Fraunces,sans-serif}
+.you{max-width:430px;margin:26px 0 26px auto;background:#fff;color:#12292c;border-radius:18px 4px 18px 18px;padding:15px 18px;font-size:19px;line-height:1.4}
+.you small{display:block;font-size:14px;color:#4a6265}
+.you.them{margin:26px auto 26px 0;border-radius:4px 18px 18px 18px;font-size:22px;font-weight:700;line-height:1.3}.you.them small{font-weight:400}
+.pic{background:var(--sky)}.pic svg{display:block;width:100%;height:auto;max-height:46vh}
+.say{padding-top:24px;padding-bottom:44px;display:grid;gap:16px}
+.ai{background:light-dark(#e3f0ee,#1d4247);border-radius:4px 18px 18px 18px;padding:13px 16px;max-width:34em}
+.form small{padding-bottom:7px;font-weight:700}.ai small,.form small{display:block;font-size:14px;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.note{font-size:15px;color:var(--soft)}
+.form{border:2px solid var(--line);background:var(--paper);border-radius:6px;padding:14px 16px}
+.form dl{margin:0;display:grid;gap:9px}.form dt{font-size:14.5px;color:var(--soft);line-height:1.35}.form dd{margin:0;line-height:1.4}
+.form .key{background:light-dark(#ffe9ad,#5a4710);margin-inline:-8px;padding:7px 8px;border-radius:4px}.form .key dt{color:inherit}.form .key dd{font-weight:700}
+.form .stop{border-top:2px solid var(--line);margin-top:12px;padding-top:10px;font-weight:700}
+.slab{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;border:2px solid var(--line);background:var(--paper);border-radius:6px;padding:14px 16px;margin:0}
+@media(max-width:559px){.go button:not(.link){width:100%}}
+#stage{animation:in .28s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}
+
+}

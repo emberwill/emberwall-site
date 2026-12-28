@@ -3,7 +3,7 @@ title: "Use it"
 toc: false
 ---
 
-Paste [the short form](../index.qmd) above your request, or into your agent's instructions. The agent fills it in. You say yes or no.
+Paste [the short form](../short-form.qmd) above your request, or into your agent's instructions. The agent fills it in. You say yes or no.
 
 ## Why bother?
 
@@ -27,6 +27,8 @@ Add more only as the job needs it.
 
 - **The job repeats, has a firm limit, or needs a record someone else can check.** There's a [free starter kit](https://github.com/emberwill/rgr-starter-kit). It's a lot bigger, and it needs Python. Take it and make it better.
 - **Other people would carry a serious risk.** You may need a person who had no part in the work to check it. No form replaces that.
+
+You can also give your agent the link. Say: *Follow AGENTS.md at https://github.com/emberwill/rgr-starter-kit to set up an RGR for this job.* It should draft the limits, tell you what it guessed, and wait for your yes.
 
 I don't know exactly where those lines are either. If you find one, [tell me](../help.qmd).
 

@@ -2,6 +2,13 @@ project:
   type: website
   output-dir: _site
   resources:
+    - assets/fonts/
+    - assets/*.webp
+    - assets/*.jpg
+    - assets/rgr-short-form.txt
+    - assets/short-form.js
+    - watch/*.mp4
+    - watch/*.jpg
     - off-script/
     - cases/VERIFY-001-packet.zip
 
@@ -13,21 +20,17 @@ website:
   open-graph: true
   twitter-card: true
   navbar:
-    left:
-      - text: "Statement"
-        href: rgr.qmd
-      - text: "Try it"
-        href: try/index.qmd
+    pinned: false
+    collapse: false
+    right:
+      - text: "Short form"
+        href: short-form.qmd
       - text: "Notes"
         href: notes/index.qmd
-      - text: "Tests"
-        href: cases/index.qmd
-      - text: "Reading"
-        href: reading.qmd
-      - text: "Help wanted"
-        href: help.qmd
       - text: "About"
         href: about.qmd
+      - text: "Contents"
+        href: contents.qmd
   page-footer:
     left: "© 2026 Will Brooke · Views are my own, not my employer's."
     center: "[Off Script, a game](/off-script.qmd)"
@@ -38,6 +41,7 @@ format:
     theme:
       light: [flatly, theme.scss, theme-light.scss]
       dark: [darkly, theme.scss, theme-dark.scss]
+    css: [april.css, stories.css]
     toc: true
     toc-depth: 2
     toc-title: "On this page"

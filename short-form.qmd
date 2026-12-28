@@ -1,0 +1,45 @@
+---
+pagetitle: "The short form | Relatively Good Regulation"
+description: "A short form for an AI agent to fill in before it acts. Copy it into your instructions."
+pageclass: form-page
+body-classes: "rgr form-page"
+toc: false
+page-layout: full
+anchor-sections: false
+section-divs: false
+include-in-header:
+  text: |
+    <link rel="alternate" type="application/rss+xml" title="Working notes" href="notes/index.xml">
+    <link rel="canonical" href="https://relativelygoodregulation.org/short-form.html">
+---
+
+```{=html}
+<h1>The short form</h1>
+<p>Paste this above your request, or into your AI agent’s instructions. The agent should show you its plan and wait for your yes. It can still act without waiting.</p>
+<div class="form-tools">
+  <button class="action" id="copy" type="button" hidden>Copy the short form</button>
+  <a href="assets/rgr-short-form.txt" download>Download as text</a>
+</div>
+<p class="feedback" role="status" id="feedback"></p>
+<pre id="form-text" tabindex="0" aria-label="Short form for your AI agent">RGR: use before you send, spend, delete, share, change something that's hard to undo or isn't yours, or act on a guess that matters. Not for small potatoes: say "I assumed ___" and carry on.
+
+Before
+I'm about to:
+Not touching:
+You didn't say, so I'm assuming:
+I can't check:
+Who could lose out, even if this works:
+Can it be undone:
+I'll check the result against:
+I'll stop and ask if:
+Yes to exactly this? STOP. End this reply. Act only after the person says yes.
+
+After (only once you have the yes)
+Done, not done, or different:
+Check result, or why I couldn't check:
+
+Keep the three lines about checking. Drop other blanks.</pre>
+<p>It’s yours to change.</p>
+<p><a href="use/">When to use it and when to skip it</a></p>
+<script src="assets/short-form.js" defer></script>
+```

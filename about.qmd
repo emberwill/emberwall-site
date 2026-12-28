@@ -11,4 +11,6 @@ The working note, [Assuring one delegation](notes/delegation-assurance/index.qmd
 
 Separately, I've made a small text game, [Off Script](off-script.qmd), about meeting strangers as equals: the everyday version of the same questions about standing and accountability.
 
+I used ChatGPT to make the cover illustration. The empty chair stands for a job that never got posted. ChatGPT also helped me make the short videos, and Claude helped with the one-minute stories.
+
 I write here in a personal capacity. If you’ve run into a case that would put these ideas to the test, I’d like to hear about it: [will@relativelygoodregulation.org](mailto:will@relativelygoodregulation.org)

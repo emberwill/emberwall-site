@@ -1,0 +1,13 @@
+---
+pagetitle: Small jobs
+toc: false
+page-layout: full
+body-classes: jobs
+title-block-style: none
+---
+
+```{=html}
+<div id="app"><div class="hi"><h1>Small jobs</h1></div></div>
+<noscript><p>These stories need JavaScript to run.</p></noscript>
+<script defer src="stories.js"></script>
+```

@@ -1,12 +1,22 @@
 /*-- scss:defaults --*/
-$primary: #f08a5d;
+$primary: #f2936a;
 $link-color: $primary;
-$body-bg: #1c1916;
-$body-color: #e9e2db;
-$navbar-bg: #1c1916;
-$navbar-fg: #e9e2db;
-$footer-bg: #1c1916;
+$body-bg: #11242a;
+$body-color: #e8e2d6;
+$navbar-bg: $body-bg;
+$navbar-fg: #f4efe4;
+$footer-bg: $body-bg;
+$border-color: #3b5157;
+$headings-color: #f4efe4;
+$code-bg: #1a323a;
 
 /*-- scss:rules --*/
-.navbar { border-bottom: 1px solid rgba(255,255,255,0.08); }
-.home-link { border-color: $table-border-color; }
+body, body.rgr {
+  --paper: #11242a;
+  --ink: #f4efe4;
+  --text: #e8e2d6;
+  --accent: #f2936a;
+  --dim: #a9bab9;
+  --fine: #3b5157;
+  --form-bg: #1a323a;
+}

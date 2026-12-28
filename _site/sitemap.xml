@@ -1,64 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://relativelygoodregulation.org/notes/what-the-grant-left-out/index.html</loc>
-    <lastmod>2026-12-23T23:54:50.574Z</lastmod>
+    <loc>https://relativelygoodregulation.org/watch/index.html</loc>
+    <lastmod>2026-12-28T14:18:19.856Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/try/what-would-have-stopped-the-work/index.html</loc>
+    <lastmod>2026-12-24T16:32:08.101Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/try/index.html</loc>
+    <lastmod>2026-12-28T14:05:34.291Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/rgr.html</loc>
+    <lastmod>2026-12-28T14:09:42.439Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/reading.html</loc>
+    <lastmod>2026-12-23T23:57:08.601Z</lastmod>
   </url>
   <url>
     <loc>https://relativelygoodregulation.org/notes/which-saturday/index.html</loc>
     <lastmod>2026-12-23T23:54:50.577Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/notes/delegation-assurance/index.html</loc>
-    <lastmod>2026-12-23T23:54:50.572Z</lastmod>
+    <loc>https://relativelygoodregulation.org/notes/what-the-grant-left-out/index.html</loc>
+    <lastmod>2026-12-23T23:54:50.574Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/notes/assuring-the-reading/index.html</loc>
-    <lastmod>2026-12-23T23:54:50.568Z</lastmod>
+    <loc>https://relativelygoodregulation.org/notes/index.html</loc>
+    <lastmod>2026-12-24T15:36:17.555Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/records.html</loc>
-    <lastmod>2026-12-23T23:54:50.580Z</lastmod>
+    <loc>https://relativelygoodregulation.org/notes/before-you-hand-it-over/index.html</loc>
+    <lastmod>2026-12-23T23:54:50.571Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/try/index.html</loc>
-    <lastmod>2026-12-23T23:57:00.581Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/help.html</loc>
-    <lastmod>2026-12-23T23:57:08.601Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/contract.html</loc>
-    <lastmod>2026-12-23T23:54:50.565Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/cases/calendar-review.html</loc>
-    <lastmod>2026-12-23T23:54:50.555Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/cases/cafe-gate.html</loc>
-    <lastmod>2026-12-24T16:29:24.218Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/cases/weather-governed.html</loc>
-    <lastmod>2026-12-23T23:54:50.560Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/cases/study-1-protocol.html</loc>
-    <lastmod>2026-12-24T16:29:24.218Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/off-script.html</loc>
-    <lastmod>2026-12-24T01:59:51.300Z</lastmod>
+    <loc>https://relativelygoodregulation.org/index.html</loc>
+    <lastmod>2026-12-28T14:24:34.371Z</lastmod>
   </url>
   <url>
     <loc>https://relativelygoodregulation.org/glossary.html</loc>
     <lastmod>2026-12-23T23:54:50.566Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/use/index.html</loc>
-    <lastmod>2026-12-24T16:29:24.260Z</lastmod>
+    <loc>https://relativelygoodregulation.org/contents.html</loc>
+    <lastmod>2026-12-28T14:09:42.439Z</lastmod>
   </url>
   <url>
     <loc>https://relativelygoodregulation.org/cases/verify-001.html</loc>
@@ -69,28 +57,44 @@
     <lastmod>2026-12-23T23:54:50.559Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/cases/flight-v03.html</loc>
-    <lastmod>2026-12-23T23:54:50.557Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/index.html</loc>
-    <lastmod>2026-12-24T16:29:24.260Z</lastmod>
+    <loc>https://relativelygoodregulation.org/cases/calendar-review.html</loc>
+    <lastmod>2026-12-23T23:54:50.555Z</lastmod>
   </url>
   <url>
     <loc>https://relativelygoodregulation.org/about.html</loc>
+    <lastmod>2026-12-28T14:05:34.296Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/cases/cafe-gate.html</loc>
+    <lastmod>2026-12-27T16:28:20.827Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/cases/flight-v03.html</loc>
+    <lastmod>2026-12-27T17:02:10.494Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/cases/study-1-protocol.html</loc>
+    <lastmod>2026-12-24T16:32:08.097Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/cases/weather-governed.html</loc>
+    <lastmod>2026-12-23T23:54:50.560Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/contract.html</loc>
+    <lastmod>2026-12-23T23:54:50.565Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/help.html</loc>
     <lastmod>2026-12-23T23:57:08.601Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/rgr.html</loc>
-    <lastmod>2026-12-23T23:57:00.718Z</lastmod>
+    <loc>https://relativelygoodregulation.org/notes/assuring-the-reading/index.html</loc>
+    <lastmod>2026-12-23T23:54:50.568Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/try/what-would-have-stopped-the-work/index.html</loc>
-    <lastmod>2026-12-24T16:29:24.260Z</lastmod>
-  </url>
-  <url>
-    <loc>https://relativelygoodregulation.org/reading.html</loc>
-    <lastmod>2026-12-23T23:57:08.601Z</lastmod>
+    <loc>https://relativelygoodregulation.org/notes/delegation-assurance/index.html</loc>
+    <lastmod>2026-12-23T23:54:50.572Z</lastmod>
   </url>
   <url>
     <loc>https://relativelygoodregulation.org/notes/weather-governed/index.html</loc>
@@ -101,11 +105,23 @@
     <lastmod>2026-12-23T23:54:50.575Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/notes/index.html</loc>
-    <lastmod>2026-12-24T15:36:17.555Z</lastmod>
+    <loc>https://relativelygoodregulation.org/off-script.html</loc>
+    <lastmod>2026-12-24T01:59:51.300Z</lastmod>
   </url>
   <url>
-    <loc>https://relativelygoodregulation.org/notes/before-you-hand-it-over/index.html</loc>
-    <lastmod>2026-12-23T23:54:50.571Z</lastmod>
+    <loc>https://relativelygoodregulation.org/records.html</loc>
+    <lastmod>2026-12-28T14:18:19.876Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/short-form.html</loc>
+    <lastmod>2026-12-28T14:09:42.439Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/try/small-jobs/index.html</loc>
+    <lastmod>2026-12-28T14:22:15.917Z</lastmod>
+  </url>
+  <url>
+    <loc>https://relativelygoodregulation.org/use/index.html</loc>
+    <lastmod>2026-12-28T14:05:34.295Z</lastmod>
   </url>
 </urlset>

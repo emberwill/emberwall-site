@@ -1,19 +1,19 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@500;600&display=swap');
+
 
 $font-family-sans-serif: "Inter", system-ui, sans-serif;
-$font-family-serif: "Source Serif 4", Georgia, serif;
+$font-family-serif: "Lora", Georgia, serif;
 $font-family-base: $font-family-serif;
-$headings-font-family: $font-family-sans-serif;
-$font-size-root: 18px;
+$headings-font-family: Fraunces, Georgia, serif;
+$font-size-root: 16px;
 $line-height-base: 1.65;
 
 
 /*-- scss:rules --*/
-.navbar-brand, .navbar-title { font-family: $font-family-sans-serif; font-weight: 600; letter-spacing: 0.01em; }
-h1.title { font-weight: 600; letter-spacing: -0.01em; }
+.navbar-brand, .navbar-title { font-family: $font-family-sans-serif; font-weight: 700; letter-spacing: 0.01em; }
+h1.title { font-weight: 700; letter-spacing: -0.01em; }
 .subtitle { font-family: $font-family-serif; font-style: italic; opacity: 0.8; }
-h2 { font-size: 1.35rem; margin-top: 2.2rem; font-weight: 600; }
+h2 { font-size: 1.35rem; margin-top: 2.2rem; font-weight: 700; }
 .note-meta {
   font-family: $font-family-sans-serif;
   font-size: 0.85rem;
@@ -25,63 +25,3 @@ h2 { font-size: 1.35rem; margin-top: 2.2rem; font-weight: 600; }
 table { font-size: 0.9rem; }
 .listing-description { opacity: 0.85; }
 .note-meta img { display: block; margin-top: 0.5rem; }
-
-.home-question {
-  font-size: 1.3rem;
-  max-width: 35em;
-}
-.home-slab-note { display: block; font-size: 0.9rem; opacity: 0.8; margin-bottom: 1.4rem; }
-.home-links {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.8rem;
-  margin-bottom: 1.4rem;
-}
-.home-links > p {
-  display: flex;
-  margin: 0;
-}
-.home-link {
-  display: block;
-  width: 100%;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--bs-border-color);
-  border-radius: 0.35rem;
-  text-decoration: none;
-}
-.home-link:hover, .home-link:focus-visible {
-  border-color: currentColor;
-  text-decoration: none;
-}
-.home-link-title {
-  display: block;
-  font-family: $font-family-sans-serif;
-  font-weight: 600;
-  margin-bottom: 0.2rem;
-}
-.home-link:hover .home-link-title, .home-link:focus-visible .home-link-title {
-  text-decoration: underline;
-}
-.home-link-copy {
-  color: var(--bs-body-color);
-  line-height: 1.45;
-  display: block;
-}
-#listing-latest-note .quarto-post {
-  flex-direction: column;
-  gap: 0;
-  margin-bottom: 0.6rem;
-  padding-bottom: 0;
-}
-#listing-latest-note .metadata { padding-bottom: 0; }
-/* Phones: wide tables scroll instead of widening the page; long inline codes wrap. */
-@media (max-width: 767.98px) {
-  .navbar-brand {
-    white-space: normal;
-    font-size: 1rem;
-    line-height: 1.15;
-  }
-  .home-links { grid-template-columns: 1fr; }
-  main table { display: block; overflow-x: auto; }
-  main :not(pre) > code { white-space: pre-wrap; overflow-wrap: anywhere; }
-}

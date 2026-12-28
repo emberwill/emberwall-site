@@ -1,22 +1,70 @@
 ---
-title: "Relatively Good Regulation"
-author: "Will Brooke"
-date: 2026-12-02
-version: "0.3"
-description: "Good regulation lets people take on consequential work without asking everyone else to carry the risks on faith. A short statement of what that asks of whoever sets a job in motion, whoever runs it, and whoever makes the rules."
+pagetitle: "The statement | Relatively Good Regulation"
+description: "Three questions about permission, advance warning and who has undertaken to get us ready."
+pageclass: statement
+statement: true
+body-classes: "rgr statement"
 toc: false
+page-layout: full
+anchor-sections: false
+section-divs: false
+include-in-header:
+  text: |
+    <link rel="alternate" type="application/rss+xml" title="Working notes" href="notes/index.xml">
+    <link rel="canonical" href="https://relativelygoodregulation.org/rgr.html">
+version: "0.4"
+date: 2026-12-28
 ---
 
-::: {.note-meta}
-Core statement · working draft v0.3 · 2 December 2026
+```{=html}
+<header class="statement-head">
+  <h1 class="label">The statement</h1>
+  <p>Working draft v0.4 <span aria-hidden="true"> / </span> <time datetime="2026-12-28">28 December 2026</time></p>
+</header>
+```
+
+## What makes it reasonable to let work go ahead when other people will have to live with the consequences? {#permission}
+
+Good regulation lets people take on consequential work without asking everyone else to carry the risks on faith. Risk travels with every delegation. You might be the one giving someone a job today and the one living with the consequences of someone else’s decision tomorrow. Before you set a job in motion, ask whether every decision in it is yours to hand over.
+
+If the tables were turned and you were the one carrying the risk, would you expect to be asked first, or at least to know who had the right to decide for you? If a decision isn’t yours to make, narrow the job, get the go-ahead from someone who can authorize it, or stop.
+
+If someone else’s worker or agent does a job that affects you, you should know whose door to knock on. The person or organization that put them to work owes you an answer in enough time to matter, reasons you can challenge, and any remedy due. They should keep enough of a record for someone else to check what was authorized, what was done, and when. Their duty to answer you survives a gap in the evidence.
+
+If an airline fixes your booking five minutes after your flight takes off, you’re still standing at the gate. The airline should be able to tell you what it knows, what it can’t establish, and what it can make right.
+
+Some obligations outlive the activity that creates them, and sometimes even the operator. Before the work starts, it should be clear who will see those obligations through and how they’ll pay for it. This is why pipeline companies can be required to [set aside money](https://www.cer-rec.gc.ca/en/data-analysis/facilities-we-regulate/canadas-pipeline-system/2026/economic-regulation/) while their lines are earning revenue, to pay for eventual closure and ongoing monitoring.
+
+Providing for tomorrow’s obligations is part of what makes it reasonable to permit an activity today. Where money can’t put a harm right, permission to start should also depend on whether the operator can prevent or contain it.
+
+Other risks build up across many operators. When individual risks add up, responsibility has to add up with them.
+
+## How much advance warning would society need to organize a humane response to substantial technological displacement, and how much warning are we likely to get? {#warning}
+
+Go back to the airline. This time its AI agent gets your booking right. It handles enough of the work that in October the airline decides it can do without the dozen trainees it usually takes on in April. You’re finishing school in the spring. You find out in April, when you go looking for the application form.
+
+::: {.turn}
+Did *we* have six months’ warning?
 :::
 
-Good regulation lets people take on consequential work without asking everyone else to carry the risks on faith. Risk travels with every delegation—as much as the jobs you hand out carry risk for others, the jobs others hand out carry risk for you. Before you set a job in motion, ask whether every decision in it is yours to hand over. If the tables were turned and you were the one carrying the risk, would you expect to be asked first, or at least to know who had the right to decide for you? If a decision isn’t yours to make, narrow the job, ask whoever can authorize it for their go-ahead, or stop.
+You don’t have to think the airline owed you a job to wonder who would notice if a hundred other employers made much the same decision. A perfectly accurate count of the people they’d laid off could come to zero.
 
-If someone else’s worker or agent does a job that affects you, you should know whose door to knock on. The person or organization that put them to work owes you an answer in enough time to matter, reasons you can challenge, and any remedy due. They should keep enough of a record for someone else to check what was authorized, what was done, and when. Their duty to answer you survives a gap in the evidence. If an airline fixes your booking five minutes after your flight takes off, you’re still standing at the gate. The airline should be able to tell you what it knows, what it can’t establish, and what it can make right.
+How much warning we get depends in part on what we ask employers to tell us, and when. How much we need depends in part on what we’ve already arranged. Suppose we want you to be able to pay May’s rent while you look for work. How much of April can we afford to spend deciding whether someone who’s never had a job qualifies for help?
 
-Some obligations outlive the activity that creates them, and sometimes even the operator; others pile up across many operators acting in the same shared system. When individual risks add up, responsibility has to add up with them. Before the work starts, it should be clear who will see those obligations through and how they’ll pay for it. This is why pipeline companies can be required to set aside money while their lines are earning revenue, to pay for eventual closure and ongoing monitoring. Providing for tomorrow’s obligations is part of what makes it reasonable to permit an activity today. Where money can’t put a harm right, permission to start should also depend on whether the operator can prevent or contain it.
+If getting ready takes longer than the warning we can reasonably expect, some of the work falls due while we’re still in doubt. Preparing for something that never happens can be expensive. So can waiting until we’re sure. Those two bills can land on quite different people.
 
-Making rules is also an exercise of authority. Regulation is “relatively good” when it is proportionate to what is at stake and open to revision as evidence changes. It must do better than realistic alternatives, including no rule at all. Whoever makes a rule owes those it affects an account of what harm it is expected to prevent, what legitimate work it enables or holds up, and who bears its cost. The people who rely on the rule and those it burdens should be able to ask how it has worked and challenge it. They should have a door to knock on too, with someone behind it who has the power to change the rule.
+## Who has actually accepted responsibility for ensuring that society is prepared if AI advances faster than our institutions can adapt? {#responsibility}
 
-[Read the working notes](notes/index.qmd).
+An office charged with keeping track of hiring could discharge its whole duty by telling us in May what happened in April.
+
+Making sure we’re ready is a job in its own right. Whoever takes it on owes us an account of the preparations while there’s still time to change them. In October we ought to be able to find out what would set a response in motion, who has the authority to act and where the money would come from.
+
+If half a dozen offices have each taken on part of the job, whose door can you knock on and ask, “Can you show me how all this would work for someone who’s never had a job? When would the money reach me?”
+
+That still leaves the airline and the company that sold it the agent. Both helped set this in motion. The airline knew in October what it had decided about April. The supplier might never have heard about the trainees. But suppose it had helped a dozen airlines work out how many fewer people they’d need to hire. You ought to be able to knock on both doors. “What did you know, and when? Who did you tell? What have you put towards getting the rest of us ready?”
+
+The airline has a fair question too. If we’re going to require it to report a change in its hiring plans in October, what will we do with the six months?
+
+Making rules is also an exercise of authority. Regulation is “relatively good” when it is proportionate to what is at stake and open to revision as evidence changes. It must do better than realistic alternatives, including no rule at all. Whoever makes a rule owes those it affects an account of what harm it is expected to prevent, what legitimate work it enables or holds up, and who bears its cost.
+
+The people who rely on the rule and those it burdens should be able to ask how it has worked and challenge it. They should have a door to knock on too, with someone behind it who has the power to change the rule.
