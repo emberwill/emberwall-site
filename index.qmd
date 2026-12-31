@@ -12,7 +12,7 @@ include-in-header:
   text: |
     <link rel="alternate" type="application/rss+xml" title="Working notes" href="notes/index.xml">
     <link rel="canonical" href="https://relativelygoodregulation.org/">
-image: assets/chair-1448.jpg
+image: assets/payroll-1448.jpg
 ---
 
 ```{=html}
@@ -22,15 +22,14 @@ image: assets/chair-1448.jpg
     <h1 id="question">Who could lose out, <em>even if this works?</em></h1>
   </div>
   <picture>
-    <source type="image/webp" srcset="assets/chair-800.webp 800w, assets/chair-1448.webp 1448w" sizes="(max-width: 864px) 90vw, min(46vw, 562px)">
-    <img class="chair" src="assets/chair-800.jpg" srcset="assets/chair-800.jpg 800w, assets/chair-1448.jpg 1448w" sizes="(max-width: 864px) 90vw, min(46vw, 562px)" width="1448" height="1086"
-       fetchpriority="high" alt="An airliner climbs beyond the terminal windows. A headset lies beside an empty orange chair.">
+    <source type="image/webp" srcset="assets/payroll-800.webp 800w, assets/payroll-1448.webp 1448w" sizes="(max-width: 864px) 90vw, min(46vw, 562px)">
+    <img class="chair" src="assets/payroll-800.jpg" srcset="assets/payroll-800.jpg 800w, assets/payroll-1448.jpg 1448w" sizes="(max-width: 864px) 90vw, min(46vw, 562px)" width="1448" height="1086"
+       fetchpriority="high" alt="A staff pass lies face down on a sunlit office desk beside a cardboard box packed with an orange mug, a potted plant and notebooks.">
   </picture>
   <div class="scene">
-    <p>Suppose an airline puts an AI to work <br class="story-break">taking bookings. It gets yours exactly right.</p>
-    <p>Last summer your sister took bookings there. <br class="story-break">It helped pay her rent at university.</p>
-    <p>She told you to apply in April.</p>
-    <p>It’s April. There’s no posting.</p>
+    <p>Last Friday, you did our payroll.<br>This Friday, we give the job to an AI.</p>
+    <p>Everyone gets paid the right amount.<br>Every pay slip goes to the right person.</p>
+    <p>Yours is the last one you’ll get from us.</p>
     <a class="action" href="rgr.html">Read the statement</a>
   </div>
 </section>
