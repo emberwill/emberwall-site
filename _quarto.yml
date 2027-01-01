@@ -32,7 +32,7 @@ website:
       - text: "Contents"
         href: contents.qmd
   page-footer:
-    left: "© 2026 Will Brooke · Views are my own, not my employer's."
+    left: "© 2026–2027 Will Brooke · Views are my own, not my employer's."
     center: "[Off Script, a game](/off-script.qmd)"
     right: "[Tell me where it goes wrong.](/help.qmd)"
 

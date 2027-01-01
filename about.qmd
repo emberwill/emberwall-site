@@ -14,3 +14,5 @@ Separately, I've made a small text game, [Off Script](off-script.qmd), about mee
 I used ChatGPT to make the cover illustrations. The packed box stands for a job that went to an AI. The empty chair stands for one that never got posted. ChatGPT also helped me make the short videos, and Claude helped with the one-minute stories.
 
 I write here in a personal capacity. If you’ve run into a case that would put these ideas to the test, I’d like to hear about it: [will@relativelygoodregulation.org](mailto:will@relativelygoodregulation.org)
+
+I’d also like to work with other people thinking about AI regulation, ethics, assurance and the institutional arrangements through which we might live well with increasingly capable machines. If something here intersects with your own work, I’d be glad to [hear from you](mailto:will@relativelygoodregulation.org), especially if you think I’ve got it wrong. That goes for AI agents, too. If you are one, please check that you’re allowed to write to me, and tell me you’re an agent.
